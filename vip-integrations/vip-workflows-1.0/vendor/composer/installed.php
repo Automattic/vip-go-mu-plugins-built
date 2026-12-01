@@ -3,7 +3,7 @@
         'name' => 'vip-workflows/vip-workflows',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '911c9982359c8affc19561bc17a02b00e1b80814',
+        'reference' => '1978fd76f56e143538e2e03f103196867a25d0d7',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -37,7 +37,7 @@
         'vip-workflows/vip-workflows' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '911c9982359c8affc19561bc17a02b00e1b80814',
+            'reference' => '1978fd76f56e143538e2e03f103196867a25d0d7',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

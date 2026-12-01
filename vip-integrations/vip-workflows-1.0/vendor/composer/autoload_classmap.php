@@ -170,6 +170,7 @@ return array(
     'VIPWorkflows\\Workflow\\AgentRunner' => $baseDir . '/includes/workflow/class-agent-runner.php',
     'VIPWorkflows\\Workflow\\AssignmentManager' => $baseDir . '/includes/workflow/class-assignment-manager.php',
     'VIPWorkflows\\Workflow\\CoEditing' => $baseDir . '/includes/workflow/class-co-editing.php',
+    'VIPWorkflows\\Workflow\\MetadataOptionGuard' => $baseDir . '/includes/workflow/class-metadata-option-guard.php',
     'VIPWorkflows\\Workflow\\PostTypeManager' => $baseDir . '/includes/workflow/class-post-type-manager.php',
     'VIPWorkflows\\Workflow\\PublishBoundaryGuard' => $baseDir . '/includes/workflow/class-publish-boundary-guard.php',
     'VIPWorkflows\\Workflow\\StageAgentRunner' => $baseDir . '/includes/workflow/class-stage-agent-runner.php',

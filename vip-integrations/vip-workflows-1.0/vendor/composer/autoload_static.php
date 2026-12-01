@@ -207,6 +207,7 @@ class ComposerStaticInit8aa7a773b4b55d0970d4aa53662c1dbd
         'VIPWorkflows\\Workflow\\AgentRunner' => __DIR__ . '/../..' . '/includes/workflow/class-agent-runner.php',
         'VIPWorkflows\\Workflow\\AssignmentManager' => __DIR__ . '/../..' . '/includes/workflow/class-assignment-manager.php',
         'VIPWorkflows\\Workflow\\CoEditing' => __DIR__ . '/../..' . '/includes/workflow/class-co-editing.php',
+        'VIPWorkflows\\Workflow\\MetadataOptionGuard' => __DIR__ . '/../..' . '/includes/workflow/class-metadata-option-guard.php',
         'VIPWorkflows\\Workflow\\PostTypeManager' => __DIR__ . '/../..' . '/includes/workflow/class-post-type-manager.php',
         'VIPWorkflows\\Workflow\\PublishBoundaryGuard' => __DIR__ . '/../..' . '/includes/workflow/class-publish-boundary-guard.php',
         'VIPWorkflows\\Workflow\\StageAgentRunner' => __DIR__ . '/../..' . '/includes/workflow/class-stage-agent-runner.php',
