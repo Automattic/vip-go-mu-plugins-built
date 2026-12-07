@@ -1,6 +1,10 @@
 <?php return array(
 	'dependencies' => array(
-		'wp-api-fetch'
+		'react-jsx-runtime',
+		'wp-api-fetch',
+		'wp-components',
+		'wp-element',
+		'wp-i18n'
 	),
-	'version' => '71bd985a30515f1fc136'
+	'version' => '5afadac28ef43168c17d'
 );

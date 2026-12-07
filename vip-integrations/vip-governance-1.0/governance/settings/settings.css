@@ -1,84 +1,50 @@
-.governance-rules pre,
-.combined-governance-rules pre {
-	background: rgba(0, 0, 0, .07);
-	padding: 1rem 2rem 1rem 1rem;
+.vip-governance-settings {
+	max-width: 960px;
+	margin-top: 24px;
+	background: #fff;
+	border: 1px solid #ddd;
+}
+
+.vip-governance-settings > p {
+	padding: 0 16px;
+}
+
+.vip-governance-settings .components-notice {
+	margin: 0 0 16px;
+}
+
+.vip-governance-settings .components-notice pre {
 	margin: 0;
-	overflow-x: auto;
-}
-
-.governance-rules pre code {
-	background: none;
-}
-
-.governance-rules-validation {
-	margin-bottom: 1rem;
-}
-
-.governance-rules.with-errors .governance-rules-validation {
-	border-left: 2px solid #d63638;
-	padding-left: 1.25rem;
-}
-
-.governance-rules.with-warnings .governance-rules-validation {
-	border-left: 2px solid #dba617;
-	padding-left: 1.25rem;
-}
-
-.governance-rules-validation pre {
+	padding: 0;
+	background: transparent;
 	white-space: pre-wrap;
-	display: inline-block;
+	overflow-wrap: anywhere;
 }
 
-.governance-rules-json summary,
-.combined-governance-rules summary {
-	cursor: pointer;
-	padding: 0.5rem 0 1rem 0;
-}
-
-.validation-errors,
-.validation-warnings {
-	font-size: 1rem;
-	font-weight: 700;
+.vip-governance-settings
+	.components-panel__body:not( .is-opened )
+	.vip-governance-settings-actions {
+	padding: 8px 16px 16px;
 }
 
 .vip-governance-rule-filters {
 	display: flex;
 	align-items: flex-end;
 	flex-wrap: wrap;
-	gap: 0.5rem;
-	margin: 1rem 0 0.5rem;
+	gap: 16px;
 }
 
-.vip-governance-rule-filters label {
-	display: grid;
-	gap: 0.25rem;
+.vip-governance-settings pre {
+	background: #f0f0f1;
+	padding: 16px;
+	overflow-x: auto;
 }
 
-.vip-governance-rule-filters [hidden] {
-	display: none !important;
+.vip-governance-settings summary {
+	cursor: pointer;
+	padding: 8px 0;
 }
 
-.vip-governance-query-spinner {
-	float: none;
-	margin: 0 0 0.25rem;
-}
-
-.combined-governance-rules-json {
-	margin: 1rem 0;
-}
-
-.governance-rules pre {
-	counter-reset: line;
-	tab-size: 4;
-}
-
-.governance-rules pre code {
-	counter-increment: line;
-}
-
-.governance-rules pre code::before {
-	content: counter(line);
-	width: 2rem;
-	display: inline-block;
-	color: #777;
+.vip-governance-settings .components-checkbox-control {
+	margin-bottom: 16px;
 }
