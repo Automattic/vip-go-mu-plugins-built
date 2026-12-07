@@ -2,28 +2,28 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Gist Answers 1.0.17\n"
+"Project-Id-Version: Gist Answers 1.0.18\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gist-answers\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T20:00:24+00:00\n"
+"POT-Creation-Date: 2026-12-04T22:33:58+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gist-answers\n"
 
 #. Plugin Name of the plugin
 #: gist-answers.php
-#: includes/Admin/AdminMain.php:668
+#: includes/Admin/AdminMain.php:665
 #: includes/Admin/MenuItems/DividerHeading.php:61
 #: includes/Admin/MenuItems/MenuSubitem.php:65
 #: includes/Admin/NetworkMenu.php:64
 #: includes/Admin/NetworkMenu.php:65
 #: includes/Admin/SidebarMenu.php:68
 #: includes/Admin/SidebarMenu.php:69
-#: includes/Plugin/CommonMain.php:125
+#: includes/Plugin/CommonMain.php:129
 msgid "Gist Answers"
 msgstr ""
 
@@ -47,180 +47,180 @@ msgstr ""
 msgid "https://prorata.ai/"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:406
+#: includes/Admin/AdminMain.php:403
 msgid "There was an error activating your site. Please try again later."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:412
+#: includes/Admin/AdminMain.php:409
 msgid "Site activation error"
 msgstr ""
 
 #. translators: %s: The label of the "Activate website" button.
-#: includes/Admin/AdminMain.php:431
+#: includes/Admin/AdminMain.php:428
 #, php-format
 msgid "Your site was added to Gist Answers, but could not be linked to this WordPress site. Please click \"%s\" again and choose it from the list."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:432
+#: includes/Admin/AdminMain.php:429
 #: templates/partials/activation-modal.php:25
 #: templates/partials/admin-site-card.php:50
 msgid "Activate website"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:487
+#: includes/Admin/AdminMain.php:484
 msgid "There was an error associating your site with the selected website. Please try again later."
 msgstr ""
 
 #. translators: %s is the URL to the Gist Answers "Dashboard" page.
-#: includes/Admin/AdminMain.php:532
+#: includes/Admin/AdminMain.php:529
 #, php-format
 msgid "Plugin activated successfully! Visit the Gist Answers <a href=\"%s\">Dashboard</a> to connect your site to the Gist Answers Console."
 msgstr ""
 
 #. translators: %s is the URL to the Network Hub.
-#: includes/Admin/AdminMain.php:563
+#: includes/Admin/AdminMain.php:560
 #, php-format
 msgid "Plugin activated successfully! Visit the Gist Answers <a href=\"%s\">Network Dashboard</a> to connect your sites to the Gist Answers Console."
 msgstr ""
 
 #. translators: %s is the URL to the Gist Answers admin menu page.
-#: includes/Admin/AdminMain.php:602
+#: includes/Admin/AdminMain.php:599
 #, php-format
 msgid "There is a problem with your Gist Answers integration. Visit the Gist Answers <a href=\"%s\">Dashboard</a> to review the status of your Gist API connection."
 msgstr ""
 
 #. translators: %s is the URL to the Gist Answers admin menu page.
-#: includes/Admin/AdminMain.php:641
+#: includes/Admin/AdminMain.php:638
 #, php-format
 msgid "There is a problem with your Gist Answers integration. Visit the Gist Answers <a href=\"%s\">Network Dashboard</a> to review the status of your Gist API connection."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:681
+#: includes/Admin/AdminMain.php:678
 msgid "Question Widget"
 msgstr ""
 
 #. translators: %s is the VIP config constant name.
-#: includes/Admin/AdminMain.php:1564
+#: includes/Admin/AdminMain.php:1635
 #, php-format
 msgid "This site's Gist API token is managed by WordPress VIP (%s). To change it, update the Gist Answers integration's configuration in the VIP Dashboard."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1924
+#: includes/Admin/AdminMain.php:1995
 msgid "URL added manually via admin"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1931
+#: includes/Admin/AdminMain.php:2002
 msgid "Shortcode in page content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1933
+#: includes/Admin/AdminMain.php:2004
 msgid "Gutenberg block in page content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1935
+#: includes/Admin/AdminMain.php:2006
 msgid "Gist Answers HTML in page content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1937
+#: includes/Admin/AdminMain.php:2008
 msgid "Unknown source in page content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1943
+#: includes/Admin/AdminMain.php:2014
 msgid "Shortcode in post content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1945
+#: includes/Admin/AdminMain.php:2016
 msgid "Gutenberg block in post content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1947
+#: includes/Admin/AdminMain.php:2018
 msgid "Gist Answers HTML in post content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:1949
+#: includes/Admin/AdminMain.php:2020
 msgid "Unknown source in post content"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:2173
+#: includes/Admin/AdminMain.php:2244
 msgid "Sorry, only network admins are allowed to perform this action."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:2174
-#: includes/Admin/AdminMain.php:2872
+#: includes/Admin/AdminMain.php:2245
+#: includes/Admin/AdminMain.php:2943
 msgid "Error"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:2222
+#: includes/Admin/AdminMain.php:2293
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
 #. translators: 1: The number of feeds being ingested, 2: The total number of feeds.
-#: includes/Admin/AdminMain.php:2731
+#: includes/Admin/AdminMain.php:2802
 #, php-format
 msgid "Ingestion active (%1$d of %2$d feeds)"
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3043
+#: includes/Admin/AdminMain.php:3114
 msgid "The embed token has expired. Please refresh the page and try again."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3057
+#: includes/Admin/AdminMain.php:3128
 msgid "Missing required parameter 'target_url' when creating the answer page."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3071
+#: includes/Admin/AdminMain.php:3142
 msgid "A page already exists at this location. The answer page could not be created."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3083
+#: includes/Admin/AdminMain.php:3154
 msgid "The parent page of this location does not exist. The answer page could not be created."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3111
+#: includes/Admin/AdminMain.php:3182
 msgid "Sorry, you are not allowed to publish pages on this site. The answer page could not be created."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3130
+#: includes/Admin/AdminMain.php:3201
 msgid "The answer page was successfully created."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3139
+#: includes/Admin/AdminMain.php:3210
 msgid "Missing required parameter 'target_url' when updating the answer page."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3149
+#: includes/Admin/AdminMain.php:3220
 msgid "The domain of the target URL does not match the previous target URL."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3163
+#: includes/Admin/AdminMain.php:3234
 msgid "A page already exists at this location. The answer page could not be updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3175
+#: includes/Admin/AdminMain.php:3246
 msgid "The parent page of this location does not exist. The answer page could not be updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3185
+#: includes/Admin/AdminMain.php:3256
 msgid "Missing required parameter 'prev_target_url' when updating the answer page."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3200
+#: includes/Admin/AdminMain.php:3271
 msgid "The previous answer page could not be found. The answer page could not be updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3213
+#: includes/Admin/AdminMain.php:3284
 msgid "The page at the previous location is not an answer page. The answer page could not be updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3215
+#: includes/Admin/AdminMain.php:3286
 msgid "Sorry, you are not allowed to edit the answer page. The answer page could not be updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3247
+#: includes/Admin/AdminMain.php:3318
 msgid "The answer page was successfully updated."
 msgstr ""
 
-#: includes/Admin/AdminMain.php:3255
+#: includes/Admin/AdminMain.php:3326
 msgid "Invalid action for creating or updating the answer page."
 msgstr ""
 
@@ -395,15 +395,15 @@ msgstr ""
 msgid "Network Dashboard"
 msgstr ""
 
-#: includes/Plugin/CommonMain.php:366
+#: includes/Plugin/CommonMain.php:370
 msgid "Auto-detect (recommended)"
 msgstr ""
 
-#: includes/Plugin/CommonMain.php:367
+#: includes/Plugin/CommonMain.php:371
 msgid "Select a widget"
 msgstr ""
 
-#: includes/Plugin/CommonMain.php:382
+#: includes/Plugin/CommonMain.php:386
 msgid "No widgets available"
 msgstr ""
 
@@ -534,10 +534,28 @@ msgstr ""
 msgid "Ingestion queued"
 msgstr ""
 
-#. translators: %s is a mailto link to the Gist Answers support email address.
-#: templates/partials/connection-wizard.php:57
+#. translators: %1$s is a link to the Gist partner click-through agreement, %2$s is a link to the "Getting Started" steps of the Gist user guide.
+#: templates/partials/connection-wizard.php:58
 #, php-format
-msgid "Connect your WordPress installation to your Gist Answers account. To get started, obtain an API token from %s and enter your API token below."
+msgid "If you haven't requested an API key from Gist yet, request one through our %1$s. To learn more first, see our %2$s."
+msgstr ""
+
+#: templates/partials/connection-wizard.php:59
+msgid "partner click-through agreement"
+msgstr ""
+
+#: templates/partials/connection-wizard.php:60
+msgid "\"Getting Started\" steps"
+msgstr ""
+
+#. translators: %1$s is the email address API keys are sent from, %2$s is a mailto link to the Gist Answers support email address.
+#: templates/partials/connection-wizard.php:71
+#, php-format
+msgid "If you already requested an API key but haven't received it from %1$s, contact %2$s."
+msgstr ""
+
+#: templates/partials/connection-wizard.php:79
+msgid "Once you have your API key, enter it in the field below."
 msgstr ""
 
 #: templates/partials/network-hub-list.php:62

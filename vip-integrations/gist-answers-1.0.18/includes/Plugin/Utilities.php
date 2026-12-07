@@ -16,6 +16,7 @@ use GistAnswers\API\Credentials;
 use GistAnswers\Model\GistSite;
 use GistAnswers\Model\GistWidget;
 use GistAnswers\Plugin\AnswerPages;
+use GistAnswers\Plugin\RemovalQueue;
 
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -591,6 +592,9 @@ final class Utilities {
 			foreach ( array_merge( $transient_names, $widget_transient_names ) as $transient_name ) {
 				delete_transient( $transient_name );
 			}
+
+			// The removal queue is a table, not an option, so it's deleted on its own (along with its version option).
+			RemovalQueue::drop();
 
 			// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- The options API can't list option names by prefix; the options themselves are deleted through it (below), so the object cache is cleared too.
 			$option_names = $wpdb->get_col(

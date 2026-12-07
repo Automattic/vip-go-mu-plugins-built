@@ -33,6 +33,7 @@ use GistAnswers\Model\GistWidget;
 use GistAnswers\Plugin\Activate;
 use GistAnswers\Plugin\Config;
 use GistAnswers\Plugin\GistURLs;
+use GistAnswers\Plugin\RemovalQueue;
 use GistAnswers\Plugin\Utilities;
 
 // Exit if accessed directly.
@@ -60,6 +61,10 @@ final class AdminMain {
 	private const INGEST_RESPONSE_META_KEY = 'gist_answers_ingest_response';
 	private const INGEST_ATTEMPTS_META_KEY = 'gist_answers_ingest_attempts';
 
+	// The URL Gist.ai has a post under, as far as is known: the one it last accepted for ingestion. When the post is
+	// ingested under another URL (its slug, date, category or parent changed), this one is removed.
+	private const INGESTED_URL_META_KEY = 'gist_answers_ingested_url';
+
 	// While the API token can't be confirmed (e.g. the Gist API is briefly unreachable), sending is retried this often.
 	// It's also the first delay before a post the API couldn't accept is sent again; each later retry waits twice as
 	// long (up to INGEST_MAX_RETRY_DELAY), and the post is given up on after INGEST_MAX_ATTEMPTS.
@@ -73,14 +78,6 @@ final class AdminMain {
 
 	// One WP-Cron run stops sending posts after this many seconds, and sends the rest a minute later.
 	private const INGEST_TIME_BUDGET = 20;
-
-	// The URLs of posts that stopped being eligible for ingestion (trashed, deleted, unpublished, made private or
-	// password-protected), queued to be removed from Gist.ai, as `url => array( 'after' => int, 'attempts' => int,
-	// 'post_id' => int )`. They're kept in an option, not in post meta, as the post may no longer exist.
-	private const REMOVAL_QUEUE_OPTION = 'gist_answers_removal_queue';
-
-	// Once this many URLs are queued for removal, further ones aren't queued, so the option stays small.
-	private const MAX_QUEUED_REMOVALS = 2000;
 
 	private const MAX_POSTS_FOR_INGESTION_FILTER = 'gist_answers_max_posts_for_ingestion';
 	private const MIN_DELAY_FOR_INGESTION_FILTER = 'gist_answers_min_delay_for_ingestion';
@@ -725,9 +722,35 @@ final class AdminMain {
 			65535,
 		);
 
+		// A post that an earlier version of the plugin ingested has no record of the URL it was ingested under, so the
+		// URL it has before this save is taken to be that one. That's read here, before the save changes anything: by
+		// `post_updated`, its new categories are already set, so its permalink there may already be the new one.
+		add_action(
+			'pre_post_update',
+			function ( $post_id ) {
+
+				$post_id = intval( $post_id );
+				$post    = get_post( $post_id );
+
+				if (
+					$post instanceof WP_Post &&
+					'' === self::get_ingested_url( $post_id ) &&
+					self::was_ingested( $post_id ) &&
+					self::should_enqueue_post_for_ingestion( $post_id, $post )
+				) {
+					$url = get_permalink( $post );
+
+					if ( is_string( $url ) && '' !== $url ) {
+						update_post_meta( $post_id, self::INGESTED_URL_META_KEY, $url );
+					}
+				}
+			},
+			65535,
+		);
+
 		// A post that stops being eligible (it's trashed, unpublished, made private or password-protected) is removed
-		// from Gist.ai, whoever saved it. It's removed by the URL it had before the save, as trashing a post changes its
-		// slug, and an unpublished post's permalink is no longer its public URL.
+		// from Gist.ai, whoever saved it. It's removed by the URL Gist.ai has it under, or else by the URL it had before
+		// the save, as trashing a post changes its slug, and an unpublished post's permalink is no longer its public URL.
 		add_action(
 			'post_updated',
 			function ( $post_id, $post_after, $post_before ) {
@@ -740,7 +763,7 @@ final class AdminMain {
 					self::should_enqueue_post_for_ingestion( $post_id, $post_before ) &&
 					! self::should_enqueue_post_for_ingestion( $post_id, $post_after )
 				) {
-					self::maybe_enqueue_url_for_removal( get_permalink( $post_before ), $post_id );
+					self::maybe_enqueue_url_for_removal( self::get_url_to_remove( $post_id, $post_before ), $post_id );
 				}
 			},
 			65535,
@@ -756,7 +779,7 @@ final class AdminMain {
 				$post_id = intval( $post_id );
 
 				if ( $post instanceof WP_Post && self::should_enqueue_post_for_ingestion( $post_id, $post ) ) {
-					self::maybe_enqueue_url_for_removal( get_permalink( $post ), $post_id );
+					self::maybe_enqueue_url_for_removal( self::get_url_to_remove( $post_id, $post ), $post_id );
 				}
 			},
 			65535,
@@ -1068,7 +1091,9 @@ final class AdminMain {
 
 			update_post_meta( $post_id, self::INGEST_ATTEMPTS_META_KEY, $attempts );
 
-			$ingest_request = new Ingest( $publisher_id, get_permalink( $post_id ) );
+			$url = get_permalink( $post_id );
+
+			$ingest_request = new Ingest( $publisher_id, $url );
 
 			$response = $ingest_request->response();
 
@@ -1081,6 +1106,8 @@ final class AdminMain {
 				// Unless it was saved again while it was being sent, in which case that save is sent too.
 				delete_post_meta( $post_id, self::INGEST_AFTER_META_KEY, $lease );
 				delete_post_meta( $post_id, self::INGEST_ATTEMPTS_META_KEY );
+
+				self::record_ingested_url( $post_id, $url );
 
 				do_action( self::ACTION_API_POST_INGESTED, $post_id, $response ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- False positive; the hook name is a constant defined in this class, with a proper prefix.
 
@@ -1179,7 +1206,7 @@ final class AdminMain {
 	 *
 	 * The removal is sent after the same delay as ingestion, so a post that's published again straight away (e.g.
 	 * trashed by mistake, then restored and published) never leaves Gist.ai. Nothing is queued for a site that isn't
-	 * linked to a publisher, or once MAX_QUEUED_REMOVALS URLs are already queued.
+	 * linked to a publisher.
 	 *
 	 * @param mixed $url     The URL the post had while it was published (anything else is ignored).
 	 * @param int   $post_id The ID of the post (which may be about to be deleted).
@@ -1194,24 +1221,26 @@ final class AdminMain {
 
 		$remove_after = time() + self::get_min_delay_for_ingestion();
 
-		$queued = self::change_removal_queue(
-			function ( array $queue ) use ( $url, $post_id, $remove_after ): ?array {
+		// A URL that can't be queued (the database refused it) won't be removed, so that's logged and reported as a
+		// failed removal, with no attempts and a response code of 0, rather than lost without a trace.
+		if ( ! RemovalQueue::add( $url, $post_id, $remove_after ) ) {
 
-				if ( ! isset( $queue[ $url ] ) && count( $queue ) >= self::MAX_QUEUED_REMOVALS ) {
-					return null;
-				}
+			global $wpdb;
 
-				$queue[ $url ] = array(
-					'after'    => $remove_after,
-					'attempts' => 0,
-					'post_id'  => $post_id,
-				);
+			$error = '' !== $wpdb->last_error ? $wpdb->last_error : 'the removal queue could not be created';
 
-				return $queue;
-			}
-		);
+			gist_answers_error_log( sprintf( 'Gist Answers: could not queue %s (post %d) for removal from Gist.ai: %s', $url, $post_id, $error ) );
 
-		if ( ! $queued ) {
+			$response = (object) array(
+				'time'        => time(),
+				'code'        => 0,
+				'text'        => $error,
+				'data'        => null,
+				'retry_after' => 0,
+			);
+
+			do_action( self::ACTION_API_POST_REMOVAL_FAILED, $url, $post_id, $response, 0 ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- False positive; the hook name is a constant defined in this class, with a proper prefix.
+
 			return;
 		}
 
@@ -1234,85 +1263,125 @@ final class AdminMain {
 	 * @return void
 	 */
 	private static function dequeue_url_from_removal( mixed $url ): void {
+		if ( is_string( $url ) && '' !== $url ) {
+			RemovalQueue::cancel( $url );
+		}
+	}
 
-		// Checked against the cached queue first, as this runs on every save of an eligible post.
-		if ( ! is_string( $url ) || ! isset( self::get_removal_queue()[ $url ] ) ) {
+	/**
+	 * Get the URL Gist.ai has the given post under, as far as is known.
+	 *
+	 * @param int $post_id The post ID.
+	 *
+	 * @return string The URL, or an empty string if it isn't known.
+	 */
+	private static function get_ingested_url( int $post_id ): string {
+
+		$url = get_post_meta( $post_id, self::INGESTED_URL_META_KEY, true );
+
+		return is_string( $url ) ? $url : '';
+	}
+
+	/**
+	 * Check whether the Gist API accepted the last time the given post was sent for ingestion.
+	 *
+	 * @param int $post_id The post ID.
+	 *
+	 * @return bool True if it was accepted, false otherwise (or if it was never sent).
+	 */
+	private static function was_ingested( int $post_id ): bool {
+
+		$response = get_post_meta( $post_id, self::INGEST_RESPONSE_META_KEY, true );
+
+		if ( is_array( $response ) ) {
+			$response = (object) $response;
+		}
+
+		return is_object( $response ) && 'accepted' === self::get_ingest_outcome( intval( $response->code ?? 0 ) );
+	}
+
+	/**
+	 * Get the URL to remove from Gist.ai for a post that stopped being eligible: the one Gist.ai has it under, if
+	 * that's known, or else the URL the post had while it was eligible.
+	 *
+	 * @param int     $post_id The post ID.
+	 * @param WP_Post $post    The post, as it was while it was eligible.
+	 *
+	 * @return mixed The URL (or whatever get_permalink() returned).
+	 */
+	private static function get_url_to_remove( int $post_id, WP_Post $post ): mixed {
+
+		$url = self::get_ingested_url( $post_id );
+
+		return '' !== $url ? $url : get_permalink( $post );
+	}
+
+	/**
+	 * Note that Gist.ai accepted the given post under the given URL, and if it had the post under another URL, queue
+	 * that one for removal, so the post isn't in Gist.ai under both.
+	 *
+	 * The old URL is only removed once the new one is accepted, so the post is never missing from Gist.ai meanwhile.
+	 * It isn't removed if it now belongs to another eligible post (one published at it since), as that post is in
+	 * Gist.ai under it.
+	 *
+	 * @param int   $post_id The post ID.
+	 * @param mixed $url     The URL the post was sent under (anything else is ignored).
+	 *
+	 * @return void
+	 */
+	private static function record_ingested_url( int $post_id, mixed $url ): void {
+
+		if ( ! is_string( $url ) || '' === $url ) {
 			return;
 		}
 
-		self::change_removal_queue(
-			function ( array $queue ) use ( $url ): array {
-				unset( $queue[ $url ] );
-				return $queue;
-			}
-		);
+		$previous = self::get_ingested_url( $post_id );
+
+		if ( '' !== $previous && $previous !== $url && ! self::is_url_of_another_eligible_post( $previous, $post_id ) ) {
+			self::maybe_enqueue_url_for_removal( $previous, $post_id );
+		}
+
+		update_post_meta( $post_id, self::INGESTED_URL_META_KEY, $url );
 	}
 
 	/**
-	 * Get the queued removals.
+	 * Check whether the given URL is now the URL of an eligible post other than the given one.
 	 *
-	 * @return array<string, array<string, int>> The queued removals, keyed by URL (see REMOVAL_QUEUE_OPTION).
+	 * @param string $url     The URL.
+	 * @param int    $post_id The ID of the post the URL used to belong to.
+	 *
+	 * @return bool True if another eligible post has the URL, false otherwise.
 	 */
-	private static function get_removal_queue(): array {
+	private static function is_url_of_another_eligible_post( string $url, int $post_id ): bool {
 
-		$queue = get_option( self::REMOVAL_QUEUE_OPTION, array() );
+		$other_id = url_to_postid( $url ); // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.url_to_postid_url_to_postid -- Only runs from WP-Cron, once for each post ingested under a new URL, and must see the current posts rather than a cached answer.
 
-		return is_array( $queue ) ? $queue : array();
-	}
-
-	/**
-	 * Change the removal queue, as read afresh from the database, so a change another request made since this one
-	 * last read it isn't lost (as it could be while WP-Cron spends several seconds sending removals).
-	 *
-	 * @param callable $change Receives the queue, and returns the changed queue, or null to leave it as it is.
-	 *
-	 * @return bool True if the queue was changed, false otherwise.
-	 */
-	private static function change_removal_queue( callable $change ): bool {
-
-		wp_cache_delete( self::REMOVAL_QUEUE_OPTION, 'options' );
-
-		$queue   = self::get_removal_queue();
-		$changed = $change( $queue );
-
-		if ( ! is_array( $changed ) || $changed === $queue ) {
+		if ( $other_id <= 0 || $other_id === $post_id ) {
 			return false;
 		}
 
-		if ( array() === $changed ) {
-			return delete_option( self::REMOVAL_QUEUE_OPTION );
-		}
+		$other = get_post( $other_id );
 
-		return update_option( self::REMOVAL_QUEUE_OPTION, $changed, false );
+		return $other instanceof WP_Post && self::should_enqueue_post_for_ingestion( $other_id, $other ) && get_permalink( $other ) === $url;
 	}
 
 	/**
-	 * Replace (or, given null, remove) a queued removal, but only if it's still due when it was, so that a URL queued
-	 * again meanwhile (because it was published and removed again) is sent again.
+	 * After Gist.ai accepts the removal of a post's URL, queue the post for ingestion again if it was published again
+	 * at that URL while the removal was being sent (too late to cancel it), so it doesn't stay out of Gist.ai until
+	 * it's next saved.
 	 *
-	 * @param string     $url      The queued URL.
-	 * @param int        $expected When the removal was due, as read.
-	 * @param array|null $entry    The replacement entry, or null to remove it.
+	 * @param string $url     The URL that was removed.
+	 * @param int    $post_id The ID of the post it belonged to (which may no longer exist).
 	 *
-	 * @return bool True if the queue was changed, false otherwise.
+	 * @return void
 	 */
-	private static function update_queued_removal( string $url, int $expected, ?array $entry ): bool {
-		return self::change_removal_queue(
-			function ( array $queue ) use ( $url, $expected, $entry ): ?array {
+	private static function maybe_ingest_again_after_removal( string $url, int $post_id ): void {
 
-				if ( ! isset( $queue[ $url ] ) || intval( $queue[ $url ]['after'] ?? 0 ) !== $expected ) {
-					return null;
-				}
+		$post = $post_id > 0 ? get_post( $post_id ) : null;
 
-				if ( null === $entry ) {
-					unset( $queue[ $url ] );
-				} else {
-					$queue[ $url ] = $entry;
-				}
-
-				return $queue;
-			}
-		);
+		if ( $post instanceof WP_Post && self::should_enqueue_post_for_ingestion( $post_id, $post ) && get_permalink( $post ) === $url ) {
+			self::maybe_enqueue_post_for_ingestion( $post_id, $post );
+		}
 	}
 
 	/**
@@ -1327,30 +1396,27 @@ final class AdminMain {
 			return null;
 		}
 
-		$queue = self::get_removal_queue();
-
-		if ( array() === $queue ) {
-			return null;
-		}
-
-		return min( array_map( fn ( $entry ) => intval( $entry['after'] ?? 0 ), $queue ) );
+		return RemovalQueue::get_next_due();
 	}
 
 	/**
 	 * Send the queued removals that are due to the Gist API, retrying and giving up on them as ingestion does (see
 	 * ingest_queued_posts()).
 	 *
-	 * Removals aren't claimed before they're sent, as removing a URL twice does no harm, so two WP-Cron runs at the
-	 * same time may both send one.
+	 * Each removal is claimed just before it's sent, by moving its due time INGEST_LEASE_DURATION ahead, but only while
+	 * it's still queued and due when it was read. So a removal cancelled meanwhile (because its post was published
+	 * again) isn't sent, one queued afresh waits for its new delay, and two WP-Cron runs at the same time can't both
+	 * send it. A removal only leaves the queue once the API accepts it (or it's given up on); if the request dies
+	 * first, the removal is sent again once the lease runs out.
 	 *
 	 * @return int|null When the queue is next due (see ingest_queued_posts()), or null if nothing is left queued, or
 	 *                  the site has no publisher to send removals for.
 	 */
 	private static function remove_queued_urls(): ?int {
 
-		$queue = self::get_removal_queue();
+		$next_remove_after = RemovalQueue::get_next_due();
 
-		if ( array() === $queue ) {
+		if ( null === $next_remove_after ) {
 			return null;
 		}
 
@@ -1362,10 +1428,8 @@ final class AdminMain {
 
 		$now = time();
 
-		$due = array_filter( $queue, fn ( $entry ) => intval( $entry['after'] ?? 0 ) <= $now );
-
-		if ( array() === $due ) {
-			return self::get_next_remove_after();
+		if ( $next_remove_after > $now ) {
+			return $next_remove_after;
 		}
 
 		// Nothing is sent while the token can't be confirmed, but the queue is kept, and tried again.
@@ -1373,22 +1437,24 @@ final class AdminMain {
 			return $now + self::INGEST_RETRY_DELAY;
 		}
 
-		uasort( $due, fn ( $a, $b ) => intval( $a['after'] ?? 0 ) <=> intval( $b['after'] ?? 0 ) );
-
 		$resume_delay = MINUTE_IN_SECONDS;
 
 		$started = microtime( true );
 
-		foreach ( array_slice( $due, 0, self::get_max_posts_for_ingestion(), true ) as $url => $entry ) {
+		foreach ( RemovalQueue::get_due( $now, self::get_max_posts_for_ingestion() ) as $entry ) {
 
 			if ( microtime( true ) - $started >= self::INGEST_TIME_BUDGET ) {
 				break;
 			}
 
-			$url      = strval( $url );
-			$after    = intval( $entry['after'] ?? 0 );
-			$post_id  = intval( $entry['post_id'] ?? 0 );
-			$attempts = intval( $entry['attempts'] ?? 0 ) + 1;
+			$url      = $entry['url'];
+			$post_id  = $entry['post_id'];
+			$attempts = $entry['attempts'] + 1;
+			$claimed  = time() + self::INGEST_LEASE_DURATION;
+
+			if ( ! RemovalQueue::move( $url, $entry['after'], $claimed, $entry['attempts'] ) ) {
+				continue;
+			}
 
 			$response = ( new RemoveIngested( $publisher_id, $url ) )->response();
 
@@ -1396,7 +1462,7 @@ final class AdminMain {
 
 			if ( 'accepted' === $outcome ) {
 
-				self::update_queued_removal( $url, $after, null );
+				RemovalQueue::delete( $url, $claimed );
 
 				/**
 				 * Fires when Gist.ai accepts the removal of a post's URL.
@@ -1407,13 +1473,24 @@ final class AdminMain {
 				 */
 				do_action( self::ACTION_API_POST_REMOVED, $url, $post_id, $response ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.DynamicHooknameFound -- False positive; the hook name is a constant defined in this class, with a proper prefix.
 
+				// Gist.ai no longer has the post under this URL (if that's the one it had).
+				if ( $post_id > 0 ) {
+					delete_post_meta( $post_id, self::INGESTED_URL_META_KEY, $url );
+				}
+
+				self::maybe_ingest_again_after_removal( $url, $post_id );
+
 				continue;
 			}
 
 			// The token was rejected: the removal keeps its place (without using up an attempt), and nothing more is
 			// sent until the token can be confirmed again.
 			if ( 'unauthorized' === $outcome ) {
+
+				RemovalQueue::move( $url, $claimed, $entry['after'], $entry['attempts'] );
+
 				$resume_delay = self::INGEST_RETRY_DELAY;
+
 				break;
 			}
 
@@ -1421,15 +1498,7 @@ final class AdminMain {
 
 				$retry_delay = self::get_ingest_retry_delay( $attempts, intval( $response->retry_after ?? 0 ) );
 
-				self::update_queued_removal(
-					$url,
-					$after,
-					array(
-						'after'    => time() + $retry_delay,
-						'attempts' => $attempts,
-						'post_id'  => $post_id,
-					)
-				);
+				RemovalQueue::move( $url, $claimed, time() + $retry_delay, $attempts );
 
 				// The API is struggling (or asked to wait), so the rest wait too, rather than fail in turn.
 				$resume_delay = $retry_delay;
@@ -1438,11 +1507,12 @@ final class AdminMain {
 			}
 
 			// The API rejected the removal, or it couldn't be sent after INGEST_MAX_ATTEMPTS, so it's given up on.
-			if ( self::update_queued_removal( $url, $after, null ) ) {
+			if ( RemovalQueue::delete( $url, $claimed ) ) {
 
 				/**
 				 * Fires when a removal is given up on: the Gist API rejected it, or couldn't be reached after several
-				 * attempts.
+				 * attempts. Also fires, with no attempts, when a URL can't be queued for removal at all (see
+				 * maybe_enqueue_url_for_removal()).
 				 *
 				 * @param string $url      The URL that wasn't removed.
 				 * @param int    $post_id  The post ID (the post may no longer exist).
@@ -1453,7 +1523,7 @@ final class AdminMain {
 			}
 		}
 
-		$next_remove_after = self::get_next_remove_after();
+		$next_remove_after = RemovalQueue::get_next_due();
 
 		// Removals that were due but weren't sent are sent later, rather than straight away.
 		if ( null !== $next_remove_after && $next_remove_after <= time() ) {
@@ -1536,8 +1606,9 @@ final class AdminMain {
 			if ( $delete_post_meta ) {
 				delete_post_meta_by_key( self::INGEST_AFTER_META_KEY );
 				delete_post_meta_by_key( self::INGEST_RESPONSE_META_KEY );
+				delete_post_meta_by_key( self::INGESTED_URL_META_KEY );
 				delete_post_meta_by_key( self::INGEST_ATTEMPTS_META_KEY );
-				delete_option( self::REMOVAL_QUEUE_OPTION );
+				RemovalQueue::drop();
 			}
 
 			if ( ! empty( $blog_id ) && is_multisite() ) {

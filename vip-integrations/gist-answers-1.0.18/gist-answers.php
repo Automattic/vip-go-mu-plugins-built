@@ -14,7 +14,7 @@
  * Plugin Name:        Gist Answers
  * Plugin URI:         https://gist.ai/
  * Description:        Integrates Gist.ai with WordPress to sync publisher content, configure answer experiences, and display AI-powered Gist answer widgets on your site.
- * Version:            1.0.17
+ * Version:            1.0.18
  * Requires at least:  6.8
  * Requires PHP:       8.0
  * Author:             ProRata.AI
@@ -40,7 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GIST_ANSWERS_VERSION', '1.0.17' );
+define( 'GIST_ANSWERS_VERSION', '1.0.18' );
 
 define( 'GIST_ANSWERS_BUILD_ENVIRONMENT', 'production' );
 

@@ -49,18 +49,35 @@ $wizard_content_data = is_object( $wizard_content_data ?? null ) ? $wizard_conte
 		<?php endif; ?>
 
 		<?php if ( ! ( $wizard_content_data->hide_connection_form ?? false ) ) : ?>
-			<p>
-				<?php
-				echo wp_kses_post(
-					sprintf(
-						// translators: %s is a mailto link to the Gist Answers support email address.
-						__( 'Connect your WordPress installation to your Gist Answers account. To get started, obtain an API token from %s and enter your API token below.', 'gist-answers' ),
-						CommonMain::get_api_contact_mailto_link(),
-					),
-					'gist-answers',
-				);
-				?>
-			</p>
+			<div class="gist-answers-connection-wizard-intro">
+				<p>
+					<?php
+					echo wp_kses_post(
+						sprintf(
+							// translators: %1$s is a link to the Gist partner click-through agreement, %2$s is a link to the "Getting Started" steps of the Gist user guide.
+							__( 'If you haven\'t requested an API key from Gist yet, request one through our %1$s. To learn more first, see our %2$s.', 'gist-answers' ),
+							'<a href="https://gist.ai/support/ga/wpnewpartner" target="_blank" rel="noopener noreferrer">' . esc_html__( 'partner click-through agreement', 'gist-answers' ) . '</a>',
+							'<a href="https://gist.ai/support/ga/wpuserguide#getting-started" target="_blank" rel="noopener noreferrer">' . esc_html__( '"Getting Started" steps', 'gist-answers' ) . '</a>',
+						),
+					);
+					?>
+				</p>
+
+				<p>
+					<?php
+					echo wp_kses_post(
+						sprintf(
+							// translators: %1$s is the email address API keys are sent from, %2$s is a mailto link to the Gist Answers support email address.
+							__( 'If you already requested an API key but haven\'t received it from %1$s, contact %2$s.', 'gist-answers' ),
+							'answers@gist.ai',
+							CommonMain::get_api_contact_mailto_link(),
+						),
+					);
+					?>
+				</p>
+
+				<p><?php esc_html_e( 'Once you have your API key, enter it in the field below.', 'gist-answers' ); ?></p>
+			</div><!-- .gist-answers-connection-wizard-intro -->
 
 			<?php require GIST_ANSWERS_PLUGIN_DIR . 'templates/forms/gist-connection.php'; ?>
 		<?php endif; ?>

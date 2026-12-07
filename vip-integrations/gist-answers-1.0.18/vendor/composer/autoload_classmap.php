@@ -54,6 +54,7 @@ return array(
     'GistAnswers\\Plugin\\Config' => $baseDir . '/includes/Plugin/Config.php',
     'GistAnswers\\Plugin\\Deactivate' => $baseDir . '/includes/Plugin/Deactivate.php',
     'GistAnswers\\Plugin\\GistURLs' => $baseDir . '/includes/Plugin/GistURLs.php',
+    'GistAnswers\\Plugin\\RemovalQueue' => $baseDir . '/includes/Plugin/RemovalQueue.php',
     'GistAnswers\\Plugin\\SidebarWidget' => $baseDir . '/includes/Plugin/SidebarWidget.php',
     'GistAnswers\\Plugin\\Uninstall' => $baseDir . '/includes/Plugin/Uninstall.php',
     'GistAnswers\\Plugin\\Utilities' => $baseDir . '/includes/Plugin/Utilities.php',

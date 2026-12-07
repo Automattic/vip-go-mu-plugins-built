@@ -2,7 +2,7 @@
     "$schema": "https://wp.org",
     "apiVersion": 3,
     "name": "gist-answers/answer",
-    "version": "1.0.17",
+    "version": "1.0.18",
     "title": "Gist Answer Widget",
     "category": "gist-answers",
     "icon": "list-view",

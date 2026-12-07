@@ -43,7 +43,7 @@ runtime_config:
       help: The API token for your Gist.ai partner account, from answers@gist.ai.
 
 release:
-  plugin_version: 1.0.17
+  plugin_version: 1.0.18
   version_strategy: semantic_versioning
   migration_required: false
-  changelog: "Support question bar widget integration, remove articles when they're deleted in WordPress"
+  changelog: "Fix issues with queueing article deletes, make API key instructions clearer"

@@ -13,6 +13,7 @@ use GistAnswers\API\Credentials;
 use GistAnswers\API\Endpoint;
 use GistAnswers\Model\GistSite;
 use GistAnswers\Model\GistWidget;
+use GistAnswers\Plugin\RemovalQueue;
 use GistAnswers\Plugin\SidebarWidget;
 use WP_Site;
 
@@ -90,7 +91,8 @@ final class CommonMain {
 
 	/**
 	 * When a site is deleted from the network, forget which publisher it was linked to, so that publisher can be
-	 * linked to another site. Also carry on rebuilding the network's map of linked publishers in the background.
+	 * linked to another site, and drop its removal queue along with its other tables. Also carry on rebuilding the
+	 * network's map of linked publishers in the background.
 	 *
 	 * @return void
 	 */
@@ -103,6 +105,8 @@ final class CommonMain {
 				}
 			},
 		);
+
+		add_filter( 'wpmu_drop_tables', array( RemovalQueue::class, 'filter_tables_to_drop' ), 10, 2 );
 
 		add_action(
 			Credentials::PUBLISHER_LINKS_REBUILD_CRON_HOOK,

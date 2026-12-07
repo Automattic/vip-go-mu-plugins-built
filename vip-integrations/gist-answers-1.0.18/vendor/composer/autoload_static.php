@@ -69,6 +69,7 @@ class ComposerStaticInit8ae79a8f2ed85190378b30020615cceb
         'GistAnswers\\Plugin\\Config' => __DIR__ . '/../..' . '/includes/Plugin/Config.php',
         'GistAnswers\\Plugin\\Deactivate' => __DIR__ . '/../..' . '/includes/Plugin/Deactivate.php',
         'GistAnswers\\Plugin\\GistURLs' => __DIR__ . '/../..' . '/includes/Plugin/GistURLs.php',
+        'GistAnswers\\Plugin\\RemovalQueue' => __DIR__ . '/../..' . '/includes/Plugin/RemovalQueue.php',
         'GistAnswers\\Plugin\\SidebarWidget' => __DIR__ . '/../..' . '/includes/Plugin/SidebarWidget.php',
         'GistAnswers\\Plugin\\Uninstall' => __DIR__ . '/../..' . '/includes/Plugin/Uninstall.php',
         'GistAnswers\\Plugin\\Utilities' => __DIR__ . '/../..' . '/includes/Plugin/Utilities.php',
