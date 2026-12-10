@@ -3,6 +3,6 @@
 		'@wordpress/interactivity',
 		'jetpack-search/store'
 	),
-	'version' => 'bad8fe0d5a1a5d7f52c0',
+	'version' => '48fa09fb43b18c05a2b6',
 	'type' => 'module'
 );

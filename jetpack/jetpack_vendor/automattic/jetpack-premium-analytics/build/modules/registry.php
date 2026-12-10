@@ -13,6 +13,11 @@ return array(
 		'asset' => 'data/index.min.asset.php',
 	),
 	array(
+		'id' => '@jetpack-premium-analytics/error-reporting',
+		'path' => 'error-reporting/index',
+		'asset' => 'error-reporting/index.min.asset.php',
+	),
+	array(
 		'id' => '@jetpack-premium-analytics/externals',
 		'path' => 'externals/index',
 		'asset' => 'externals/index.min.asset.php',
@@ -26,6 +31,11 @@ return array(
 		'id' => '@jetpack-premium-analytics/init',
 		'path' => 'init/index',
 		'asset' => 'init/index.min.asset.php',
+	),
+	array(
+		'id' => '@jetpack-premium-analytics/parsely-promo-card',
+		'path' => 'parsely-promo-card/index',
+		'asset' => 'parsely-promo-card/index.min.asset.php',
 	),
 	array(
 		'id' => '@jetpack-premium-analytics/sdk',

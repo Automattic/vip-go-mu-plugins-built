@@ -13,6 +13,8 @@ use Automattic\Jetpack\Stats_Admin\Main as Stats_Admin_Main;
 use Automattic\Jetpack\Status;
 use Automattic\Jetpack\Waf\Brute_Force_Protection\Brute_Force_Protection;
 use Automattic\Jetpack\Waf\Brute_Force_Protection\Brute_Force_Protection_Shared_Functions;
+use Automattic\Jetpack\Waf\Waf_Multisite;
+use Automattic\Jetpack\Waf\Waf_Rules_Manager;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit( 0 );
@@ -84,6 +86,11 @@ class Jetpack_Core_API_Module_Toggle_Endpoint extends Jetpack_Core_API_XMLRPC_Co
 			);
 		}
 
+		$waf_error = self::get_waf_module_error( $module_slug );
+		if ( $waf_error ) {
+			return $waf_error;
+		}
+
 		if ( ! Jetpack_Plan::supports( $module_slug ) ) {
 			return new WP_Error(
 				'not_supported',
@@ -114,6 +121,16 @@ class Jetpack_Core_API_Module_Toggle_Endpoint extends Jetpack_Core_API_XMLRPC_Co
 			esc_html__( 'The requested Jetpack module could not be activated.', 'jetpack' ),
 			array( 'status' => 424 )
 		);
+	}
+
+	/**
+	 * Why this request can't turn the firewall on or off, if it can't. Another plugin may load an older package.
+	 *
+	 * @param string $module_slug Module slug.
+	 * @return WP_Error|null
+	 */
+	private static function get_waf_module_error( $module_slug ) {
+		return 'waf' === $module_slug && method_exists( Waf_Multisite::class, 'get_module_error' ) ? Waf_Multisite::get_module_error() : null;
 	}
 
 	/**
@@ -152,6 +169,11 @@ class Jetpack_Core_API_Module_Toggle_Endpoint extends Jetpack_Core_API_XMLRPC_Co
 				esc_html__( 'The requested Jetpack module was not found.', 'jetpack' ),
 				array( 'status' => 404 )
 			);
+		}
+
+		$waf_error = self::get_waf_module_error( $module_slug );
+		if ( $waf_error ) {
+			return $waf_error;
 		}
 
 		if ( ! Jetpack::is_module_active( $module_slug ) ) {
@@ -599,6 +621,16 @@ class Jetpack_Core_API_Data extends Jetpack_Core_API_XMLRPC_Consumer_Endpoint {
 			}
 		}
 
+		// Check every change before saving any. Another plugin may load an older package without this class.
+		$has_multisite_checks = class_exists( Waf_Multisite::class );
+		if ( $has_multisite_checks ) {
+			$params = Waf_Multisite::filter_changes( $params );
+			if ( is_wp_error( $params ) ) {
+				return $params;
+			}
+			Waf_Rules_Manager::take_rebuild_error();
+		}
+
 		// Get available module options.
 		$options = Jetpack_Core_Json_Api_Endpoints::get_updateable_data_list(
 			'any' === $request['slug']
@@ -722,7 +754,9 @@ class Jetpack_Core_API_Data extends Jetpack_Core_API_XMLRPC_Consumer_Endpoint {
 					}
 
 					if ( 'en_US' === $value || empty( $value ) ) {
-						return delete_option( 'WPLANG' );
+						delete_option( 'WPLANG' );
+						$updated = '' === get_option( 'WPLANG', '' );
+						break;
 					}
 
 					if ( ! function_exists( 'request_filesystem_credentials' ) ) {
@@ -790,10 +824,12 @@ class Jetpack_Core_API_Data extends Jetpack_Core_API_XMLRPC_Consumer_Endpoint {
 					break;
 
 				case 'jetpack_protect_global_whitelist':
+					_deprecated_argument( 'jetpack/v4/settings', 'jetpack-16.5', esc_html__( 'The jetpack_protect_global_whitelist setting is deprecated. Use jetpack_waf_ip_allow_list instead.', 'jetpack' ) );
 					$updated = Brute_Force_Protection_Shared_Functions::save_allow_list( explode( PHP_EOL, str_replace( array( ' ', ',' ), array( '', "\n" ), $value ) ) );
 
 					if ( is_wp_error( $updated ) ) {
-						$error = $updated->get_error_message();
+						$error   = $updated->get_error_message();
+						$updated = false;
 					}
 					break;
 
@@ -1173,6 +1209,12 @@ class Jetpack_Core_API_Data extends Jetpack_Core_API_XMLRPC_Consumer_Endpoint {
 					$updated = get_option( $option, $default ) != $value // phpcs:ignore Universal.Operators.StrictComparisons.LooseNotEqual -- ensure we support scalars or strings saved by update_option.
 						? update_option( $option, $value )
 						: true;
+
+					$rebuild_error = $has_multisite_checks ? Waf_Rules_Manager::take_rebuild_error() : null;
+					if ( $rebuild_error ) {
+						$updated = false;
+						$error   = $rebuild_error->get_error_message();
+					}
 					break;
 			}
 
@@ -1827,15 +1869,3 @@ function jetpack_do_after_gravatar_hovercards_deactivation() {
 	update_option( 'gravatar_disable_hovercards', 'disabled' );
 }
 add_action( 'jetpack_deactivate_module_gravatar-hovercards', 'jetpack_do_after_gravatar_hovercards_deactivation' );
-
-/**
- * Actions performed only when Markdown is activated through the endpoint call.
- *
- * @since 4.7.0
- */
-function jetpack_do_after_markdown_activation() {
-
-	// When Markdown is activated, enable support for post editing automatically.
-	update_option( 'wpcom_publish_posts_with_markdown', true );
-}
-add_action( 'jetpack_activate_module_markdown', 'jetpack_do_after_markdown_activation' );

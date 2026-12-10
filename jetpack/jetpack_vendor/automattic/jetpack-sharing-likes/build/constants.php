@@ -9,6 +9,6 @@
  */
 
 return array(
-	'version' => '0.6.0',
+	'version' => '0.6.5',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );

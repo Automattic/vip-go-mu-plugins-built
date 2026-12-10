@@ -6,10 +6,7 @@
 // translation files resolve. Never loaded at runtime: the generated PHP
 // loaders are pinned to the .min.js sibling.
 
-__( "Retry", "jetpack-woocommerce-stats-pkg" );
 __( "The response is not a valid JSON response.", "jetpack-woocommerce-stats-pkg" );
-/* translators: %s: number of bookings. */
 _n( "%s Booking", "%s Bookings", 1, "jetpack-woocommerce-stats-pkg" );
-__( "Bookings over time", "jetpack-woocommerce-stats-pkg" );
 __( "Bookings", "jetpack-woocommerce-stats-pkg" );
 __( "We couldn't load bookings. Please try again in a moment.", "jetpack-woocommerce-stats-pkg" );

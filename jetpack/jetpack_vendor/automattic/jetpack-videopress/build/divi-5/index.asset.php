@@ -5,5 +5,5 @@
 		'react',
 		'react-jsx-runtime'
 	),
-	'version' => '157e9463b76a16b95b2a'
+	'version' => '6745a9525fb2268e9dd9'
 );

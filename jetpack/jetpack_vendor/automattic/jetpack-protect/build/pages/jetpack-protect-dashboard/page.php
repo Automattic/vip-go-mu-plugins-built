@@ -88,12 +88,10 @@ function jetpack_protect_get_jetpack_protect_dashboard_menu_items() {
  */
 function jetpack_protect_jetpack_protect_dashboard_preload_data() {
 	// Define paths to preload - same for all pages
-	// This must exactly match the _fields list in packages/core-data/src/entities.js,
+	// This must exactly match the _fields list in packages/core-data/src/entities.ts,
 	// same fields in the same order, or the preload is never consumed.
 	$preload_paths = array(
 		'/?_fields=description,generate_animated_image_subsizes,gmt_offset,home,image_max_bit_depth,image_sizes,image_size_threshold,image_strip_meta,name,site_icon,site_icon_url,site_logo,timezone_string,url,page_for_posts,page_on_front,show_on_front',
-		// WordPress 7.1's bundled core-data requests this list, without generate_animated_image_subsizes.
-		'/?_fields=description,gmt_offset,home,image_max_bit_depth,image_sizes,image_size_threshold,image_strip_meta,name,site_icon,site_icon_url,site_logo,timezone_string,url,page_for_posts,page_on_front,show_on_front',
 		array( '/wp/v2/settings', 'OPTIONS' ),
 	);
 
@@ -166,7 +164,7 @@ function jetpack_protect_jetpack_protect_dashboard_render_page() {
 		// This script serves two purposes:
 		// 1. It ensures all the globals that are made available to the modules are loaded.
 		// 2. It initializes the boot module as an inline script.
-		wp_register_script( 'jetpack-protect-dashboard-prerequisites', '', $asset['dependencies'], $asset['version'], true );
+		wp_register_script( 'jetpack-protect-dashboard-prerequisites', false, $asset['dependencies'], $asset['version'], true );
 
 		// Add inline script to initialize the app
 		$init_modules = ["@jetpack-protect/init"];

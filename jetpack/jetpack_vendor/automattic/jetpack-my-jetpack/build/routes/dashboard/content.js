@@ -6,58 +6,51 @@
 // translation files resolve. Never loaded at runtime: the generated PHP
 // loaders are pinned to the .min.js sibling.
 
-/* Translators: %s refers to a browser-supplied error message (hopefully already in the right language) */
+__( "Jetpack Logo", "jetpack-my-jetpack" );
+__( "An Automattic Airline", "jetpack-my-jetpack" );
+__( "Loading", "jetpack-my-jetpack" );
+__( "Keyboard shortcut: %s", "jetpack-my-jetpack" );
+__( "(opens in a new tab)", "jetpack-my-jetpack" );
+__( "Close", "jetpack-my-jetpack" );
+__( "Dismiss", "jetpack-my-jetpack" );
+__( "Required", "jetpack-my-jetpack" );
+__( "Optional", "jetpack-my-jetpack" );
+__( "More details follow the field.", "jetpack-my-jetpack" );
+__( "More details follow.", "jetpack-my-jetpack" );
+__( "Select", "jetpack-my-jetpack" );
+__( "Features", "jetpack-my-jetpack" );
+__( "Help", "jetpack-my-jetpack" );
+__( "Jetpack", "jetpack-my-jetpack" );
+__( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
+__( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
+__( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
+__( "By continuing you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site’s data</shareDetailsLink> with us. We’ll check if that email is linked to an existing WordPress.com account or create a new one instantly.", "jetpack-my-jetpack" );
+__( "Sections", "jetpack-my-jetpack" );
+__( "There was an error testing Jetpack. Error: %s", "jetpack-my-jetpack" );
+__( "Included", "jetpack-my-jetpack" );
+__( "Not included", "jetpack-my-jetpack" );
+__( "Coming soon", "jetpack-my-jetpack" );
+__( "%s coming soon", "jetpack-my-jetpack" );
+__( "%s not included", "jetpack-my-jetpack" );
+__( "Reduced pricing is a limited offer for the first year and renews at regular price.", "jetpack-my-jetpack" );
 __( "Received invalid response while communicating with your WordPress site: %s", "jetpack-my-jetpack" );
-/* Translators: %d refers to numeric HTTP error code */
 __( "HTTP %d error received while communicating with the server.", "jetpack-my-jetpack" );
 __( "Your site's REST API does not seem to be accessible. Jetpack Boost requires access to your REST API in order to receive site performance scores. Please make sure that your site's REST API is active and accessible, and try again.", "jetpack-my-jetpack" );
-/* Translators: %s refers to a string representation of an error object containing useful debug information */
 __( "An error occurred while trying to communicate with the site REST API. Extra debug info: %s", "jetpack-my-jetpack" );
 __( "Timed out", "jetpack-my-jetpack" );
 __( "An unknown error occurred while requesting metrics", "jetpack-my-jetpack" );
 __( "Invalid response while requesting metrics", "jetpack-my-jetpack" );
 __( "Timed out while waiting for speed-score.", "jetpack-my-jetpack" );
-__( "Jetpack Logo", "jetpack-my-jetpack" );
-__( "An Automattic Airline", "jetpack-my-jetpack" );
-__( "Loading", "jetpack-my-jetpack" );
-/* translators: %s: keyboard shortcut. */
-__( "Keyboard shortcut: %s", "jetpack-my-jetpack" );
-/* translators: accessibility text appended to link text */
-__( "(opens in a new tab)", "jetpack-my-jetpack" );
-__( "Features", "jetpack-my-jetpack" );
-__( "Help", "jetpack-my-jetpack" );
-__( "Jetpack", "jetpack-my-jetpack" );
-__( "An error occurred. Please try again.", "jetpack-my-jetpack" );
-/* translators: %1$s is button label 1 and %2$s is button label 2 */
-__( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
-__( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
-/* translators: %s is a button label */
-__( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
-__( "By continuing you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site’s data</shareDetailsLink> with us. We’ll check if that email is linked to an existing WordPress.com account or create a new one instantly.", "jetpack-my-jetpack" );
-__( "Sections", "jetpack-my-jetpack" );
-/* translators: %s: an error message. */
-__( "There was an error testing Jetpack. Error: %s", "jetpack-my-jetpack" );
-__( "Included", "jetpack-my-jetpack" );
-__( "Not included", "jetpack-my-jetpack" );
-__( "Coming soon", "jetpack-my-jetpack" );
-/* translators: %s: Name of the current feature */
-__( "%s coming soon", "jetpack-my-jetpack" );
-/* translators: %s: Name of the current feature */
-__( "%s not included", "jetpack-my-jetpack" );
-__( "Reduced pricing is a limited offer for the first year and renews at regular price.", "jetpack-my-jetpack" );
 __( "Desktop score", "jetpack-my-jetpack" );
 __( "Mobile score", "jetpack-my-jetpack" );
 __( "/month, paid yearly", "jetpack-my-jetpack" );
 __( "% off", "jetpack-my-jetpack" );
 __( "% off the first year", "jetpack-my-jetpack" );
-__( "Dismiss", "jetpack-my-jetpack" );
+__( "Dismiss banner", "jetpack-my-jetpack" );
 __( "Select period", "jetpack-my-jetpack" );
-/* translators: %1$s: What the control picks, such as "Date range". %2$s: The selected period, such as "Last 30 days". */
 __( "%1$s: %2$s", "jetpack-my-jetpack" );
 __( "Previous period", "jetpack-my-jetpack" );
 __( "Next period", "jetpack-my-jetpack" );
-__( "More details follow the field.", "jetpack-my-jetpack" );
-__( "Select", "jetpack-my-jetpack" );
 __( "Need help? <a>Get in touch</a>.", "jetpack-my-jetpack" );
 __( "The account that purchased the plan and the account managing this site are different.", "jetpack-my-jetpack" );
 __( "Follow these <a>steps</a> to resolve it.", "jetpack-my-jetpack" );
@@ -71,15 +64,15 @@ __( "To use Jetpack on both sites, please <a>buy another license</a>.", "jetpack
 __( "Your site already has an active Jetpack plan of equal or higher value.", "jetpack-my-jetpack" );
 __( "It looks like your website already has a Jetpack plan that’s equal to or better than the one you’re trying to activate.", "jetpack-my-jetpack" );
 __( "You can either use this license on a different site or cancel your current plan for a refund.", "jetpack-my-jetpack" );
+__( "This site has a Jetpack product that includes more than Jetpack Pro, so Pro can’t replace it. You can use this license on another site, or contact us.", "jetpack-my-jetpack" );
+__( "A Jetpack product on this site belongs to another WordPress.com account, so Jetpack Pro can’t be activated here. Contact us and we’ll help you sort it out.", "jetpack-my-jetpack" );
 __( "The subscription is no longer active or has expired. Please purchase a new license.", "jetpack-my-jetpack" );
 __( "Unable to validate this license key.", "jetpack-my-jetpack" );
 __( "Please take a moment to check the license key from your purchase confirmation email—it might have a small typo.", "jetpack-my-jetpack" );
-/* translators: %s is the Jetpack product name, i.e.- Jetpack Backup, Jetpack Boost, etc., which the product name should not be translated. */
 __( "We’re sorry, %s is not compatible with multisite WordPress installations at this time.", "jetpack-my-jetpack" );
 __( "This Jetpack plan doesn’t work with Multisite WordPress setups. Please use it on a single-site installation or consider canceling for a refund.", "jetpack-my-jetpack" );
 __( "License key", "jetpack-my-jetpack" );
 __( "Fetching available licenses…", "jetpack-my-jetpack" );
-/* translators: %1$s: the product name, %2$s: the license key */
 __( "%1$s - %2$s", "jetpack-my-jetpack" );
 __( "I want to add a license key manually", "jetpack-my-jetpack" );
 __( "Select a license key", "jetpack-my-jetpack" );
@@ -114,7 +107,6 @@ __( "You're all set!", "jetpack-my-jetpack" );
 __( "Jetpack Pro is active!", "jetpack-my-jetpack" );
 __( "View latest backup", "jetpack-my-jetpack" );
 __( "Configure search", "jetpack-my-jetpack" );
-/* Translators: %s is the user's display name. */
 __( "Hey, %s", "jetpack-my-jetpack" );
 __( "You have been gifted a Jetpack Golden Token.", "jetpack-my-jetpack" );
 __( "This unlocked a lifetime of Jetpack powers for your website. Your exclusive Jetpack Experience is already active.", "jetpack-my-jetpack" );
@@ -130,25 +122,23 @@ __( "Automated scanning and one‑click fixes to keep your site ahead of securit
 __( "Explore your new powers", "jetpack-my-jetpack" );
 __( "An unknown error occurred during license activation. Please try again.", "jetpack-my-jetpack" );
 __( "This is not a valid license key. Please try again.", "jetpack-my-jetpack" );
-/* translators: %s is the name of the information being fetched, e.g. "site purchases". */
 __( "There was an error fetching your %s information. Check your site connectivity and try again.", "jetpack-my-jetpack" );
+__( "Your browser couldn’t complete the request to your site. A firewall, CDN or redirect may be interfering. Reload the page and try again.", "jetpack-my-jetpack" );
+__( "Your site’s REST API couldn’t be reached. A security plugin or server rule may be blocking it.", "jetpack-my-jetpack" );
+__( "Your site sent an unexpected response. Another plugin or a PHP error may be adding extra output; your site’s error log, or temporarily deactivating other plugins, can show which.", "jetpack-my-jetpack" );
+__( "Your session expired. Reload the page and try again.", "jetpack-my-jetpack" );
+__( "You don’t have permission to do this. Ask a site administrator.", "jetpack-my-jetpack" );
+__( "Your site’s server ran into a problem. Try again in a few minutes. If it keeps happening, your site’s error log may show the cause.", "jetpack-my-jetpack" );
 __( "Unavailable in <a>Offline Mode</a>", "jetpack-my-jetpack" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com couldn’t make a secure (HTTPS) connection to your site at %s. Its SSL certificate or HTTPS setup may be invalid. Ask your hosting provider to check it.", "jetpack-my-jetpack" );
 __( "WordPress.com couldn’t make a secure (HTTPS) connection to your site. Its SSL certificate or HTTPS setup may be invalid. Ask your hosting provider to check it.", "jetpack-my-jetpack" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com couldn’t reach your site at %s to verify it. Make sure your site is publicly reachable and its domain and SSL certificate are set up correctly. If they are, ask your hosting provider whether they block connections from WordPress.com.", "jetpack-my-jetpack" );
 __( "WordPress.com couldn’t reach your site to verify it. Make sure your site is publicly reachable and its domain and SSL certificate are set up correctly. If they are, ask your hosting provider whether they block connections from WordPress.com.", "jetpack-my-jetpack" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com reached your site at %s, but the connection endpoint was not found. A security plugin or server rule may be blocking xmlrpc.php or the REST API.", "jetpack-my-jetpack" );
 __( "WordPress.com reached your site, but the connection endpoint was not found. A security plugin or server rule may be blocking xmlrpc.php or the REST API.", "jetpack-my-jetpack" );
-/* translators: %1$d is an HTTP status code, e.g. 500; %2$s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com got an error (HTTP %1$d) when it tried to verify your site at %2$s. Your site’s error log may show the cause.", "jetpack-my-jetpack" );
-/* translators: %d is an HTTP status code, e.g. 500. */
 __( "WordPress.com got an error (HTTP %d) when it tried to verify your site. Your site’s error log may show the cause.", "jetpack-my-jetpack" );
-/* translators: %1$s is the site URL WordPress.com tried, e.g. https://example.com; %2$d is an HTTP status code, e.g. 403. */
 __( "Something blocked WordPress.com from verifying your site at %1$s (HTTP %2$d). Try again in a minute. If it keeps happening, a firewall or security rule is usually the cause: ask your hosting provider to allow connections from WordPress.com.", "jetpack-my-jetpack" );
-/* translators: %d is an HTTP status code, e.g. 403. */
 __( "Something blocked WordPress.com from verifying your site (HTTP %d). Try again in a minute. If it keeps happening, a firewall or security rule is usually the cause: ask your hosting provider to allow connections from WordPress.com.", "jetpack-my-jetpack" );
 __( "Your site is on a private network, so WordPress.com can’t reach it. Jetpack can only connect sites that are publicly accessible.", "jetpack-my-jetpack" );
 __( "Your site’s address is on WordPress.com. Jetpack connects WordPress sites hosted elsewhere, so it can’t connect this one.", "jetpack-my-jetpack" );
@@ -163,33 +153,25 @@ __( "PHP’s XML extension isn’t available on your site, and Jetpack needs it 
 __( "WordPress.com couldn’t read your site’s response. Another plugin may be adding extra output to xmlrpc.php. Try deactivating other plugins.", "jetpack-my-jetpack" );
 __( "The connection attempt expired or was interrupted, for example by another connection attempt at the same time. Please try again.", "jetpack-my-jetpack" );
 __( "WordPress.com couldn’t register your site right now. Please try again in a few minutes, and contact support if it keeps happening.", "jetpack-my-jetpack" );
-__( "The connection request got an unexpected response. Another plugin or a PHP error may be adding extra output; your site’s error log, or temporarily deactivating other plugins, can show which.", "jetpack-my-jetpack" );
-__( "Your site’s REST API couldn’t be reached. A security plugin or server rule may be blocking it.", "jetpack-my-jetpack" );
-__( "Your browser couldn’t complete the request to your site. A firewall, CDN or redirect may be interfering. Reload the page and try again.", "jetpack-my-jetpack" );
-__( "Your session expired. Reload the page and try again.", "jetpack-my-jetpack" );
-__( "A critical error stopped the connection. Your site’s error log has the details.", "jetpack-my-jetpack" );
 __( "Only site administrators can connect this site. Ask an administrator to connect it.", "jetpack-my-jetpack" );
 __( "Your site couldn’t reach WordPress.com. Ask your hosting provider to allow outgoing connections from your site to jetpack.wordpress.com.", "jetpack-my-jetpack" );
 __( "WordPress.com is temporarily unavailable. Please try again in a minute.", "jetpack-my-jetpack" );
 __( "Your site got an unexpected response from WordPress.com. If your hosting provider filters outgoing connections, ask them to allow jetpack.wordpress.com.", "jetpack-my-jetpack" );
 __( "WordPress.com returned an unexpected response when registering your site. Please try again in a minute.", "jetpack-my-jetpack" );
+__( "An error occurred. Please try again.", "jetpack-my-jetpack" );
 __( "Over 5 million WordPress sites are faster and more secure", "jetpack-my-jetpack" );
 __( "Set up Jetpack", "jetpack-my-jetpack" );
 __( "Your account (connection owner)", "jetpack-my-jetpack" );
-/* translators: %s is the display name of the Jetpack connection owner. */
 __( "Connection owner's account (%s)", "jetpack-my-jetpack" );
 __( "Connection owner's account", "jetpack-my-jetpack" );
 __( "Your account", "jetpack-my-jetpack" );
 __( "Another user's account", "jetpack-my-jetpack" );
 __( "User connection", "jetpack-my-jetpack" );
 __( "Site connection", "jetpack-my-jetpack" );
-/* translators: %s is what the error applies to, e.g. "Site connection" or "Your account". */
 __( "Jetpack Connection error: %s", "jetpack-my-jetpack" );
-/* translators: %d is the number of connection errors found. */
 _n( "%d Jetpack Connection error", "%d Jetpack Connection errors", 1, "jetpack-my-jetpack" );
 __( "Jetpack Connection error", "jetpack-my-jetpack" );
 __( "Still having trouble? <link>Contact Jetpack Support</link>.", "jetpack-my-jetpack" );
-/* translators: %s: the error. */
 __( "There was an error reconnecting Jetpack. Error: %s", "jetpack-my-jetpack" );
 __( "Take Action", "jetpack-my-jetpack" );
 __( "Restore Connection", "jetpack-my-jetpack" );
@@ -236,6 +218,153 @@ __( "There was some trouble disconnecting your user account, your Jetpack plugin
 __( "There was some trouble disconnecting your user account, your Jetpack plugin(s) may be outdated. Please ask a site admin to update Jetpack", "jetpack-my-jetpack" );
 __( "Disconnect your user account", "jetpack-my-jetpack" );
 __( "Are you sure you want to disconnect your WordPress.com account?", "jetpack-my-jetpack" );
+_x( "This store is registered with WordPress.com at", "WooCommerce store", "jetpack-my-jetpack" );
+__( "This site is registered with WordPress.com at", "jetpack-my-jetpack" );
+__( "It now loads at", "jetpack-my-jetpack" );
+__( "Your site couldn’t be registered with WordPress.com again, so it is now disconnected. Try again to connect it, or connect it later in Settings › Connectors, under Jetpack Connection.", "jetpack-my-jetpack" );
+__( "This site is no longer in Safe Mode, for example because it was resolved in another tab. Reload the page.", "jetpack-my-jetpack" );
+__( "<link>Get help with Safe Mode</link>", "jetpack-my-jetpack" );
+__( "What is <z />?", "jetpack-my-jetpack" );
+__( "What should happen to this copy?", "jetpack-my-jetpack" );
+__( "Was <x /> recently replaced with content from <z />?", "jetpack-my-jetpack" );
+__( "Update address", "jetpack-my-jetpack" );
+__( "Updating…", "jetpack-my-jetpack" );
+__( "Stay in Safe Mode", "jetpack-my-jetpack" );
+__( "Saving…", "jetpack-my-jetpack" );
+__( "Connect separately", "jetpack-my-jetpack" );
+__( "Connecting…", "jetpack-my-jetpack" );
+__( "Next", "jetpack-my-jetpack" );
+_x( "Another address for this same store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Another address for this same site", "jetpack-my-jetpack" );
+__( "It opens at both. Its address is set dynamically in <code>wp-config.php</code>.", "jetpack-my-jetpack" );
+_x( "Next: why WordPress.com sees two stores, and how to fix it.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Next: why WordPress.com sees two sites, and how to fix it.", "jetpack-my-jetpack" );
+_x( "This store’s old address", "WooCommerce store", "jetpack-my-jetpack" );
+__( "This site’s old address", "jetpack-my-jetpack" );
+_x( "The store moved from there to <x />. Nothing was at <x /> before.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "The site moved from there to <x />. Nothing was at <x /> before.", "jetpack-my-jetpack" );
+__( "This updates the address WordPress.com has on file. Your connection, history, and data stay the same. If <z /> is still running, it will stop syncing and ask this same question.", "jetpack-my-jetpack" );
+_x( "<z /> is this store’s old address", "WooCommerce store", "jetpack-my-jetpack" );
+__( "<z /> is this site’s old address", "jetpack-my-jetpack" );
+_x( "The original store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "The original site", "jetpack-my-jetpack" );
+_x( "This one, <x />, is a copy of it, for example a staging or test store.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "This one, <x />, is a copy of it, for example a staging or test site.", "jetpack-my-jetpack" );
+__( "<z /> keeps its connection, history, and data. Next, you choose what this copy should do.", "jetpack-my-jetpack" );
+_x( "<z /> is the original store, and this one is a copy", "WooCommerce store", "jetpack-my-jetpack" );
+__( "<z /> is the original site, and this one is a copy", "jetpack-my-jetpack" );
+_x( "A copy of this store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "A copy of this site", "jetpack-my-jetpack" );
+_x( "It was made from this one, <x />, for example as its staging store.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "It was made from this one, <x />, for example as its staging site.", "jetpack-my-jetpack" );
+__( "Next, one more question to find the right fix.", "jetpack-my-jetpack" );
+_x( "<z /> is a copy of this store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "<z /> is a copy of this site", "jetpack-my-jetpack" );
+__( "Keep it in Safe Mode", "jetpack-my-jetpack" );
+_x( "Best for a short-lived test store, or a copy that will be pushed back to <z /> after testing. Payments will not be interrupted.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Best for a short-lived test site, or a copy that will be pushed back to <z /> after testing.", "jetpack-my-jetpack" );
+_x( "Some Jetpack features stay off here, including security features such as SSO, the firewall and the site monitor. <z /> is unaffected.", "Jetpack plugin connected", "jetpack-my-jetpack" );
+__( "Features that sync with WordPress.com stay paused here. <z /> is unaffected.", "jetpack-my-jetpack" );
+__( "Give it its own connection", "jetpack-my-jetpack" );
+_x( "Best for a development store you will keep working on, or a copy that needs every feature.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Best for a development site you will keep working on, or a copy that needs every feature.", "jetpack-my-jetpack" );
+__( "This restores its previous connection if it had one, or starts fresh. <z /> is unaffected. If this copy is later pushed over <z />, the connection on <z /> has to be restored. You will sign in to WordPress.com to finish.", "jetpack-my-jetpack" );
+__( "Yes", "jetpack-my-jetpack" );
+__( "For example, staging was pushed live, or a backup of <z /> was restored here.", "jetpack-my-jetpack" );
+__( "This gives <x /> its own connection again, restoring its previous one if it had it. <z /> is unaffected. You will sign in to WordPress.com to finish.", "jetpack-my-jetpack" );
+__( "No", "jetpack-my-jetpack" );
+_x( "Nothing was copied here. <z /> was made from this store.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Nothing was copied here. <z /> was made from this site.", "jetpack-my-jetpack" );
+__( "This updates the address WordPress.com has on file back to <x />. <z /> stops syncing and asks its administrator this same question. Choose “Keep it in Safe Mode” there to keep it as a copy.", "jetpack-my-jetpack" );
+__( "I’m not sure", "jetpack-my-jetpack" );
+_x( "Stay in Safe Mode while you find out. Nothing changes until you decide. Payments will not be interrupted.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Stay in Safe Mode while you find out. Nothing changes until you decide.", "jetpack-my-jetpack" );
+_x( "This is one store with two addresses", "WooCommerce store", "jetpack-my-jetpack" );
+__( "This is one site with two addresses", "jetpack-my-jetpack" );
+_x( "WordPress.com could not confirm that both addresses are the same store. It has to reach each address to check.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "WordPress.com could not confirm that both addresses are the same site. It has to reach each address to check.", "jetpack-my-jetpack" );
+__( "Fix it one of two ways:", "jetpack-my-jetpack" );
+_x( "Give the store one fixed address, in <code>wp-config.php</code> or in Settings › General. If you keep <z />, Safe Mode ends by itself. If you keep <x />, come back here and update the address.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Give the site one fixed address, in <code>wp-config.php</code> or in Settings › General. If you keep <z />, Safe Mode ends by itself. If you keep <x />, come back here and update the address.", "jetpack-my-jetpack" );
+__( "Keep both addresses, and make <x /> reachable from the internet. Then choose Safe Mode in the admin bar to start the checks again. Safe Mode ends once one passes.", "jetpack-my-jetpack" );
+__( "How to set a fixed address", "jetpack-my-jetpack" );
+__( "Stay in Safe Mode for now", "jetpack-my-jetpack" );
+_x( "My store %1$s shows “Jetpack Connection is in Safe Mode”. WordPress.com has it registered at %2$s. Was the store moved, copied or restored recently? If so, from which address to which?", "WooCommerce store", "jetpack-my-jetpack" );
+__( "My site %1$s shows “Jetpack Connection is in Safe Mode”. WordPress.com has it registered at %2$s. Was the site moved, copied or restored recently? If so, from which address to which?", "jetpack-my-jetpack" );
+__( "Stay in Safe Mode while you find out", "jetpack-my-jetpack" );
+_x( "Nothing changes until you decide. The person who hosts or built this store will know what happened. Payments will not be interrupted.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Nothing changes until you decide. The person who hosts or built this site will know what happened.", "jetpack-my-jetpack" );
+__( "Send this to your host or developer", "jetpack-my-jetpack" );
+__( "You can come back and decide at any time from the admin bar.", "jetpack-my-jetpack" );
+__( "From what you saw:", "jetpack-my-jetpack" );
+__( "Its address is set dynamically in <code>wp-config.php</code>, so it may be reachable at more than one address.", "jetpack-my-jetpack" );
+__( "<x /> is an IP address.", "jetpack-my-jetpack" );
+__( "WordPress marks this as a staging site.", "jetpack-my-jetpack" );
+_x( "WordPress does not mark this as a staging or development site.", "Environment type", "jetpack-my-jetpack" );
+_x( "Nothing breaks while you decide. Payments will not be interrupted. You can stay in Safe Mode at any step.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Nothing breaks while you decide. You can stay in Safe Mode at any step.", "jetpack-my-jetpack" );
+__( "Open <z /> in a new tab. What happens?", "jetpack-my-jetpack" );
+_x( "Did this store use to be at <z />?", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Did this site use to be at <z />?", "jetpack-my-jetpack" );
+_x( "Is it this same store, or a separate one?", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Is it this same site, or a separate one?", "jetpack-my-jetpack" );
+_x( "Compare today’s orders or the newest product at both addresses.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Compare the latest post or page at both addresses.", "jetpack-my-jetpack" );
+_x( "Which one do your customers use?", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Which one do your visitors use?", "jetpack-my-jetpack" );
+__( "It brings me back to <x />", "jetpack-my-jetpack" );
+__( "The old address forwards here.", "jetpack-my-jetpack" );
+_x( "Nothing loads, or it is not my store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Nothing loads, or it is not my site", "jetpack-my-jetpack" );
+_x( "A store loads there", "WooCommerce store", "jetpack-my-jetpack" );
+__( "A site loads there", "jetpack-my-jetpack" );
+__( "It looks like this one, or like an older or newer version of it.", "jetpack-my-jetpack" );
+__( "Yes, it moved from there", "jetpack-my-jetpack" );
+__( "No, or I’m not sure", "jetpack-my-jetpack" );
+_x( "<z /> may be a live store that is down right now.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "<z /> may be a live site that is down right now.", "jetpack-my-jetpack" );
+_x( "The same store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "The same site", "jetpack-my-jetpack" );
+__( "A change made here shows up there too.", "jetpack-my-jetpack" );
+_x( "A separate store", "WooCommerce store", "jetpack-my-jetpack" );
+__( "A separate site", "jetpack-my-jetpack" );
+__( "They differ, or a change made here does not show up there.", "jetpack-my-jetpack" );
+__( "This one, <x />, is for testing or development.", "jetpack-my-jetpack" );
+__( "This one, <x />", "jetpack-my-jetpack" );
+__( "<z /> is for testing or development.", "jetpack-my-jetpack" );
+__( "Open %s", "jetpack-my-jetpack" );
+__( "Back to the first screen", "jetpack-my-jetpack" );
+__( "Your answers:", "jetpack-my-jetpack" );
+__( "Change answer:", "jetpack-my-jetpack" );
+__( "Copy message", "jetpack-my-jetpack" );
+__( "Copied", "jetpack-my-jetpack" );
+__( "Back", "jetpack-my-jetpack" );
+__( "What we already know", "jetpack-my-jetpack" );
+__( "Contact support", "jetpack-my-jetpack" );
+__( "Learn more about Safe Mode", "jetpack-my-jetpack" );
+__( "Something else, or not sure? <guide>Work it out step by step</guide>", "jetpack-my-jetpack" );
+__( "Not a copy? Work it out step by step", "jetpack-my-jetpack" );
+__( "Not ready to decide? <later>Stay in Safe Mode for now</later>", "jetpack-my-jetpack" );
+_x( "Features that sync with WordPress.com — like Stats and Backups — are paused in Safe Mode until you resolve this. Payments will not be interrupted.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Features that sync with WordPress.com — like Stats and Backups — are paused in Safe Mode until you resolve this.", "jetpack-my-jetpack" );
+_x( "Features that sync with WordPress.com are paused in Safe Mode until you resolve this. Payments will not be interrupted.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Features that sync with WordPress.com are paused in Safe Mode until you resolve this.", "jetpack-my-jetpack" );
+__( "WordPress marks this as a staging site, so it is treated as a copy of <z />.", "jetpack-my-jetpack" );
+__( "You chose to stay in Safe Mode. Features stay paused until you choose another option below.", "jetpack-my-jetpack" );
+__( "Connected plugins:", "jetpack-my-jetpack" );
+__( "Continue", "jetpack-my-jetpack" );
+__( "Try again", "jetpack-my-jetpack" );
+__( "Jetpack Connection Safe Mode", "jetpack-my-jetpack" );
+__( "Jetpack Connection is in Safe Mode", "jetpack-my-jetpack" );
+__( "Address update started", "jetpack-my-jetpack" );
+__( "WordPress.com is updating the address it has on file to <x />. This usually takes a few minutes.", "jetpack-my-jetpack" );
+__( "If <z /> is still running, it will stop syncing and ask this same question. If this screen is back tomorrow, the update did not finish. Contact support and we will complete it.", "jetpack-my-jetpack" );
+__( "Got it, thanks", "jetpack-my-jetpack" );
+_x( "Features that sync with WordPress.com are paused because this store is registered with WordPress.com at a different address. Payments will not be interrupted. An administrator needs to resolve this.", "WooCommerce store", "jetpack-my-jetpack" );
+__( "Features that sync with WordPress.com are paused because this site is registered with WordPress.com at a different address. An administrator needs to resolve this.", "jetpack-my-jetpack" );
+__( "Jetpack Connection is no longer in Safe Mode", "jetpack-my-jetpack" );
+__( "Reload", "jetpack-my-jetpack" );
+__( "Jetpack Connection is disconnected", "jetpack-my-jetpack" );
 __( "No other connected administrators", "jetpack-my-jetpack" );
 __( "Ownership can only go to an administrator who has connected their WordPress.com account.", "jetpack-my-jetpack" );
 __( "Ask another administrator to connect, then come back here to transfer ownership. <link>How users connect</link>", "jetpack-my-jetpack" );
@@ -244,22 +373,21 @@ __( "Loading administrators…", "jetpack-my-jetpack" );
 __( "Choose a connected administrator to take over this site's connection to WordPress.com.", "jetpack-my-jetpack" );
 __( "New connection owner", "jetpack-my-jetpack" );
 __( "Don't see someone? They need to be an administrator and <link>connect their WordPress.com account</link> first.", "jetpack-my-jetpack" );
-/* translators: %1$s: user login. %2$s: user email address. */
 __( "%1$s (%2$s)", "jetpack-my-jetpack" );
-/* translators: <name/> is replaced with the display name of the administrator taking over. */
+__( "If you need to transfer a plan as well, <link>learn more about how Jetpack plans can be transferred here.</link>", "jetpack-my-jetpack" );
+__( "You'll become the connection owner.", "jetpack-my-jetpack" );
 __( "<name/> will become the connection owner.", "jetpack-my-jetpack" );
-/* translators: %s: display name of the administrator taking over. */
+__( "You'll own the data WordPress.com stores for this site.", "jetpack-my-jetpack" );
 __( "%s will own the data WordPress.com stores for this site.", "jetpack-my-jetpack" );
 __( "You'll stay connected as a regular user.", "jetpack-my-jetpack" );
-/* translators: %s: display name of the administrator taking over. */
 __( "%s needs to confirm protected ownership.", "jetpack-my-jetpack" );
 __( "You're the protected owner of this connection", "jetpack-my-jetpack" );
-/* translators: %s: display name of the administrator taking over. */
 __( "After the transfer, features that need a protected owner stop working until %s confirms they are the new protected owner.", "jetpack-my-jetpack" );
-/* translators: <name/> is replaced with the display name of the administrator taking over. */
+__( "You'll also become the main point of contact for support about that data. <link>Learn about the connection owner</link>", "jetpack-my-jetpack" );
 __( "<name/> also becomes the main point of contact for support about that data. <link>Learn about the connection owner</link>", "jetpack-my-jetpack" );
-/* translators: %s: display name of the new connection owner. */
+__( "You're now the connection owner.", "jetpack-my-jetpack" );
 __( "%s is now the connection owner. You're still connected as a regular user.", "jetpack-my-jetpack" );
+__( "%s is now the connection owner.", "jetpack-my-jetpack" );
 __( "Ownership of this connection is locked and cannot be transferred.", "jetpack-my-jetpack" );
 __( "That user is no longer an administrator, so they cannot take over the connection.", "jetpack-my-jetpack" );
 __( "That user is no longer connected to WordPress.com. Ask them to reconnect, or choose someone else.", "jetpack-my-jetpack" );
@@ -268,11 +396,8 @@ __( "The connection owner could not be changed. Please try again.", "jetpack-my-
 __( "Could not load the administrators who can take over this connection.", "jetpack-my-jetpack" );
 __( "Transfer ownership", "jetpack-my-jetpack" );
 __( "Transfer anyway", "jetpack-my-jetpack" );
-__( "Back", "jetpack-my-jetpack" );
 __( "Transferring ownership…", "jetpack-my-jetpack" );
-__( "Continue", "jetpack-my-jetpack" );
 __( "Manage your Jetpack connection", "jetpack-my-jetpack" );
-__( "Close", "jetpack-my-jetpack" );
 __( "Transfer connection ownership", "jetpack-my-jetpack" );
 __( "At least one user must be connected for your Jetpack products to work properly.", "jetpack-my-jetpack" );
 __( "Disconnect my user account", "jetpack-my-jetpack" );
@@ -291,6 +416,7 @@ __( "Create better content with powerful AI tools", "jetpack-my-jetpack" );
 __( "And more!", "jetpack-my-jetpack" );
 __( "See all Jetpack features", "jetpack-my-jetpack" );
 __( "On the next screen, you can connect with an existing account from any of these services or create a new one.", "jetpack-my-jetpack" );
+__( "Connect Jetpack", "jetpack-my-jetpack" );
 __( "Go back to previous screen", "jetpack-my-jetpack" );
 __( "Failed to evaluate site recommendations", "jetpack-my-jetpack" );
 __( "Failed to save evaluation results. Please try again", "jetpack-my-jetpack" );
@@ -326,53 +452,54 @@ __( "Backup is deactivated", "jetpack-my-jetpack" );
 __( "It appears that the backups have been manually deactivated for the site.", "jetpack-my-jetpack" );
 __( "Backup system error", "jetpack-my-jetpack" );
 __( "Backup has encountered a general system error and was unable to complete the last backup attempt.", "jetpack-my-jetpack" );
-/* translators: %s is the error code coming from the server (formatted, i.e.- first word capitalized, hypen's removed, etc. ) i.e.- 'Invalid credentials', 'File not found', etc. */
 __( "%s error", "jetpack-my-jetpack" );
-/* translators: %s is the error code coming from the server. i.e.- 'invalid-credentials', 'file-not-found', etc. */
 __( "Error code: %s", "jetpack-my-jetpack" );
 __( "Oops! We couldn’t back up your site", "jetpack-my-jetpack" );
-/* Translators: %1$s is the date the last backup took place, i.e.- "Dec 7, 2024" */
 __( "The last backup attempted on %1$s was unsuccessful.", "jetpack-my-jetpack" );
 __( "Check out our troubleshooting guide or contact your hosting provider to resolve the issue.", "jetpack-my-jetpack" );
 __( "Read troubleshooting guide", "jetpack-my-jetpack" );
-__( "Contact support", "jetpack-my-jetpack" );
-/* translators: %1$s: the name of the plugin that has a bad installation. */
 __( "Your installation of %1$s is incomplete. If you installed %1$s from GitHub, please refer to the developer documentation to set up your development environment.", "jetpack-my-jetpack" );
 __( "See documentation", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name (e.g. Jetpack Backup, Jetpack Security, etc.) */
 __( "Your %1$s plan has expired", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name, (e.g. Jetpack Backup, Jetpack Security, etc.) */
 __( "Heads up! Your %1$s plan is about to expire", "jetpack-my-jetpack" );
 __( "Your videos are no longer visible to your viewers, and you won’t be able to upload new content.", "jetpack-my-jetpack" );
 __( "Don’t worry—you can resume your plan anytime to restore your video library and continue uploading.", "jetpack-my-jetpack" );
 __( "Your videos will soon stop showing for your viewers, and you won’t be able to upload new content.", "jetpack-my-jetpack" );
-/* translators: %1$s is the product's expiration date, i.e.- "Nov 11, 2024" */
 __( "To keep everything running smoothly, renew your plan by %1$s!", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name, i.e.- Jetpack Backup, Jetpack Security, etc.. */
 __( "%1$s provides paid features for the following products:", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name, i.e.- Jetpack Backup, Jetpack Security, etc.. */
 __( "Since your %1$s plan is expired, the paid features for these products are no longer available for your site.", "jetpack-my-jetpack" );
 __( "But don’t worry—you can resume your plan to restore your access to your plan’s paid features.", "jetpack-my-jetpack" );
-/* translators: %1$s is the product's expiration date, i.e.- "Nov 11, 2024" */
 __( "Renew your plan by %1$s to continue to have access to the paid features of these products.", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name, i.e.- Jetpack Backup, Jetpack Security, etc.. */
 __( "Your %1$s subcription has expired. The paid features are no longer available.", "jetpack-my-jetpack" );
 __( "Don’t worry—you can resume your plan anytime to restore your access to the upgraded features.", "jetpack-my-jetpack" );
-/* translators: %1$s is the Jetpack product name, i.e.- Jetpack Backup, Jetpack Security, etc.., %2$s is the product's expiration date, i.e.- "Nov 11, 2024". */
 __( "Your %1$s subcription will be expiring soon on %2$s, and the paid features for this product will no longer be available.", "jetpack-my-jetpack" );
 __( "To keep everything running smoothly, renew your plan today!", "jetpack-my-jetpack" );
 __( "Resume my plan", "jetpack-my-jetpack" );
 __( "Renew my plan", "jetpack-my-jetpack" );
 __( "Learn more", "jetpack-my-jetpack" );
-/* translators: %s is either the product name, i.e.- "Jetpack Backup" or the word "Plugins". */
+__( "<s>Your Jetpack has a glitch.</s> We’re sorry for the inconvenience. Please try again later, if the issue continues please contact support with this message: %s", "jetpack-my-jetpack" );
+__( "Cheatin' uh?", "jetpack-my-jetpack" );
+__( "<p>Would you mind telling us why you did not complete the Jetpack connection in this <a>2 question survey</a>?</p><p>A Jetpack connection is required for our free security and traffic features to work.</p>", "jetpack-my-jetpack" );
+__( "You need to stay logged in to your WordPress blog while you authorize Jetpack.", "jetpack-my-jetpack" );
+__( "We had an issue connecting Jetpack; deactivate then reactivate the Jetpack plugin, then connect again.", "jetpack-my-jetpack" );
+__( "There was an issue connecting your Jetpack. Please click \"Connect to WordPress.com\" again.", "jetpack-my-jetpack" );
+__( "Your website needs to be publicly accessible to use Jetpack: %s", "jetpack-my-jetpack" );
+__( "This site can't be connected to WordPress.com because it violates our <a>Terms of Service</a>.", "jetpack-my-jetpack" );
+__( "<s>Your Jetpack has a glitch.</s> Connecting this site with WordPress.com is not possible. This usually means your site is not publicly accessible (localhost).", "jetpack-my-jetpack" );
+__( "WordPress.com is currently having problems and is unable to fuel up your Jetpack. Please try again later.", "jetpack-my-jetpack" );
+__( "Jetpack could not contact WordPress.com: %s. This usually means something is incorrectly configured on your web host.", "jetpack-my-jetpack" );
+__( "Welcome to <s>Jetpack %s</s>!", "jetpack-my-jetpack" );
+__( "Your Jetpack is already connected.", "jetpack-my-jetpack" );
+__( "You're fueled up and ready to go, Jetpack is now active.", "jetpack-my-jetpack" );
+__( "You're fueled up and ready to go.", "jetpack-my-jetpack" );
+__( "Your server is misconfigured, which means that login protection is unable to effectively protect your site.", "jetpack-my-jetpack" );
+__( "Learn More", "jetpack-my-jetpack" );
+__( "Jetpack successfully reconnected! You can check your Jetpack Connection health by visiting the <a>Site Health tool</a>.", "jetpack-my-jetpack" );
 __( "%s activated successfully!", "jetpack-my-jetpack" );
 __( "Plugins", "jetpack-my-jetpack" );
-/* translators: %s is the Jetpack product name or comma-separated list of multiple Jetpack product names. */
 __( "There was a problem activating %s.", "jetpack-my-jetpack" );
-/* translators: %s is the name of a Jetpack plugin, i.e.- "VaultPress Backup" or "Boost" or "Social" or "Search" or "VideoPress", etc. */
 __( "%s installed successfully!", "jetpack-my-jetpack" );
 __( "Plugins installed successfully!", "jetpack-my-jetpack" );
-/* translators: %s is the Jetpack plugin name or comma-separated list of multiple Jetpack plugin names. */
 __( "There was a problem installing and activating %s.", "jetpack-my-jetpack" );
 __( "Plugin installation and activation needed", "jetpack-my-jetpack" );
 __( "Plugin installation needed", "jetpack-my-jetpack" );
@@ -380,73 +507,69 @@ __( "Plugin activation needed", "jetpack-my-jetpack" );
 __( "Some plugins need to be installed and/or activated", "jetpack-my-jetpack" );
 __( "Some plugins need to be installed", "jetpack-my-jetpack" );
 __( "Some plugins need to be activated", "jetpack-my-jetpack" );
-/* translators: %s is the name of the Jetpack paid plan, i.e.- "Jetpack Security". */
 __( "To get the most out of your <link>%s paid subscription</link> and have access to all its features, we recommend you install and/or activate the following plugin:", "jetpack-my-jetpack" );
-/* translators: %s is the name of the Jetpack paid plan, i.e.- "Jetpack Security". */
 __( "To get the most out of your <link>%s paid subscription</link> and have access to all its features, we recommend you install and activate the following plugin:", "jetpack-my-jetpack" );
-/* translators: %s is the name of the Jetpack paid plan, i.e.- "Jetpack Security". */
 __( "To get the most out of your <link>%s paid subscription</link> and have access to all its features, we recommend you activate the following plugin:", "jetpack-my-jetpack" );
-/* translators: %1$s is the name of the Jetpack paid plan, i.e.- "Jetpack Security", and %2$d is the number of plugins. */
 _n( "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you install and/or activate the following %2$d plugin:", "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you install and/or activate the following %2$d plugins:", 1, "jetpack-my-jetpack" );
-/* translators: %1$s is the name of the Jetpack paid plan, i.e.- "Jetpack Security", and %2$d is the number of plugins. */
 _n( "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you install and activate the following %2$d plugin:", "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you install and activate the following %2$d plugins:", 1, "jetpack-my-jetpack" );
-/* translators: %1$s is the name of the Jetpack paid plan, i.e.- "Jetpack Security", and %2$d is the number of plugins. */
 _n( "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you activate the following %2$d plugin:", "To get the most out of your <link>%1$s paid subscription</link> and have access to all its features, we recommend you activate the following %2$d plugins:", 1, "jetpack-my-jetpack" );
 __( "Install and/or activate plugin in one click", "jetpack-my-jetpack" );
 __( "Install and activate plugin in one click", "jetpack-my-jetpack" );
 __( "Activate plugin in one click", "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins. */
 _n( "Install and/or activate %d plugin in one click", "Install and/or activate %d plugins in one click", 1, "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins. */
 _n( "Install and activate %d plugin in one click", "Install and activate %d plugins in one click", 1, "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins. */
 _n( "Activate %d plugin in one click", "Activate %d plugins in one click", 1, "jetpack-my-jetpack" );
 __( "Activating plugin…", "jetpack-my-jetpack" );
 __( "Installing and activating plugin…", "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins. */
 _n( "Activating %d plugin…", "Activating %d plugins…", 1, "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins. */
 _n( "Installing and activating %d plugin…", "Installing and activating %d plugins…", 1, "jetpack-my-jetpack" );
 __( "Needs installation and activation", "jetpack-my-jetpack" );
 __( "Needs activation", "jetpack-my-jetpack" );
-/* translators: %s is the product name. Can be either "Scan" or "Protect". */
 __( "%s found threats on your site", "jetpack-my-jetpack" );
 __( "We’ve detected some security threats that need your attention.", "jetpack-my-jetpack" );
-/* translators: %s is the product name. Can be either "Scan" or "Protect". */
 __( "Visit the %s dashboard to view threat details, auto-fix threats, and keep your site safe.", "jetpack-my-jetpack" );
 __( "Fix threats", "jetpack-my-jetpack" );
+__( "This site's visibility settings discourage or prevent search engines from indexing it.", "jetpack-my-jetpack" );
+__( "Review site visibility settings", "jetpack-my-jetpack" );
 __( "Site connection failed. Please try again.", "jetpack-my-jetpack" );
-/* translators: %s: the product name. */
 __( "Jetpack %s needs a user connection to WordPress.com to be able to work.", "jetpack-my-jetpack" );
 __( "Some products need a user connection to WordPress.com to be able to work.", "jetpack-my-jetpack" );
 __( "Missing user connection", "jetpack-my-jetpack" );
 __( "Some products need a connection to WordPress.com to be able to work.", "jetpack-my-jetpack" );
 __( "Connect your site", "jetpack-my-jetpack" );
 __( "Missing site connection", "jetpack-my-jetpack" );
-__( "Connecting…", "jetpack-my-jetpack" );
 __( "Overview", "jetpack-my-jetpack" );
 __( "Active", "jetpack-my-jetpack" );
 __( "Inactive", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "Deactivate %s", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "Activate %s", "jetpack-my-jetpack" );
 __( "Enabled by your host or site administrator", "jetpack-my-jetpack" );
 __( "Disabled by your host or site administrator", "jetpack-my-jetpack" );
+__( "Not included in your plan", "jetpack-my-jetpack" );
 __( "Not available on multisite", "jetpack-my-jetpack" );
 __( "Unavailable", "jetpack-my-jetpack" );
 __( "Requires a connected WordPress.com account", "jetpack-my-jetpack" );
+__( "Needs setup", "jetpack-my-jetpack" );
 __( "Install Plugin", "jetpack-my-jetpack" );
 __( "Get plan", "jetpack-my-jetpack" );
 __( "Upgrade", "jetpack-my-jetpack" );
 __( "View", "jetpack-my-jetpack" );
 __( "Connect", "jetpack-my-jetpack" );
 __( "Troubleshoot", "jetpack-my-jetpack" );
+__( "%s deactivated.", "jetpack-my-jetpack" );
+__( "%s is on.", "jetpack-my-jetpack" );
+__( "Could not change %s. Please try again.", "jetpack-my-jetpack" );
+__( "The plugin could not be installed. Please try again.", "jetpack-my-jetpack" );
+__( "Jetpack module: %s", "jetpack-my-jetpack" );
+__( "Included in your plan", "jetpack-my-jetpack" );
+__( "Your plan expired", "jetpack-my-jetpack" );
+__( "Included in your plan, but not running", "jetpack-my-jetpack" );
+__( "Plugin installs are turned off on this site. Ask your host or site administrator to install %s.", "jetpack-my-jetpack" );
+__( "Your account can’t install plugins. Ask a site administrator to install %s.", "jetpack-my-jetpack" );
 __( "Jetpack Search could not be activated.", "jetpack-my-jetpack" );
 __( "Install", "jetpack-my-jetpack" );
 __( "Manage", "jetpack-my-jetpack" );
 __( "Purchase", "jetpack-my-jetpack" );
-__( "Start for free", "jetpack-my-jetpack" );
 __( "Free", "jetpack-my-jetpack" );
 __( "/month, billed yearly", "jetpack-my-jetpack" );
 __( "Expires soon", "jetpack-my-jetpack" );
@@ -456,30 +579,24 @@ __( "Needs user account", "jetpack-my-jetpack" );
 __( "Needs connection", "jetpack-my-jetpack" );
 __( "Needs plan", "jetpack-my-jetpack" );
 __( "Needs attention", "jetpack-my-jetpack" );
-/* translators: %s is the number of days since the last backup */
 _n( "%s day ago", "%s days ago", 1, "jetpack-my-jetpack" );
-/* translators: %s is the number of hours since the last backup */
 _n( "%s hour ago", "%s hours ago", 1, "jetpack-my-jetpack" );
-/* translators: %s is the number of minutes since the last backup */
 _n( "%s minute ago", "%s minutes ago", 1, "jetpack-my-jetpack" );
-/* translators: %s is the number of seconds since the last backup */
 _n( "%s second ago", "%s seconds ago", 1, "jetpack-my-jetpack" );
 __( "Please reactivate Backup on my site", "jetpack-my-jetpack" );
 __( "Backup was manually turned off. Please <a>contact support</a> to reactivate it.", "jetpack-my-jetpack" );
 __( "Your backups are still running. Activate Backup to browse and restore them from your WordPress dashboard.", "jetpack-my-jetpack" );
 __( "The last backup attempt failed.", "jetpack-my-jetpack" );
 __( "Check out our troubleshooting guide.", "jetpack-my-jetpack" );
-__( "Undo", "jetpack-my-jetpack" );
-__( "Activity Detected", "jetpack-my-jetpack" );
-/* translators: %s: The name of the MCP client application. */
-__( "via %s (MCP)", "jetpack-my-jetpack" );
-__( "MCP client", "jetpack-my-jetpack" );
-/* translators: %d is the number (positive integer) of points the speed has increased */
+_x( "%1$s %2$s", "date and time", "jetpack-my-jetpack" );
+__( "Generating backup…", "jetpack-my-jetpack" );
+__( "Your latest backup didn’t complete. We’ll try again shortly.", "jetpack-my-jetpack" );
+__( "We are having trouble backing up your site.", "jetpack-my-jetpack" );
+__( "Last backup: %s", "jetpack-my-jetpack" );
 __( "Your speed has improved by %d points! Boost is working to enhance your performance with automated tools.", "jetpack-my-jetpack" );
 __( "Your site is fast! Boost is working to enhance your performance with automated tools.", "jetpack-my-jetpack" );
 __( "Visit the Boost dashboard to view your historical speed scores and manage your product settings.", "jetpack-my-jetpack" );
 __( "Visit the Boost dashboard to view your site’s speed scores and manage your product settings.", "jetpack-my-jetpack" );
-/* translators: %d is the number (integer) of points the speed has increased */
 __( "Your speed has improved by %d points! Upgrade Boost to unlock automated CSS and image optimization tools to maintain your high score.", "jetpack-my-jetpack" );
 __( "Your site is fast! But maintaining a high speed isn’t easy. Upgrade Boost to use automated CSS and image optimization tools to improve your performance on the go.", "jetpack-my-jetpack" );
 __( "You are one step away from making your site blazing fast. Upgrade Boost to use automated CSS and image optimization tools to improve your performance.", "jetpack-my-jetpack" );
@@ -487,48 +604,38 @@ __( "Improve your performance with automated CSS and image optimization tools by
 __( "Your site is fast! But maintaining a high speed isn’t easy. Use Boost’s automated acceleration tools to optimize your performance on the go.", "jetpack-my-jetpack" );
 __( "You are one step away from making your site blazing fast. Install Boost to enhance your site’s performance like top websites, no developer needed.", "jetpack-my-jetpack" );
 __( "Your site needs performance improvements. Make your site blazing fast with Boost’s simple dashboard and acceleration tools.", "jetpack-my-jetpack" );
-/* translators: %1$s: speed grade (e.g. 'A'), %2$s: numerical speed score (e.g. '95'). */
 __( "Your website’s overall speed score is %1$s, or %2$d out of 100.", "jetpack-my-jetpack" );
-/* translators: %d: score increase (e.g. '10') */
 __( "Your website’s overall speed score increased by %d.", "jetpack-my-jetpack" );
-/* translators: %d: score increase (e.g. '10') */
 __( "Your website’s overall speed score decreased by %d.", "jetpack-my-jetpack" );
 __( "Your website’s overall speed score:", "jetpack-my-jetpack" );
 __( "Site speed performance:", "jetpack-my-jetpack" );
 __( "Boost your site", "jetpack-my-jetpack" );
-/* translators: %s is the name of the feature or stat the popover explains, e.g. "Firewall". */
 __( "More about %s", "jetpack-my-jetpack" );
 __( "Protect settings", "jetpack-my-jetpack" );
-__( "Brute Force Protection: Active", "jetpack-my-jetpack" );
-__( "Brute Force Protection is actively blocking malicious login attempts. The number of blocked login attempts will display here soon!", "jetpack-my-jetpack" );
-__( "Brute Force Protection: Inactive", "jetpack-my-jetpack" );
-/* translators: %s is the location/page where the settings are located: "Protect settings", "firewall settings" or "Jetpack settings". */
-__( "Brute Force Protection is disabled and not actively blocking malicious login attempts. Go to <a>%s</a> to activate it.", "jetpack-my-jetpack" );
-__( "Brute Force Protection is disabled and not actively blocking malicious login attempts.", "jetpack-my-jetpack" );
-__( "For Brute Force Protection, activate the Jetpack or Protect plugin and enable it in settings.", "jetpack-my-jetpack" );
+__( "Login protection: Active", "jetpack-my-jetpack" );
+__( "Login protection is actively blocking malicious login attempts. The number of blocked login attempts will display here soon!", "jetpack-my-jetpack" );
+__( "Login protection: Inactive", "jetpack-my-jetpack" );
+__( "Login protection is disabled and not actively blocking malicious login attempts. Go to <a>%s</a> to activate it.", "jetpack-my-jetpack" );
+__( "Login protection is disabled and not actively blocking malicious login attempts.", "jetpack-my-jetpack" );
+__( "For login protection, activate the Jetpack or Protect plugin and enable it in settings.", "jetpack-my-jetpack" );
 __( "Firewall: On", "jetpack-my-jetpack" );
 __( "Automatic rules are off, so only the IP addresses you list are blocked. Turn them on in your <a>firewall settings</a>.", "jetpack-my-jetpack" );
 __( "Automatic rules are off, so only the IP addresses you list are blocked.", "jetpack-my-jetpack" );
 __( "The firewall blocks the IP addresses you list. Upgrade for automatic rules that stop known attacks.", "jetpack-my-jetpack" );
-__( "Your hosting provider runs a firewall for your site, so you’re all set.", "jetpack-my-jetpack" );
+__( "WordPress.com provides a firewall for your site, so you’re all set.", "jetpack-my-jetpack" );
+__( "Your host provides a firewall for your site, so you’re all set.", "jetpack-my-jetpack" );
 __( "Firewall: Inactive", "jetpack-my-jetpack" );
 __( "Jetpack’s firewall is off because your hosting provider already includes a built-in firewall with similar rules for your site.", "jetpack-my-jetpack" );
 __( "Firewall: Off", "jetpack-my-jetpack" );
 __( "The firewall isn’t blocking any requests. Turn it on in your <a>firewall settings</a>.", "jetpack-my-jetpack" );
 __( "The firewall isn’t blocking any requests.", "jetpack-my-jetpack" );
 __( "Improve site safety: secure plugins & themes", "jetpack-my-jetpack" );
-/* translators: %1$s the singular or plural of number of plugin(s), and %2$s is the singular or plural of the number of theme(s). */
 __( "Your site has %1$s and %2$s lacking security measures. Improve your site’s safety by adding protection at no cost.", "jetpack-my-jetpack" );
-/* translators: %d is the number of plugins installed on the site. */
 _n( "%d plugin", "%d plugins", 1, "jetpack-my-jetpack" );
-/* translators: %d is the number of themes installed on the site. */
 _n( "%d theme", "%d themes", 1, "jetpack-my-jetpack" );
 __( "Auto-fix threats", "jetpack-my-jetpack" );
-/* translators: %1$s is the number of threats, %2$s is the numner of critical threats on the site, and %3$s is either "Scan" or "Protect" (the type of dashboard). */
 __( "The last scan identified %1$s (%2$d critical). But don’t worry, Protect is usually able to “Auto-fix” threats, in most cases. Visit the <a>%3$s dashboard</a> to view more details.", "jetpack-my-jetpack" );
-/* translators: %d is the number of detected scan threats on the site. */
 _n( "%d threat", "%d threats", 1, "jetpack-my-jetpack" );
-/* translators: %1$s is the singular or plural of number of detected threats on the site, and %2$s is either "Scan" or "Protect" (the type of dashboard). */
 __( "The last scan identified %1$s. But don’t worry, Protect is usually able to “Auto-fix” threats, in most cases. Visit the <a>%2$s dashboard</a> to view more details.", "jetpack-my-jetpack" );
 __( "Elevate your malware protection", "jetpack-my-jetpack" );
 __( "We’ve checked items against our database, and all appears well. For a more detailed, line-by-line malware scan, consider upgrading your plan.", "jetpack-my-jetpack" );
@@ -538,36 +645,32 @@ __( "Shield icon - Firewall Status: Inactive", "jetpack-my-jetpack" );
 __( "Off", "jetpack-my-jetpack" );
 __( "Shield icon - Firewall Status: Off", "jetpack-my-jetpack" );
 __( "Firewall", "jetpack-my-jetpack" );
-__( "Logins Blocked", "jetpack-my-jetpack" );
-__( "Shield icon - Brute Force Protection Status: Active", "jetpack-my-jetpack" );
-__( "Shield icon - Brute Force Protection Status: Inactive", "jetpack-my-jetpack" );
-__( "Shield icon - Brute Force Protection Status: Off", "jetpack-my-jetpack" );
+__( "Blocked login attempts", "jetpack-my-jetpack" );
+__( "Shield icon - Login protection status: Active", "jetpack-my-jetpack" );
+__( "Shield icon - Login protection status: Inactive", "jetpack-my-jetpack" );
+__( "Shield icon - Login protection status: Off", "jetpack-my-jetpack" );
 __( "Threats", "jetpack-my-jetpack" );
-/* translators: %d is the number of critical threats found by the last scan. */
 _n( "%d critical threat. More about threats", "%d critical threats. More about threats", 1, "jetpack-my-jetpack" );
 __( "Scan", "jetpack-my-jetpack" );
 __( "Shield icon - Scan Status: Secure", "jetpack-my-jetpack" );
 __( "Secure", "jetpack-my-jetpack" );
+__( "Shield icon - Scan Status: Incomplete", "jetpack-my-jetpack" );
+__( "Incomplete", "jetpack-my-jetpack" );
+__( "Shield icon - Scan Status: Not scanned yet", "jetpack-my-jetpack" );
+__( "Not scanned yet", "jetpack-my-jetpack" );
 __( "Shield icon - Scan Status: Partial", "jetpack-my-jetpack" );
 __( "Partial", "jetpack-my-jetpack" );
 __( "Shield icon - Scan Status: Off", "jetpack-my-jetpack" );
-/* translators: %d: the number of years ago (e.g. "5 years ago"). */
 _n( "%d year ago", "%d years ago", 1, "jetpack-my-jetpack" );
-/* translators: %d: the number of months ago (e.g. "5 months ago"). */
 _n( "%d month ago", "%d months ago", 1, "jetpack-my-jetpack" );
-/* translators: %d: the number of days ago (e.g. "5 days ago"). */
 _n( "%d day ago", "%d days ago", 1, "jetpack-my-jetpack" );
-/* translators: %d: the number of hours ago (e.g. "5 hours ago"). */
 _n( "%d hour ago", "%d hours ago", 1, "jetpack-my-jetpack" );
-/* translators: %d: the number of minutes ago (e.g. "5 minutes ago"). */
 _n( "%d minute ago", "%d minutes ago", 1, "jetpack-my-jetpack" );
 __( "a few seconds ago", "jetpack-my-jetpack" );
-/* translators: %s is how long ago since the last scan took place, i.e.- "17 hours ago" */
+__( "Last scan didn’t complete", "jetpack-my-jetpack" );
 __( "Last scan: %s", "jetpack-my-jetpack" );
-/* translators: The ampersand symbol here (&) is meaning "and". */
 __( "&", "jetpack-my-jetpack" );
 __( "The finest video for WordPress", "jetpack-my-jetpack" );
-/* translators: %d is the number of videos in the Media Library that could benefit from VideoPress. */
 _n( "You have %d video in your Media Library that could benefit from VideoPress. Start <a>hosting</a> it today to unlock multiple benefits: enhanced quality add-free streaming, faster load times, customizable player controls.", "You have %d videos in your Media Library that could benefit from VideoPress. Start <a>hosting</a> them today to unlock multiple benefits: enhanced quality add-free streaming, faster load times, customizable player controls.", 1, "jetpack-my-jetpack" );
 __( "Give your videos a boost! 🚀 Try hosting with VideoPress for superior quality and performance.", "jetpack-my-jetpack" );
 __( "High-quality video, wherever your audience is", "jetpack-my-jetpack" );
@@ -587,7 +690,6 @@ __( "Redo", "jetpack-my-jetpack" );
 __( "Here are the tools that we think will help you reach your website goals:", "jetpack-my-jetpack" );
 __( "Recommendations menu", "jetpack-my-jetpack" );
 __( "Previous", "jetpack-my-jetpack" );
-__( "Next", "jetpack-my-jetpack" );
 __( "Connection status unavailable", "jetpack-my-jetpack" );
 __( "Offline Mode", "jetpack-my-jetpack" );
 __( "Your site is in Offline Mode, so features that need WordPress.com are paused.", "jetpack-my-jetpack" );
@@ -601,44 +703,44 @@ __( "Everything looks good.", "jetpack-my-jetpack" );
 __( "Site connected", "jetpack-my-jetpack" );
 __( "A site admin will need to connect their account before you can connect yours.", "jetpack-my-jetpack" );
 __( "Connect your account to unlock all the features.", "jetpack-my-jetpack" );
+__( "Possible account issue", "jetpack-my-jetpack" );
 __( "We noticed a possible issue with your account connection that might lead to connection issues.", "jetpack-my-jetpack" );
-/* translators: 1 is user name, 2 is email address */
 __( "Connected as owner: %1$s (%2$s)", "jetpack-my-jetpack" );
 __( "User connected (Owner).", "jetpack-my-jetpack" );
-/* translators: 1 is user name, 2 is email address */
 __( "Connected as %1$s (%2$s)", "jetpack-my-jetpack" );
 __( "User connected.", "jetpack-my-jetpack" );
-/* translators: %s: the username of the Jetpack connection owner */
 __( "Also connected: %s (Owner).", "jetpack-my-jetpack" );
-/* translators: %1$s is a product name, %2$s is the date the product was gifted. */
 __( "%1$s was gifted on %2$s. It gives you access to a lifetime subscription of Jetpack VaultPress Backup and Jetpack Scan.", "jetpack-my-jetpack" );
-/* translators: %1$s is the formatted date to display, i.e.- November 24th, 2024 */
 __( "Expiring soon on %1$s", "jetpack-my-jetpack" );
-/* translators: %1$s is the formatted date to display, i.e.- November 24th, 2024 */
 __( "Expired on %1$s", "jetpack-my-jetpack" );
-/* translators: %1$s is the name of the hosting partner. i.e.- Bluehost, InMotion, Pressable, Jurassic Ninja, etc.. */
 __( "Managed by: %1$s", "jetpack-my-jetpack" );
-/* translators: %1$s is the formatted date to display, i.e.- November 24th, 2024 */
 __( "Expires on %1$s", "jetpack-my-jetpack" );
 __( "Renew subscription", "jetpack-my-jetpack" );
 __( "Resume subscription", "jetpack-my-jetpack" );
-__( "Never Expires", "jetpack-my-jetpack" );
+__( "Never expires", "jetpack-my-jetpack" );
 _n( "Plan", "Plans", 1, "jetpack-my-jetpack" );
 _n( "Manage your plan", "Manage your plans", 1, "jetpack-my-jetpack" );
 __( "Purchase a plan", "jetpack-my-jetpack" );
+__( "Upgrade your plan", "jetpack-my-jetpack" );
+__( "Upgrade to %s", "jetpack-my-jetpack" );
 _x( "Activate a license", "Activate a license button text", "jetpack-my-jetpack" );
 _x( "Activate a license (requires a user connection)", "Activate a license button text", "jetpack-my-jetpack" );
 __( "View included features", "jetpack-my-jetpack" );
 __( "Jetpack Essentials", "jetpack-my-jetpack" );
+__( "Resume", "jetpack-my-jetpack" );
+__( "Expired", "jetpack-my-jetpack" );
+__( "Renew", "jetpack-my-jetpack" );
+__( "Expiring soon", "jetpack-my-jetpack" );
+__( "Active until %1$s", "jetpack-my-jetpack" );
 _n( "Your plan", "Your plans", 1, "jetpack-my-jetpack" );
+__( "Show fewer plans", "jetpack-my-jetpack" );
+_n( "Show %d more plan", "Show %d more plans", 1, "jetpack-my-jetpack" );
 __( "Connect my account", "jetpack-my-jetpack" );
 __( "Connect site", "jetpack-my-jetpack" );
 __( "Connected", "jetpack-my-jetpack" );
-/* translators: %s is the connection state, e.g. "Site and account connected". */
-__( "Connection: %s", "jetpack-my-jetpack" );
-__( "Connection", "jetpack-my-jetpack" );
+__( "Jetpack Connection: %s", "jetpack-my-jetpack" );
+__( "Jetpack Connection", "jetpack-my-jetpack" );
 __( "Manage connection", "jetpack-my-jetpack" );
-/* translators: %d is how many features are selected. */
 _n( "%d selected", "%d selected", 1, "jetpack-my-jetpack" );
 __( "Plugins can only be deactivated together while the Jetpack plugin is active.", "jetpack-my-jetpack" );
 __( "Select all features", "jetpack-my-jetpack" );
@@ -700,48 +802,40 @@ __( "You can now choose which widgets appear on specific pages with advanced con
 __( "Your site now has more widget options like social feeds and subscriptions.", "jetpack-my-jetpack" );
 __( "You now have actionable insights on your store's orders, revenue, and customers.", "jetpack-my-jetpack" );
 __( "Your site can now earn revenue by displaying high-quality ads.", "jetpack-my-jetpack" );
-/* translators: 1: Module name, 2: The benefit of the module */
 _x( "%1$s activated! %2$s", "Message shown when a module is activated. 1: Module name, 2: The benefit of the module", "jetpack-my-jetpack" );
-/* translators: %s: Jetpack module name */
 _x( "%s has been activated.", "%s: Jetpack module name", "jetpack-my-jetpack" );
-/* translators: %s is the module name */
+__( "Set up in Protect", "jetpack-my-jetpack" );
+__( "Set up %s in Protect", "jetpack-my-jetpack" );
+__( "Manage in Protect", "jetpack-my-jetpack" );
+__( "Manage %s in Protect", "jetpack-my-jetpack" );
+_x( "Manage in Settings", "link to the WordPress Settings menu", "jetpack-my-jetpack" );
+__( "Manage %s in Settings", "jetpack-my-jetpack" );
+__( "Manage in Customizer", "jetpack-my-jetpack" );
+__( "Manage %s in Customizer", "jetpack-my-jetpack" );
+__( "Manage in SEO", "jetpack-my-jetpack" );
+__( "Manage %s in SEO", "jetpack-my-jetpack" );
+__( "Manage in Monetize", "jetpack-my-jetpack" );
+__( "Manage %s in Monetize", "jetpack-my-jetpack" );
+__( "Active Blaze campaigns are still running", "jetpack-my-jetpack" );
+__( "Disabling this setting only hides the Blaze interface. Your campaigns will continue to serve ads, and you will continue to be charged. To stop your campaigns, open campaign management.", "jetpack-my-jetpack" );
+__( "Disable anyway", "jetpack-my-jetpack" );
+__( "Manage campaigns", "jetpack-my-jetpack" );
+__( "Keep Blaze enabled", "jetpack-my-jetpack" );
 __( "%s has been deactivated.", "jetpack-my-jetpack" );
-/* translators: %s is the module name */
 __( "Failed to activate %s.", "jetpack-my-jetpack" );
-/* translators: %s is the module name */
 __( "Failed to deactivate %s.", "jetpack-my-jetpack" );
 __( "Configure", "jetpack-my-jetpack" );
-/* translators: %s is the module name */
 __( "Toggle %s module", "jetpack-my-jetpack" );
-/* translators: %s is a plugin or feature name. */
-__( "%s deactivated.", "jetpack-my-jetpack" );
-/* translators: %s is a plugin or feature name. */
-__( "%s is on.", "jetpack-my-jetpack" );
-/* translators: %s is a plugin or feature name. */
-__( "Could not change %s. Please try again.", "jetpack-my-jetpack" );
-__( "The plugin could not be installed. Please try again.", "jetpack-my-jetpack" );
-/* translators: %s is why the Jetpack module is unavailable; its standalone plugin remains available. */
-__( "Jetpack module: %s", "jetpack-my-jetpack" );
-__( "Included in your plan", "jetpack-my-jetpack" );
-__( "Your plan expired", "jetpack-my-jetpack" );
-__( "Included in your plan, but not running", "jetpack-my-jetpack" );
-/* translators: %s is a plugin name, such as "Jetpack Boost". */
-__( "Plugin installs are turned off on this site. Ask your host or site administrator to install %s.", "jetpack-my-jetpack" );
-/* translators: %s is a plugin name, such as "Jetpack Boost". */
-__( "Your account can’t install plugins. Ask a site administrator to install %s.", "jetpack-my-jetpack" );
-/* translators: %d is how many features were switched on. */
 _n( "%d feature activated.", "%d features activated.", 1, "jetpack-my-jetpack" );
-/* translators: %d is how many features were switched off. */
 _n( "%d feature deactivated.", "%d features deactivated.", 1, "jetpack-my-jetpack" );
+_n( "Also deactivated the %s plugin.", "Also deactivated these plugins: %s.", 1, "jetpack-my-jetpack" );
+_n( "Deactivated the %s plugin.", "Deactivated these plugins: %s.", 1, "jetpack-my-jetpack" );
 __( "Could not change the selected features. Please try again.", "jetpack-my-jetpack" );
 __( "Explore all", "jetpack-my-jetpack" );
 __( "We couldn’t load your features.", "jetpack-my-jetpack" );
 __( "Refresh the page, or try again in a moment.", "jetpack-my-jetpack" );
-__( "Reload", "jetpack-my-jetpack" );
-/* translators: %s is the term someone searched the features list for. */
 __( "No features match “%s”.", "jetpack-my-jetpack" );
 __( "It may go by another name here, or the answer may be on jetpack.com.", "jetpack-my-jetpack" );
-/* translators: %s is the term someone searched the features list for. */
 __( "Search jetpack.com for “%s”", "jetpack-my-jetpack" );
 __( "No features are active yet.", "jetpack-my-jetpack" );
 __( "Turn one on and it will appear here.", "jetpack-my-jetpack" );
@@ -753,20 +847,13 @@ __( "No features found.", "jetpack-my-jetpack" );
 __( "Included in <plan0 />", "jetpack-my-jetpack" );
 __( "Included in <plan0 /> and <plan1 />", "jetpack-my-jetpack" );
 __( "Included in <plan0 />, <plan1 /> and <plan2 />", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Backup". */
 __( "Renew the plan for %s", "jetpack-my-jetpack" );
-/* translators: %s is a product name, such as "Jetpack Akismet Anti-spam". */
-__( "Upgrade to %s", "jetpack-my-jetpack" );
-__( "Renew", "jetpack-my-jetpack" );
+__( "With an upgrade", "jetpack-my-jetpack" );
 __( "With a paid plan", "jetpack-my-jetpack" );
+__( "Configure %s", "jetpack-my-jetpack" );
 __( "Installing…", "jetpack-my-jetpack" );
 __( "Activating…", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. "Protect" is a product name. */
-__( "Manage %s in Protect", "jetpack-my-jetpack" );
-/* translators: "Protect" is a product name. */
-__( "Manage in Protect", "jetpack-my-jetpack" );
 __( "Open", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "Connect account for %s", "jetpack-my-jetpack" );
 __( "Activate Jetpack", "jetpack-my-jetpack" );
 __( "Install Jetpack", "jetpack-my-jetpack" );
@@ -777,45 +864,29 @@ __( "Essential", "jetpack-my-jetpack" );
 __( "Security", "jetpack-my-jetpack" );
 __( "Growth", "jetpack-my-jetpack" );
 __( "Other", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "Learn more about %s", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
-__( "Configure %s", "jetpack-my-jetpack" );
 __( "Change this feature from its own control.", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "Select %s", "jetpack-my-jetpack" );
-/* translators: %s is the feature name. */
 __( "%s in use", "jetpack-my-jetpack" );
-/* translators: %s is a plugin name. Keep the <plugin> tags around it. */
 __( "Installing adds the free <plugin>%s</plugin> plugin and turns it on. You won’t be charged.", "jetpack-my-jetpack" );
-/* translators: %s is a plugin name. Keep the <plugin> tags around it. */
 __( "Installing adds the free <plugin>%s</plugin> plugin and turns it on, then connects your WordPress.com account. You won’t be charged.", "jetpack-my-jetpack" );
-/* translators: %s is a plugin name. Keep the <plugin> tags around it. */
 __( "The <plugin>%s</plugin> plugin is already installed. Activating turns it on.", "jetpack-my-jetpack" );
-/* translators: %1$s is a plugin name; keep the <plugin> tags around it. %2$s is a feature name, such as "Social". */
 __( "The <plugin>%1$s</plugin> plugin is already installed. After you connect your WordPress.com account, %2$s turns on when you’re back here.", "jetpack-my-jetpack" );
 __( "Built into Jetpack, so there is nothing to install. Activating turns it on.", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Activity Log". */
 __( "Built into Jetpack, so there is nothing to install. After you connect your WordPress.com account, %s turns on when you’re back here.", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Stats". */
 __( "%s is part of the Jetpack plugin. Installing Jetpack turns it on. You won’t be charged.", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Activity Log". */
 __( "%s is part of the Jetpack plugin. Once Jetpack is on you’ll connect your WordPress.com account, then you can turn it on here if it’s still off. You won’t be charged.", "jetpack-my-jetpack" );
 __( "Support docs", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Stats". */
 __( "Previous: %s", "jetpack-my-jetpack" );
-/* translators: %s is a feature name, such as "Stats". */
 __( "Next: %s", "jetpack-my-jetpack" );
 __( "Previous feature", "jetpack-my-jetpack" );
 __( "Next feature", "jetpack-my-jetpack" );
 __( "Left arrow", "jetpack-my-jetpack" );
 __( "Right arrow", "jetpack-my-jetpack" );
-/* translators: 1: a feature name, 2: its place in the list, 3: how many are listed. */
 __( "%1$s, %2$d of %3$d", "jetpack-my-jetpack" );
 __( "How you pay", "jetpack-my-jetpack" );
 __( "Every Jetpack feature, in one place.", "jetpack-my-jetpack" );
 __( "Activate or deactivate a feature right here. Open one first to see what it does, what it needs, and where to find it once it is on.", "jetpack-my-jetpack" );
-__( "Dismiss banner", "jetpack-my-jetpack" );
 __( "Activate the Jetpack plugin to see and manage its other features.", "jetpack-my-jetpack" );
 __( "More Features", "jetpack-my-jetpack" );
 __( "Grid view", "jetpack-my-jetpack" );
@@ -825,22 +896,19 @@ __( "Searching all features", "jetpack-my-jetpack" );
 __( "Search features", "jetpack-my-jetpack" );
 __( "Search", "jetpack-my-jetpack" );
 __( "Layout", "jetpack-my-jetpack" );
-/* translators: %d is how many features were added to the wp-admin menu. */
 _n( "%d feature is now in your menu", "%d features are now in your menu", 1, "jetpack-my-jetpack" );
-/* translators: %s is a feature name, e.g. "Stats". */
 __( "%s is now in your menu", "jetpack-my-jetpack" );
 __( "Some features could not be loaded", "jetpack-my-jetpack" );
 __( "This list is incomplete. Reload the page to try again.", "jetpack-my-jetpack" );
-/* translators: %s is a module tag name from the classic Modules screen, such as "Writing". */
 __( "Tag: %s", "jetpack-my-jetpack" );
 __( "Clear tag", "jetpack-my-jetpack" );
 __( "Classic Modules list", "jetpack-my-jetpack" );
-/* translators: %d is how many features the filter or search matched. */
 _n( "%d feature shown", "%d features shown", 1, "jetpack-my-jetpack" );
+__( "Having trouble with Jetpack? Check out recommended steps to fix common problems.", "jetpack-my-jetpack" );
+__( "Having trouble? Check out WordPress.com's guides to fix common problems.", "jetpack-my-jetpack" );
 __( "Ask us a question", "jetpack-my-jetpack" );
 __( "Have a question? Our AI Assistant can help, or connect you to our support team.", "jetpack-my-jetpack" );
 __( "Troubleshooting", "jetpack-my-jetpack" );
-__( "Having trouble with Jetpack? Check out recommended steps to fix common problems.", "jetpack-my-jetpack" );
 __( "Jetpack for developers", "jetpack-my-jetpack" );
 __( "Want to test Jetpack features locally or add Featured Content and Social Links to your theme? Start here.", "jetpack-my-jetpack" );
 __( "Need assistance?", "jetpack-my-jetpack" );
@@ -853,15 +921,11 @@ __( "Useful links", "jetpack-my-jetpack" );
 __( "All Jetpack modules", "jetpack-my-jetpack" );
 __( "Debug information", "jetpack-my-jetpack" );
 __( "What’s new in Jetpack?", "jetpack-my-jetpack" );
-__( "Read more", "jetpack-my-jetpack" );
+__( "See all Jetpack news", "jetpack-my-jetpack" );
 __( "No change since the previous period.", "jetpack-my-jetpack" );
-/* translators: %s: stat difference (e.g. `5 views`) */
 __( "An increase of %s since the previous period.", "jetpack-my-jetpack" );
-/* translators: %s: stat difference (e.g. `5 views`) */
 __( "A decrease of %s since the previous period.", "jetpack-my-jetpack" );
-/* translators: %1$s: stat difference (e.g. `5 views`), %2$s: stat difference percentage (e.g. `10%`) */
 __( "An increase of %1$s or %2$s since the previous period.", "jetpack-my-jetpack" );
-/* translators: %1$s: stat difference (e.g. `5 views`), %2$s: stat difference percentage (e.g. `10%`) */
 __( "A decrease of %1$s or %2$s since the previous period.", "jetpack-my-jetpack" );
 _x( "%1$s, %2$s", "legend item label and value", "jetpack-my-jetpack" );
 _x( "%s: visible. Toggle visibility.", "visible interactive legend item", "jetpack-my-jetpack" );
@@ -880,6 +944,7 @@ __( "Invalid data", "jetpack-my-jetpack" );
 __( "Line chart", "jetpack-my-jetpack" );
 __( "Area chart", "jetpack-my-jetpack" );
 __( "Week of %s", "jetpack-my-jetpack" );
+__( "Total", "jetpack-my-jetpack" );
 __( "Bar chart", "jetpack-my-jetpack" );
 __( "Bar list chart", "jetpack-my-jetpack" );
 _n( "%s item", "%s items", 1, "jetpack-my-jetpack" );
@@ -891,12 +956,13 @@ __( "Loading map", "jetpack-my-jetpack" );
 __( "Geo chart", "jetpack-my-jetpack" );
 __( "Less", "jetpack-my-jetpack" );
 __( "More", "jetpack-my-jetpack" );
+__( "%s (incomplete)", "jetpack-my-jetpack" );
 __( "Heatmap chart", "jetpack-my-jetpack" );
 __( "Current period", "jetpack-my-jetpack" );
-__( "Not enough space to display data", "jetpack-my-jetpack" );
-__( "Leaderboard chart", "jetpack-my-jetpack" );
 __( "Percentage change unavailable", "jetpack-my-jetpack" );
 __( "No comparison data", "jetpack-my-jetpack" );
+__( "Not enough space to display data", "jetpack-my-jetpack" );
+__( "Leaderboard chart", "jetpack-my-jetpack" );
 __( "Pie chart", "jetpack-my-jetpack" );
 __( "Semi-circle chart", "jetpack-my-jetpack" );
 __( "View detailed stats", "jetpack-my-jetpack" );
@@ -910,18 +976,12 @@ __( "Views in the last 7 days", "jetpack-my-jetpack" );
 __( "Visitors in the last 7 days", "jetpack-my-jetpack" );
 __( "Likes in the last 7 days", "jetpack-my-jetpack" );
 __( "Comments in the last 7 days", "jetpack-my-jetpack" );
-/* translators: %s: number of views */
 _n( "%s view", "%s views", 1, "jetpack-my-jetpack" );
-/* translators: %s: number of visitors */
 _n( "%s visitor", "%s visitors", 1, "jetpack-my-jetpack" );
-/* translators: %s: number of likes */
 _n( "%s like", "%s likes", 1, "jetpack-my-jetpack" );
-/* translators: %s: number of comments */
 _n( "%s comment", "%s comments", 1, "jetpack-my-jetpack" );
 __( "Connect Jetpack to use Stats", "jetpack-my-jetpack" );
-/* translators: %s is a product name, such as Stats. */
 __( "Connect %s", "jetpack-my-jetpack" );
-__( "Try again", "jetpack-my-jetpack" );
 __( "Generate backup", "jetpack-my-jetpack" );
 __( "Latest backup", "jetpack-my-jetpack" );
 __( "Failed to load latest backup", "jetpack-my-jetpack" );
@@ -935,12 +995,21 @@ __( "Activate Protect", "jetpack-my-jetpack" );
 __( "Threats found", "jetpack-my-jetpack" );
 __( "Manage Protect", "jetpack-my-jetpack" );
 __( "Failed to load threats", "jetpack-my-jetpack" );
-__( "Blocked login attempts", "jetpack-my-jetpack" );
-__( "Scan threats", "jetpack-my-jetpack" );
+__( "Add malware scanning", "jetpack-my-jetpack" );
 __( "Failed to load blocked logins", "jetpack-my-jetpack" );
+_n( "%s more view", "%s more views", 1, "jetpack-my-jetpack" );
+_n( "%s fewer view", "%s fewer views", 1, "jetpack-my-jetpack" );
+_n( "%s more visitor", "%s more visitors", 1, "jetpack-my-jetpack" );
+_n( "%s fewer visitor", "%s fewer visitors", 1, "jetpack-my-jetpack" );
+_n( "%s more like", "%s more likes", 1, "jetpack-my-jetpack" );
+_n( "%s fewer like", "%s fewer likes", 1, "jetpack-my-jetpack" );
+_n( "%s more comment", "%s more comments", 1, "jetpack-my-jetpack" );
+_n( "%s fewer comment", "%s fewer comments", 1, "jetpack-my-jetpack" );
+__( "Nothing to compare yet", "jetpack-my-jetpack" );
+_n( "No change compared to previous %d day", "No change compared to previous %d days", 1, "jetpack-my-jetpack" );
+_n( "%1$s compared to previous %2$d day", "%1$s compared to previous %2$d days", 1, "jetpack-my-jetpack" );
 __( "Activate Stats", "jetpack-my-jetpack" );
 __( "More stats", "jetpack-my-jetpack" );
-/* translators: %d: number of days. */
 _n( "Views in the last %d day", "Views in the last %d days", 1, "jetpack-my-jetpack" );
 __( "Failed to load stats", "jetpack-my-jetpack" );
 __( "Last 7 days", "jetpack-my-jetpack" );
@@ -949,6 +1018,7 @@ __( "Date range", "jetpack-my-jetpack" );
 __( "Upload to VideoPress", "jetpack-my-jetpack" );
 __( "Failed to load videos", "jetpack-my-jetpack" );
 __( "More insights", "jetpack-my-jetpack" );
+__( "Jetpack AI", "jetpack-my-jetpack" );
 __( "More about AI", "jetpack-my-jetpack" );
 __( "Increase usage", "jetpack-my-jetpack" );
 __( "More about Search", "jetpack-my-jetpack" );
@@ -957,19 +1027,14 @@ __( "Manage Social", "jetpack-my-jetpack" );
 __( "How is your site growing?", "jetpack-my-jetpack" );
 __( "How well is my site protected?", "jetpack-my-jetpack" );
 __( "What is my site status?", "jetpack-my-jetpack" );
-__( "There was a problem enabling the new SEO experience.", "jetpack-my-jetpack" );
-__( "Enabling…", "jetpack-my-jetpack" );
-__( "Try the new SEO experience", "jetpack-my-jetpack" );
-__( "A fresh way to manage your SEO", "jetpack-my-jetpack" );
-__( "Jetpack SEO now has a dedicated dashboard to manage sitemaps, search-engine visibility, social previews, and site verification — all in one place. Switch over whenever you like; your existing settings come with you.", "jetpack-my-jetpack" );
 __( "There was a problem dismissing the Automattic for Agencies banner.", "jetpack-my-jetpack" );
 __( "Are you an agency or freelancer?", "jetpack-my-jetpack" );
 __( "Automattic for Agencies is the ultimate partnership to access agency pricing, referral earnings, partner badges, and powerful tooling for agencies using WordPress.com, Pressable, WooCommerce, Jetpack, and more. Joining is free.", "jetpack-my-jetpack" );
 __( "Sign up now", "jetpack-my-jetpack" );
 __( "Dismiss the Automattic for Agencies banner", "jetpack-my-jetpack" );
-/* translators: %s: The current user's first name, or their display name. */
 __( "Welcome to Jetpack, %s!", "jetpack-my-jetpack" );
 __( "Welcome to Jetpack", "jetpack-my-jetpack" );
+__( "Connection", "jetpack-my-jetpack" );
 __( "Done", "jetpack-my-jetpack" );
 __( "Simple, yet powerful stats", "jetpack-my-jetpack" );
 __( "In a few hours you’ll see detailed insights on who’s visiting your site and where they’re coming from.", "jetpack-my-jetpack" );
@@ -981,48 +1046,35 @@ _x( "Modules", "Navigation item. Noun. Links to a list of modules for Jetpack.",
 __( "Access the full list of Jetpack modules available on your site.", "jetpack-my-jetpack" );
 __( "You're working in Offline Mode", "jetpack-my-jetpack" );
 __( "Features that need a connection to WordPress.com are paused. You can manage local features here.", "jetpack-my-jetpack" );
-/* translators: %s: Name of Jetpack partner. */
 __( "Logo of %s who are offering a coupon in partnership with Jetpack", "jetpack-my-jetpack" );
 __( "One free year of Jetpack Backup", "jetpack-my-jetpack" );
-/* translators: %s: Name of a Jetpack product. */
 __( "Redeem your coupon and get started with %s for free the first year! Never worry about losing your data, ever.", "jetpack-my-jetpack" );
-/* translators: %s: Name of a Jetpack product. */
 __( "Redeem %s", "jetpack-my-jetpack" );
 __( "Remind me later", "jetpack-my-jetpack" );
-/* translators: %s: Jetpack partner name. */
 __( "Welcome to Jetpack %s traveler!", "jetpack-my-jetpack" );
-/* translators: %s: Name of a Jetpack product. */
 __( "Set up & redeem %s", "jetpack-my-jetpack" );
-/* translators: %s: Name of a Jetpack product. */
 __( "Redeem your coupon and get started with %s for free the first year!", "jetpack-my-jetpack" );
+__( "Due to your server settings, we can't automatically install the plugin for you. Please manually install the %s plugin.", "jetpack-my-jetpack" );
+__( "Get plugin", "jetpack-my-jetpack" );
+__( "Popular upgrade", "jetpack-my-jetpack" );
 __( "Yearly", "jetpack-my-jetpack" );
 __( "Every two years", "jetpack-my-jetpack" );
 __( "Monthly", "jetpack-my-jetpack" );
-/* translators: %s is the monthly price for a product */
 __( "trial for the first month, then $%s /month, billed yearly", "jetpack-my-jetpack" );
 __( "/month, paid every two years", "jetpack-my-jetpack" );
 __( "/month", "jetpack-my-jetpack" );
-/* translators: %s: product name. */
 __( "Install %s", "jetpack-my-jetpack" );
-/* translators: %s: the product name. */
 __( "Get %s", "jetpack-my-jetpack" );
 __( "Manage plan", "jetpack-my-jetpack" );
-__( "Popular upgrade", "jetpack-my-jetpack" );
 __( "Billing term", "jetpack-my-jetpack" );
 __( "This plan change requires assistance from our support team.", "jetpack-my-jetpack" );
 __( "This plan is currently unavailable for purchase.", "jetpack-my-jetpack" );
-/* translators: %s: the total price charged for the billing term. */
 __( "%s billed per term", "jetpack-my-jetpack" );
-/* translators: %s is the plugin name. */
-__( "Due to your server settings, we can't automatically install the plugin for you. Please manually install the %s plugin.", "jetpack-my-jetpack" );
-__( "Get plugin", "jetpack-my-jetpack" );
-/* translators: %s: the call-to-action label. */
 __( "%s or Start for free", "jetpack-my-jetpack" );
+__( "Start for free", "jetpack-my-jetpack" );
 __( "Active on your site", "jetpack-my-jetpack" );
 __( "Start for Free", "jetpack-my-jetpack" );
-/* translators: "Security" here shouldn't be translated as its the name of the bundle */
 __( "Get Security", "jetpack-my-jetpack" );
-/* translators: "Complete" here shouldn't be translated as its the name of the bundle */
 __( "Get Complete", "jetpack-my-jetpack" );
 __( "Priority support", "jetpack-my-jetpack" );
 __( "Real-time backups and restores", "jetpack-my-jetpack" );
@@ -1116,10 +1168,9 @@ __( "All Jetpack Protect features", "jetpack-my-jetpack" );
 __( "Daily automated scans", "jetpack-my-jetpack" );
 __( "Plus on-demand manual scans", "jetpack-my-jetpack" );
 __( "Real-time cloud backups with 10GB storage", "jetpack-my-jetpack" );
-__( "Web Application Firewall", "jetpack-my-jetpack" );
 __( "Manual rules only", "jetpack-my-jetpack" );
 __( "Automatic protection and rule updates", "jetpack-my-jetpack" );
-__( "Brute force protection", "jetpack-my-jetpack" );
+__( "Login protection", "jetpack-my-jetpack" );
 __( "Account protection", "jetpack-my-jetpack" );
 __( "Access to scan on Cloud", "jetpack-my-jetpack" );
 __( "One-click auto fixes", "jetpack-my-jetpack" );
@@ -1129,11 +1180,9 @@ __( "Get Protect", "jetpack-my-jetpack" );
 __( "Jetpack Search Logo", "jetpack-my-jetpack" );
 __( "Help visitors find exactly what they need", "jetpack-my-jetpack" );
 __( "Number of Records", "jetpack-my-jetpack" );
-/* translators: %s: Number of records in compact form, e.g., "5k" */
 __( "%s Records", "jetpack-my-jetpack" );
 __( "All Search features", "jetpack-my-jetpack" );
 __( "Monthly Requests", "jetpack-my-jetpack" );
-/* translators: %s: Number of requests in compact form, e.g., "500" */
 __( "%s Requests", "jetpack-my-jetpack" );
 __( "Unbranded Search", "jetpack-my-jetpack" );
 __( "Not Included", "jetpack-my-jetpack" );
@@ -1164,13 +1213,11 @@ __( "All Stats features", "jetpack-my-jetpack" );
 __( "Traffic stats and trends for post and pages", "jetpack-my-jetpack" );
 __( "Detailed statistics about links leading to your site", "jetpack-my-jetpack" );
 __( "GDPR compliant", "jetpack-my-jetpack" );
-/* translators: UTM refers to the Urchin Tracking Module campaign parameters appended to a URL. */
 __( "UTM tracking", "jetpack-my-jetpack" );
 __( "Device stats", "jetpack-my-jetpack" );
 __( "Locations", "jetpack-my-jetpack" );
 __( "Country-level", "jetpack-my-jetpack" );
 __( "Region and city", "jetpack-my-jetpack" );
-/* translators: "Stats" here shouldn't be translated as it's the name of the product */
 __( "Get Paid Stats", "jetpack-my-jetpack" );
 __( "VideoPress Logo", "jetpack-my-jetpack" );
 __( "Stunning‑quality video for WordPress", "jetpack-my-jetpack" );
@@ -1196,12 +1243,9 @@ __( "Requests this month", "jetpack-my-jetpack" );
 __( "Requests for this month", "jetpack-my-jetpack" );
 __( "You've reached your request limit for this month", "jetpack-my-jetpack" );
 __( "You've used all your free requests", "jetpack-my-jetpack" );
-/* translators: %d is the number of days left in the month. */
 __( "Wait for %d days to reset your limit, or upgrade now to a higher tier for additional requests and keep your work moving forward.", "jetpack-my-jetpack" );
-/* translators: %d is the number of days left in the month. */
 __( "Wait for %d days to reset your limit, per our <link>fair usage</link> policy.", "jetpack-my-jetpack" );
 __( "Reach for More with Jetpack AI! Upgrade now for additional requests and keep your momentum going.", "jetpack-my-jetpack" );
-/* translators: %s is the next upgrade value */
 __( "Get %s requests", "jetpack-my-jetpack" );
 __( "Upgrade now", "jetpack-my-jetpack" );
 __( "Draft, transform, translate, and alter both new and existing content leveraging the capabilities of AI, inside the block editor.", "jetpack-my-jetpack" );
@@ -1223,11 +1267,13 @@ __( "Get instant feedback on your post before publishing. AI will read your post
 __( "Do you have any feedback?", "jetpack-my-jetpack" );
 __( "Help us improving the accuracy of our results and feel free to give us ideas for future implementations and improvements.", "jetpack-my-jetpack" );
 __( "Share your feedback!", "jetpack-my-jetpack" );
+__( "%s includes real-time backups, malware scanning, and spam protection.", "jetpack-my-jetpack" );
+__( "Jetpack Security provides easy-to-use, comprehensive WordPress site security, including real-time backups, a web application firewall, malware scanning, and spam protection.", "jetpack-my-jetpack" );
+__( "Learn more about Jetpack Security", "jetpack-my-jetpack" );
 __( "Your site is protected", "jetpack-my-jetpack" );
 __( "Jetpack is actively monitoring your site for security vulnerabilities and blocking malicious login attempts. Your plugins and themes are checked daily against a database of known vulnerabilities.", "jetpack-my-jetpack" );
 __( "View scan results on Jetpack Cloud", "jetpack-my-jetpack" );
 __( "Extensions checked", "jetpack-my-jetpack" );
-__( "Logins blocked", "jetpack-my-jetpack" );
 __( "What's included for free", "jetpack-my-jetpack" );
 __( "Your site benefits from these security features at no cost.", "jetpack-my-jetpack" );
 __( "Vulnerability scanning", "jetpack-my-jetpack" );
@@ -1242,9 +1288,70 @@ __( "Malware scanning (Paid)", "jetpack-my-jetpack" );
 __( "Deep, line-by-line scanning of your site files to detect malware, backdoors, and malicious code. Includes automatic fixes and real-time notifications.", "jetpack-my-jetpack" );
 __( "Learn more about the difference between Protect and Scan", "jetpack-my-jetpack" );
 __( "Want comprehensive protection?", "jetpack-my-jetpack" );
-/* translators: %s is the name of an available Jetpack bundle. */
-__( "%s includes real-time backups, malware scanning, and spam protection.", "jetpack-my-jetpack" );
-__( "Jetpack Security provides easy-to-use, comprehensive WordPress site security, including real-time backups, a web application firewall, malware scanning, and spam protection.", "jetpack-my-jetpack" );
 __( "Secure your site", "jetpack-my-jetpack" );
-__( "Learn more about Jetpack Security", "jetpack-my-jetpack" );
 __( "Checking gold status…", "jetpack-my-jetpack" );
+__( "Jetpack Golden Token", "jetpack-my-jetpack" );
+__( "Activate this feature", "jetpack-my-jetpack" );
+__( "Manage in Jetpack Settings", "jetpack-my-jetpack" );
+__( "Updated settings.", "jetpack-my-jetpack" );
+__( "Failed to save the setting.", "jetpack-my-jetpack" );
+__( "Create full-screen carousel slideshows for the images in your posts and pages. Carousel galleries are mobile-friendly and encourage site visitors to interact with your photos.", "jetpack-my-jetpack" );
+__( "Learn more about Carousel", "jetpack-my-jetpack" );
+__( "Display images in a full-screen carousel gallery", "jetpack-my-jetpack" );
+__( "Show photo Exif metadata in carousel (when available)", "jetpack-my-jetpack" );
+__( "Exif data shows viewers additional technical details of a photo, like its focal length, aperture, and ISO.", "jetpack-my-jetpack" );
+__( "Show comments area in carousel", "jetpack-my-jetpack" );
+__( "Carousel color scheme", "jetpack-my-jetpack" );
+__( "Replace the standard WordPress comment form with one that lets readers comment with their social media accounts.", "jetpack-my-jetpack" );
+__( "Learn more about Comments", "jetpack-my-jetpack" );
+__( "Use the Jetpack comment form", "jetpack-my-jetpack" );
+__( "Enable blocks in comments", "jetpack-my-jetpack" );
+__( "Comment form introduction", "jetpack-my-jetpack" );
+__( "A few catchy words to motivate your visitors to comment.", "jetpack-my-jetpack" );
+__( "Failed to get feature settings", "jetpack-my-jetpack" );
+__( "Google Analytics is a free service that complements <a>Jetpack Stats</a> with different insights into your traffic.", "jetpack-my-jetpack" );
+__( "Learn more about Google Analytics", "jetpack-my-jetpack" );
+__( "Enable Google Analytics", "jetpack-my-jetpack" );
+__( "Add a Measurement ID to start tracking.", "jetpack-my-jetpack" );
+__( "Google Analytics Measurement ID", "jetpack-my-jetpack" );
+__( "Starts with G-.", "jetpack-my-jetpack" );
+__( "Enter a Measurement ID, such as G-XXXXXXX.", "jetpack-my-jetpack" );
+__( "Anonymize IP addresses", "jetpack-my-jetpack" );
+__( "Enabling this option is mandatory in certain countries due to national privacy laws.", "jetpack-my-jetpack" );
+__( "Theme support required", "jetpack-my-jetpack" );
+__( "Your current theme doesn't support Infinite Scroll.", "jetpack-my-jetpack" );
+__( "Learn how to add support", "jetpack-my-jetpack" );
+__( "Create a smooth, uninterrupted reading experience by loading more content as visitors scroll to the bottom of your archive pages.", "jetpack-my-jetpack" );
+__( "Learn more about Infinite Scroll", "jetpack-my-jetpack" );
+__( "Load more posts without leaving the page", "jetpack-my-jetpack" );
+__( "How more posts load", "jetpack-my-jetpack" );
+__( "Load more posts in page with a button", "jetpack-my-jetpack" );
+__( "Load more posts as the reader scrolls down", "jetpack-my-jetpack" );
+__( "Use Markdown syntax to compose content with links, lists, and other styles. This setting enables Markdown in the Classic Editor as well as within a Classic Editor block.", "jetpack-my-jetpack" );
+__( "Learn more about Markdown", "jetpack-my-jetpack" );
+__( "Enable Markdown", "jetpack-my-jetpack" );
+__( "Write posts and pages with Markdown", "jetpack-my-jetpack" );
+__( "Let readers use Markdown in comments", "jetpack-my-jetpack" );
+__( "Copied to clipboard", "jetpack-my-jetpack" );
+__( "Couldn’t copy to clipboard.", "jetpack-my-jetpack" );
+__( "Post by email is a quick way to publish new posts without visiting your site. We’ll generate a unique email address for you to send your content to, which will then appear on your site just like any other post.", "jetpack-my-jetpack" );
+__( "Learn more about Post by Email", "jetpack-my-jetpack" );
+__( "Connect your WordPress.com account to get your own Post by Email address.", "jetpack-my-jetpack" );
+__( "Send your new posts to this email address:", "jetpack-my-jetpack" );
+_x( "Copy", "verb", "jetpack-my-jetpack" );
+__( "Regenerate address", "jetpack-my-jetpack" );
+__( "Create address", "jetpack-my-jetpack" );
+__( "Big iPhone/iPad Update Now Available", "jetpack-my-jetpack" );
+_x( "In \"Mobile\"", "It refers to the category where a post was found. Used in an example preview.", "jetpack-my-jetpack" );
+__( "The WordPress for Android App Gets a Big Facelift", "jetpack-my-jetpack" );
+__( "Upgrade Focus: VideoPress For Weddings", "jetpack-my-jetpack" );
+_x( "In \"Upgrade\"", "It refers to the category where a post was found. Used in an example preview.", "jetpack-my-jetpack" );
+_x( "Preview", "A header for a preview area in the configuration screen.", "jetpack-my-jetpack" );
+__( "Related", "jetpack-my-jetpack" );
+__( "Add a Related Posts Block to your site’s template in the site editor", "jetpack-my-jetpack" );
+__( "Configure related posts in the Customizer", "jetpack-my-jetpack" );
+__( "Keep your visitors engaged with related content at the bottom of each post. These settings won’t apply to <a>related posts added using the block editor</a>.", "jetpack-my-jetpack" );
+__( "Show related content after posts", "jetpack-my-jetpack" );
+__( "Highlight related content with a heading", "jetpack-my-jetpack" );
+__( "Show a thumbnail image where available", "jetpack-my-jetpack" );
+__( "Feature settings", "jetpack-my-jetpack" );

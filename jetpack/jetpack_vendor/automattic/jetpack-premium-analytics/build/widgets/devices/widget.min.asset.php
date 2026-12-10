@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('react'), 'module_dependencies' => array(array('id' => '@jetpack-premium-analytics/data', 'import' => 'static'), array('id' => '@jetpack-premium-analytics/fields', 'import' => 'static')), 'version' => '776681471c322df09863');

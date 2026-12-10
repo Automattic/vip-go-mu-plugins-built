@@ -7,7 +7,6 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Ads Served", "jetpack-ads-pkg" );
-/* translators: %s: number of ads served. */
 _n( "%s Ad Served", "%s Ads Served", 1, "jetpack-ads-pkg" );
 __( "Average CPM", "jetpack-ads-pkg" );
 __( "Revenue", "jetpack-ads-pkg" );
@@ -16,4 +15,3 @@ __( "No ads were served in this period.", "jetpack-ads-pkg" );
 __( "We couldn't load WordAds data. Please try again in a moment.", "jetpack-ads-pkg" );
 __( "Retry", "jetpack-ads-pkg" );
 __( "WordAds metric", "jetpack-ads-pkg" );
-__( "Ads summary", "jetpack-ads-pkg" );

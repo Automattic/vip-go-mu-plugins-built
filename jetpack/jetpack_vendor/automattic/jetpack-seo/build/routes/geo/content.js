@@ -7,11 +7,8 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Loading" );
-/* translators: %s: keyboard shortcut. */
-__( "Keyboard shortcut: %s" );
-/* translators: accessibility text appended to link text */
 __( "(opens in a new tab)" );
-__( "Dismiss" );
+__( "More details follow the field." );
 __( "We couldn’t load this page", "jetpack-seo" );
 __( "This is usually temporary. Give it another try.", "jetpack-seo" );
 __( "Try again", "jetpack-seo" );
@@ -22,17 +19,12 @@ __( "Features", "jetpack-components" );
 __( "Help", "jetpack-components" );
 __( "Jetpack", "jetpack-components" );
 __( "Sections" );
-/* translators: %s: an error message. */
 __( "There was an error testing Jetpack. Error: %s", "jetpack-components" );
+__( "SEO sections", "jetpack-seo" );
 __( "Overview", "jetpack-seo" );
 __( "Content", "jetpack-seo" );
 _x( "GEO", "Generative Engine Optimization; the SEO dashboard tab label", "jetpack-seo" );
 __( "Settings", "jetpack-seo" );
-__( "Make your site discoverable in search and social, and control AI access.", "jetpack-seo" );
-__( "Could not enable SEO tools. Please try again.", "jetpack-seo" );
-__( "Could not disable SEO tools. Please try again.", "jetpack-seo" );
-__( "Enable SEO tools", "jetpack-seo" );
-__( "SEO tools help your content get found: customize titles and meta descriptions, generate a sitemap, verify your site with search engines, and control how pages look when shared. Turn it on to manage all of it from here.", "jetpack-seo" );
 __( "Site name", "jetpack-seo" );
 __( "Tagline", "jetpack-seo" );
 __( "Post title", "jetpack-seo" );
@@ -52,9 +44,19 @@ __( "Sample Page", "jetpack-seo" );
 __( "News", "jetpack-seo" );
 __( "January 2025", "jetpack-seo" );
 __( "Sample Archive", "jetpack-seo" );
+__( "Search engines are discouraged from indexing this site.", "jetpack-seo" );
+__( "This site is in Coming Soon mode, so search engines cannot access its content yet.", "jetpack-seo" );
+__( "This site is not public, so search engines cannot access its content.", "jetpack-seo" );
+__( "Review site visibility settings", "jetpack-seo" );
+__( "Jetpack’s SEO titles, descriptions, structured data and llms.txt are turned off on this site. Your saved settings are kept.", "jetpack-seo" );
+__( "%1$s is managing your site’s SEO, so Jetpack has paused its SEO titles, descriptions, canonical URLs, structured data and llms.txt. Your saved settings are kept. Deactivate %1$s to use them.", "jetpack-seo" );
+__( "Manage plugins", "jetpack-seo" );
+__( "Make your site discoverable in search and social, and control AI access.", "jetpack-seo" );
 __( "Updating settings…", "jetpack-seo" );
 __( "Settings saved.", "jetpack-seo" );
 __( "Could not save settings. Please try again.", "jetpack-seo" );
+__( "Paused on this site.", "jetpack-seo" );
+__( "Paused while %s is active.", "jetpack-seo" );
 __( "Publishes a curated, AI-readable map at /llms.txt to help AI assistants find and understand your supported content.", "jetpack-seo" );
 __( "Open site visibility settings", "jetpack-seo" );
 __( "Allowed", "jetpack-seo" );
@@ -62,7 +64,6 @@ __( "Blocked", "jetpack-seo" );
 __( "Partly blocked", "jetpack-seo" );
 __( "AI crawler access", "jetpack-seo" );
 __( "Set by your privacy settings while third-party sharing is turned off.", "jetpack-seo" );
-/* translators: %s: AI crawler name, e.g. "ChatGPT (GPTBot)". */
 __( "Block %s", "jetpack-seo" );
 __( "View your robots.txt", "jetpack-seo" );
 __( "Block all", "jetpack-seo" );
@@ -70,16 +71,13 @@ __( "Unable to load GEO settings.", "jetpack-seo" );
 __( "Per-site AI crawler controls are unavailable on this path-based multisite network because every site shares one robots.txt. Manage crawler access at the network level instead.", "jetpack-seo" );
 __( "This site uses a temporary staging address (a .wpcomstaging.com subdomain), where search engines and AI crawlers are blocked. These settings will take effect once the site is on its own domain.", "jetpack-seo" );
 __( "Search engines and AI crawlers are all blocked because this site isn't set to be indexed. To choose which AI crawlers can access your site, allow search engines to index it first.", "jetpack-seo" );
-__( "Jetpack detected a static robots.txt file in the WordPress installation directory. These settings only change WordPress's virtual robots.txt; edit or remove the static file to manage AI crawler access here.", "jetpack-seo" );
+__( "Jetpack detected a static robots.txt file in your site's public directory. These settings only change WordPress's virtual robots.txt; edit or remove the static file to manage AI crawler access here.", "jetpack-seo" );
 __( "AI crawler access is set by your privacy settings while third-party sharing is turned off. Turn sharing on to manage individual crawlers here.", "jetpack-seo" );
 __( "Manage sharing settings", "jetpack-seo" );
 __( "Answer engines", "jetpack-seo" );
 __( "These crawlers fetch your pages so AI assistants like ChatGPT, Perplexity, and Claude can cite you in their answers. Blocking them can keep your site out of those answers.", "jetpack-seo" );
 __( "Training crawlers", "jetpack-seo" );
 __( "These crawlers collect your content to train AI models. Block them to keep your content out of that training. Blocking Google-Extended also keeps it out of Gemini app answers.", "jetpack-seo" );
-/* translators: %1$s: name of the active SEO plugin. */
-__( "Jetpack is not generating llms.txt while %1$s is active. Your saved setting is retained. Deactivate %1$s to let Jetpack generate the file.", "jetpack-seo" );
-__( "Jetpack is not generating llms.txt because SEO tools are disabled on this site. Your saved setting is retained.", "jetpack-seo" );
 __( "AI SEO is turned off for this site, so nothing is generated. Your choice is saved and applies again when AI SEO is turned back on.", "jetpack-seo" );
 __( "Jetpack AI is turned off for this site, so nothing is generated. Your choice is saved and applies again when Jetpack AI is turned back on.", "jetpack-seo" );
 __( "GEO stands for generative engine optimization. These settings control how AI sees and uses your site.", "jetpack-seo" );

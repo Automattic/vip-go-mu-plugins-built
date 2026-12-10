@@ -23,7 +23,9 @@
 		'wp-keycodes',
 		'wp-plugins',
 		'wp-primitives',
+		'wp-private-apis',
+		'wp-theme',
 		'wp-url'
 	),
-	'version' => 'e6824eddfb974241950f'
+	'version' => '5c9fa5da0190edef9384'
 );

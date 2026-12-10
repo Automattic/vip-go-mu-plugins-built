@@ -6,10 +6,10 @@
 // translation files resolve. Never loaded at runtime: the generated PHP
 // loaders are pinned to the .min.js sibling.
 
-/* translators: %d: number of posts published that day, e.g. "3". */
+__( "Date", "jetpack-premium-analytics-pkg" );
+__( "Posts", "jetpack-premium-analytics-pkg" );
 _n( "%d post", "%d posts", 1, "jetpack-premium-analytics-pkg" );
 __( "We couldn't load posting activity. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
-__( "Monthly posting activity", "jetpack-premium-analytics-pkg" );
 __( "No posts", "jetpack-premium-analytics-pkg" );
 __( "Fewer posts", "jetpack-premium-analytics-pkg" );
 __( "More posts", "jetpack-premium-analytics-pkg" );

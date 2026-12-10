@@ -5,6 +5,7 @@
 		'jetpack-shared-stores',
 		'lodash',
 		'react',
+		'react-dom',
 		'react-jsx-runtime',
 		'wp-a11y',
 		'wp-api-fetch',
@@ -30,9 +31,11 @@
 		'wp-plugins',
 		'wp-polyfill',
 		'wp-primitives',
+		'wp-private-apis',
+		'wp-theme',
 		'wp-token-list',
 		'wp-url',
 		'wp-viewport'
 	),
-	'version' => 'b816cf42831b7d54d7b7'
+	'version' => '6a7dc45aad7c0374f347'
 );

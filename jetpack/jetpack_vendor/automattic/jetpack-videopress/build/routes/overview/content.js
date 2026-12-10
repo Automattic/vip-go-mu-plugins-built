@@ -9,52 +9,41 @@
 __( "Jetpack Logo", "jetpack-videopress-pkg" );
 __( "An Automattic Airline", "jetpack-videopress-pkg" );
 __( "Loading", "jetpack-videopress-pkg" );
-/* translators: %s: keyboard shortcut. */
 __( "Keyboard shortcut: %s", "jetpack-videopress-pkg" );
-/* translators: accessibility text appended to link text */
 __( "(opens in a new tab)", "jetpack-videopress-pkg" );
+__( "Close", "jetpack-videopress-pkg" );
+__( "In progress", "jetpack-videopress-pkg" );
 __( "Features", "jetpack-videopress-pkg" );
 __( "Help", "jetpack-videopress-pkg" );
 __( "Jetpack", "jetpack-videopress-pkg" );
-/* translators: %1$s is button label 1 and %2$s is button label 2 */
 __( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-videopress-pkg" );
 __( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-videopress-pkg" );
-/* translators: %s is a button label */
 __( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-videopress-pkg" );
 __( "By continuing you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site’s data</shareDetailsLink> with us. We’ll check if that email is linked to an existing WordPress.com account or create a new one instantly.", "jetpack-videopress-pkg" );
 __( "Sections", "jetpack-videopress-pkg" );
-/* translators: %s: an error message. */
 __( "There was an error testing Jetpack. Error: %s", "jetpack-videopress-pkg" );
 __( "Included", "jetpack-videopress-pkg" );
 __( "Not included", "jetpack-videopress-pkg" );
 __( "Coming soon", "jetpack-videopress-pkg" );
-/* translators: %s: Name of the current feature */
 __( "%s coming soon", "jetpack-videopress-pkg" );
-/* translators: %s: Name of the current feature */
 __( "%s not included", "jetpack-videopress-pkg" );
 __( "Reduced pricing is a limited offer for the first year and renews at regular price.", "jetpack-videopress-pkg" );
 __( "/month, paid yearly", "jetpack-videopress-pkg" );
 __( "% off", "jetpack-videopress-pkg" );
 __( "% off the first year", "jetpack-videopress-pkg" );
 __( "Select period", "jetpack-videopress-pkg" );
-/* translators: %1$s: What the control picks, such as "Date range". %2$s: The selected period, such as "Last 30 days". */
 __( "%1$s: %2$s", "jetpack-videopress-pkg" );
 __( "Previous period", "jetpack-videopress-pkg" );
 __( "Next period", "jetpack-videopress-pkg" );
-__( "Dismiss", "jetpack-videopress-pkg" );
-/* translators: %s: the error. */
 __( "There was an error reconnecting Jetpack. Error: %s", "jetpack-videopress-pkg" );
 __( "Your account (connection owner)", "jetpack-videopress-pkg" );
-/* translators: %s is the display name of the Jetpack connection owner. */
 __( "Connection owner's account (%s)", "jetpack-videopress-pkg" );
 __( "Connection owner's account", "jetpack-videopress-pkg" );
 __( "Your account", "jetpack-videopress-pkg" );
 __( "Another user's account", "jetpack-videopress-pkg" );
 __( "User connection", "jetpack-videopress-pkg" );
 __( "Site connection", "jetpack-videopress-pkg" );
-/* translators: %s is what the error applies to, e.g. "Site connection" or "Your account". */
 __( "Jetpack Connection error: %s", "jetpack-videopress-pkg" );
-/* translators: %d is the number of connection errors found. */
 _n( "%d Jetpack Connection error", "%d Jetpack Connection errors", 1, "jetpack-videopress-pkg" );
 __( "Jetpack Connection error", "jetpack-videopress-pkg" );
 __( "Still having trouble? <link>Contact Jetpack Support</link>.", "jetpack-videopress-pkg" );
@@ -63,7 +52,6 @@ __( "Loading…", "jetpack-videopress-pkg" );
 __( "Restore Connection", "jetpack-videopress-pkg" );
 __( "Take Action", "jetpack-videopress-pkg" );
 __( "Reconnecting Jetpack…", "jetpack-videopress-pkg" );
-__( "Close", "jetpack-videopress-pkg" );
 __( "Add at least three chapters.", "jetpack-videopress-pkg" );
 __( "The first chapter must start at 0:00.", "jetpack-videopress-pkg" );
 __( "At least three chapters are required.", "jetpack-videopress-pkg" );
@@ -74,12 +62,12 @@ __( "Chapters cannot start after the video ends.", "jetpack-videopress-pkg" );
 __( "English (auto-generated)", "jetpack-videopress-pkg" );
 __( "Video chapters could not be updated.", "jetpack-videopress-pkg" );
 __( "Library", "jetpack-videopress-pkg" );
+__( "Playlists", "jetpack-videopress-pkg" );
 __( "Stats", "jetpack-videopress-pkg" );
 __( "Settings", "jetpack-videopress-pkg" );
 __( "You’ve reached the free plan’s 1-video limit. Upgrade to upload more.", "jetpack-videopress-pkg" );
 __( "Only video files can be uploaded.", "jetpack-videopress-pkg" );
 __( "Upgrade", "jetpack-videopress-pkg" );
-/* translators: %d: number of videos that could not be uploaded because the plan limit was reached. */
 _n( "%d video wasn’t uploaded because it exceeds your plan’s limit.", "%d videos weren’t uploaded because they exceed your plan’s limit.", 1, "jetpack-videopress-pkg" );
 __( "What VideoPress does", "jetpack-videopress-pkg" );
 __( "A player you own", "jetpack-videopress-pkg" );
@@ -90,13 +78,17 @@ __( "Share it anywhere", "jetpack-videopress-pkg" );
 __( "Every video gets a link and an embed that work off-site.", "jetpack-videopress-pkg" );
 __( "Your Video. Your Player.", "jetpack-videopress-pkg" );
 __( "The same ad-free player every video on your site will use — your visitors stay on your site, and VideoPress handles the hosting and streaming. Upload one to see it live.", "jetpack-videopress-pkg" );
-/* translators: %d: number of local videos in the media library. */
 _n( "Move %d video over", "Move %d videos over", 1, "jetpack-videopress-pkg" );
 __( "Learn more", "jetpack-videopress-pkg" );
 __( "Upload a video", "jetpack-videopress-pkg" );
 __( "Host, manage, customize, and track your videos — all in one place. <link>Learn more</link>.", "jetpack-videopress-pkg" );
+__( "Change in Settings", "jetpack-videopress-pkg" );
+__( "Your site is private, so only logged-in users can play your videos. Signed-out visitors see a private-video message instead.", "jetpack-videopress-pkg" );
+__( "Only logged-in users can play your videos. Signed-out visitors see a private-video message instead, including where your videos are embedded.", "jetpack-videopress-pkg" );
 __( "Retry", "jetpack-videopress-pkg" );
 __( "You’re on the free plan, which allows 1 video upload. Upgrade for more storage and unlimited uploads.", "jetpack-videopress-pkg" );
+__( "You also have an unused Jetpack license.", "jetpack-videopress-pkg" );
+__( "Activate license", "jetpack-videopress-pkg" );
 __( "Active metric", "jetpack-videopress-pkg" );
 __( "VIEWS", "jetpack-videopress-pkg" );
 __( "IMPRESSIONS", "jetpack-videopress-pkg" );
@@ -106,7 +98,6 @@ __( "Most viewed videos", "jetpack-videopress-pkg" );
 __( "TITLE", "jetpack-videopress-pkg" );
 __( "No videos viewed in the chosen period.", "jetpack-videopress-pkg" );
 __( "See all videos", "jetpack-videopress-pkg" );
-/* translators: %1$s is the storage percentage, from 0% to 100%, %2$s is the total storage. */
 __( "%1$s of %2$s of cloud video storage", "jetpack-videopress-pkg" );
 __( "Top videos by watch time", "jetpack-videopress-pkg" );
 __( "No videos watched in the chosen period.", "jetpack-videopress-pkg" );
@@ -127,6 +118,7 @@ __( "Invalid data", "jetpack-videopress-pkg" );
 __( "Line chart", "jetpack-videopress-pkg" );
 __( "Area chart", "jetpack-videopress-pkg" );
 __( "Week of %s", "jetpack-videopress-pkg" );
+__( "Total", "jetpack-videopress-pkg" );
 __( "Bar chart", "jetpack-videopress-pkg" );
 __( "Bar list chart", "jetpack-videopress-pkg" );
 _n( "%s item", "%s items", 1, "jetpack-videopress-pkg" );
@@ -138,12 +130,13 @@ __( "Loading map", "jetpack-videopress-pkg" );
 __( "Geo chart", "jetpack-videopress-pkg" );
 __( "Less", "jetpack-videopress-pkg" );
 __( "More", "jetpack-videopress-pkg" );
+__( "%s (incomplete)", "jetpack-videopress-pkg" );
 __( "Heatmap chart", "jetpack-videopress-pkg" );
 __( "Current period", "jetpack-videopress-pkg" );
-__( "Not enough space to display data", "jetpack-videopress-pkg" );
-__( "Leaderboard chart", "jetpack-videopress-pkg" );
 __( "Percentage change unavailable", "jetpack-videopress-pkg" );
 __( "No comparison data", "jetpack-videopress-pkg" );
+__( "Not enough space to display data", "jetpack-videopress-pkg" );
+__( "Leaderboard chart", "jetpack-videopress-pkg" );
 __( "Pie chart", "jetpack-videopress-pkg" );
 __( "Semi-circle chart", "jetpack-videopress-pkg" );
 __( "Views trends", "jetpack-videopress-pkg" );
@@ -162,23 +155,22 @@ __( "Weeks", "jetpack-videopress-pkg" );
 __( "Months", "jetpack-videopress-pkg" );
 __( "Compare", "jetpack-videopress-pkg" );
 __( "Granularity", "jetpack-videopress-pkg" );
+__( "Your browser couldn’t complete the request to your site. A firewall, CDN or redirect may be interfering. Reload the page and try again.", "jetpack-videopress-pkg" );
+__( "Your site’s REST API couldn’t be reached. A security plugin or server rule may be blocking it.", "jetpack-videopress-pkg" );
+__( "Your site sent an unexpected response. Another plugin or a PHP error may be adding extra output; your site’s error log, or temporarily deactivating other plugins, can show which.", "jetpack-videopress-pkg" );
+__( "Your session expired. Reload the page and try again.", "jetpack-videopress-pkg" );
+__( "You don’t have permission to do this. Ask a site administrator.", "jetpack-videopress-pkg" );
+__( "Your site’s server ran into a problem. Try again in a few minutes. If it keeps happening, your site’s error log may show the cause.", "jetpack-videopress-pkg" );
 __( "Unavailable in <a>Offline Mode</a>", "jetpack-videopress-pkg" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com couldn’t make a secure (HTTPS) connection to your site at %s. Its SSL certificate or HTTPS setup may be invalid. Ask your hosting provider to check it.", "jetpack-videopress-pkg" );
 __( "WordPress.com couldn’t make a secure (HTTPS) connection to your site. Its SSL certificate or HTTPS setup may be invalid. Ask your hosting provider to check it.", "jetpack-videopress-pkg" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com couldn’t reach your site at %s to verify it. Make sure your site is publicly reachable and its domain and SSL certificate are set up correctly. If they are, ask your hosting provider whether they block connections from WordPress.com.", "jetpack-videopress-pkg" );
 __( "WordPress.com couldn’t reach your site to verify it. Make sure your site is publicly reachable and its domain and SSL certificate are set up correctly. If they are, ask your hosting provider whether they block connections from WordPress.com.", "jetpack-videopress-pkg" );
-/* translators: %s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com reached your site at %s, but the connection endpoint was not found. A security plugin or server rule may be blocking xmlrpc.php or the REST API.", "jetpack-videopress-pkg" );
 __( "WordPress.com reached your site, but the connection endpoint was not found. A security plugin or server rule may be blocking xmlrpc.php or the REST API.", "jetpack-videopress-pkg" );
-/* translators: %1$d is an HTTP status code, e.g. 500; %2$s is the site URL WordPress.com tried, e.g. https://example.com. */
 __( "WordPress.com got an error (HTTP %1$d) when it tried to verify your site at %2$s. Your site’s error log may show the cause.", "jetpack-videopress-pkg" );
-/* translators: %d is an HTTP status code, e.g. 500. */
 __( "WordPress.com got an error (HTTP %d) when it tried to verify your site. Your site’s error log may show the cause.", "jetpack-videopress-pkg" );
-/* translators: %1$s is the site URL WordPress.com tried, e.g. https://example.com; %2$d is an HTTP status code, e.g. 403. */
 __( "Something blocked WordPress.com from verifying your site at %1$s (HTTP %2$d). Try again in a minute. If it keeps happening, a firewall or security rule is usually the cause: ask your hosting provider to allow connections from WordPress.com.", "jetpack-videopress-pkg" );
-/* translators: %d is an HTTP status code, e.g. 403. */
 __( "Something blocked WordPress.com from verifying your site (HTTP %d). Try again in a minute. If it keeps happening, a firewall or security rule is usually the cause: ask your hosting provider to allow connections from WordPress.com.", "jetpack-videopress-pkg" );
 __( "Your site is on a private network, so WordPress.com can’t reach it. Jetpack can only connect sites that are publicly accessible.", "jetpack-videopress-pkg" );
 __( "Your site’s address is on WordPress.com. Jetpack connects WordPress sites hosted elsewhere, so it can’t connect this one.", "jetpack-videopress-pkg" );
@@ -193,23 +185,20 @@ __( "PHP’s XML extension isn’t available on your site, and Jetpack needs it 
 __( "WordPress.com couldn’t read your site’s response. Another plugin may be adding extra output to xmlrpc.php. Try deactivating other plugins.", "jetpack-videopress-pkg" );
 __( "The connection attempt expired or was interrupted, for example by another connection attempt at the same time. Please try again.", "jetpack-videopress-pkg" );
 __( "WordPress.com couldn’t register your site right now. Please try again in a few minutes, and contact support if it keeps happening.", "jetpack-videopress-pkg" );
-__( "The connection request got an unexpected response. Another plugin or a PHP error may be adding extra output; your site’s error log, or temporarily deactivating other plugins, can show which.", "jetpack-videopress-pkg" );
-__( "Your site’s REST API couldn’t be reached. A security plugin or server rule may be blocking it.", "jetpack-videopress-pkg" );
-__( "Your browser couldn’t complete the request to your site. A firewall, CDN or redirect may be interfering. Reload the page and try again.", "jetpack-videopress-pkg" );
-__( "Your session expired. Reload the page and try again.", "jetpack-videopress-pkg" );
-__( "A critical error stopped the connection. Your site’s error log has the details.", "jetpack-videopress-pkg" );
 __( "Only site administrators can connect this site. Ask an administrator to connect it.", "jetpack-videopress-pkg" );
 __( "Your site couldn’t reach WordPress.com. Ask your hosting provider to allow outgoing connections from your site to jetpack.wordpress.com.", "jetpack-videopress-pkg" );
 __( "WordPress.com is temporarily unavailable. Please try again in a minute.", "jetpack-videopress-pkg" );
 __( "Your site got an unexpected response from WordPress.com. If your hosting provider filters outgoing connections, ask them to allow jetpack.wordpress.com.", "jetpack-videopress-pkg" );
 __( "WordPress.com returned an unexpected response when registering your site. Please try again in a minute.", "jetpack-videopress-pkg" );
-__( "Connect to set up VideoPress", "jetpack-videopress-pkg" );
-__( "VideoPress needs a connection to WordPress.com before you can upload and manage your videos.", "jetpack-videopress-pkg" );
-__( "Connecting…", "jetpack-videopress-pkg" );
 __( "Connect", "jetpack-videopress-pkg" );
+__( "Connecting…", "jetpack-videopress-pkg" );
+__( "Connect your account", "jetpack-videopress-pkg" );
+__( "Connect your WordPress.com account", "jetpack-videopress-pkg" );
+__( "Connect to set up VideoPress", "jetpack-videopress-pkg" );
+__( "This site is already connected to WordPress.com, but your account isn’t. Connect it to upload videos and edit their details.", "jetpack-videopress-pkg" );
+__( "VideoPress needs a connection to WordPress.com before you can upload and manage your videos.", "jetpack-videopress-pkg" );
 __( "Checkout could not start. Please try again.", "jetpack-videopress-pkg" );
 __( "An error occurred. Please try again.", "jetpack-videopress-pkg" );
-/* translators: %1$s: the discount amount */
 __( "%1$s%% off", "jetpack-videopress-pkg" );
 __( "/month, billed yearly", "jetpack-videopress-pkg" );
 __( "Get VideoPress", "jetpack-videopress-pkg" );

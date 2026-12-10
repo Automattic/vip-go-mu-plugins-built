@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array(), 'version' => 'c965500ad2ed122d4b41');
+<?php return array('dependencies' => array(), 'module_dependencies' => array(array('id' => '@jetpack-premium-analytics/data', 'import' => 'static')), 'version' => '1ddc89dda2f0b01b3015');
