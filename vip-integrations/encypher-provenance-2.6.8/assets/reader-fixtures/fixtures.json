@@ -1,0 +1,2099 @@
+{
+    "schema_version": 1,
+    "note": "Canned answers for the Encypher > Reader experience gallery. Each 2xx outcome carries the upstream API response it came from, and its body is what the plugin's own normalizer produces from that response, so the gallery cannot drift from what readers receive. Editorial facts come from signed post meta, not from the API. Nothing here reaches a network, and no fixture describes a real article.",
+    "post_id": 101,
+    "media": [
+        {
+            "id": 201,
+            "type": "image",
+            "claim": "urn:c2pa:preview-image"
+        },
+        {
+            "id": 202,
+            "type": "audio",
+            "claim": "urn:c2pa:preview-audio"
+        },
+        {
+            "id": 203,
+            "type": "video",
+            "claim": "urn:c2pa:preview-video"
+        }
+    ],
+    "sample_cards": {
+        "article": "article.trusted",
+        "image": "media.image.trusted",
+        "audio": "media.audio.trusted",
+        "video": "media.video.trusted"
+    },
+    "cards": [
+        {
+            "id": "entry.bottom",
+            "section": "entry",
+            "pinned": {
+                "badge_position": "bottom"
+            },
+            "controls": [
+                "article"
+            ]
+        },
+        {
+            "id": "entry.top",
+            "section": "entry",
+            "pinned": {
+                "badge_position": "top"
+            },
+            "controls": [
+                "article"
+            ]
+        },
+        {
+            "id": "entry.below_title",
+            "section": "entry",
+            "pinned": {
+                "badge_position": "below-title"
+            },
+            "controls": [
+                "article"
+            ]
+        },
+        {
+            "id": "entry.floating",
+            "section": "entry",
+            "pinned": {
+                "badge_position": "bottom-right"
+            },
+            "controls": [
+                "article"
+            ]
+        },
+        {
+            "id": "entry.media",
+            "section": "entry",
+            "pinned": {
+                "media_badges": true
+            },
+            "controls": [
+                "article",
+                "image",
+                "audio",
+                "video"
+            ]
+        },
+        {
+            "id": "entry.media.off",
+            "section": "entry",
+            "pinned": {
+                "media_badges": false
+            },
+            "controls": [
+                "article",
+                "image"
+            ]
+        },
+        {
+            "id": "article.trusted",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "signed_at": "2026-09-20T14:00:00Z",
+                        "verified_at": "2026-09-20T14:02:11Z",
+                        "metadata": {
+                            "manifest_url": "https://verify.example.test/m/abc"
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "tampered": false,
+                            "revoked": false,
+                            "reason_code": "OK",
+                            "signer_trust": "trusted",
+                            "trust_policy": "c2pa-trust-list",
+                            "trust_anchor": "C2PA Trust List",
+                            "retryable": false
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "by": "Jane Reporter",
+                                "descriptions": [
+                                    {
+                                        "value": "How the budget vote unfolded."
+                                    }
+                                ],
+                                "credit_line": "Example News staff",
+                                "source": "City council records"
+                            },
+                            "technical": {
+                                "ninjs": {
+                                    "uri": "https://news.example.test/budget-vote/"
+                                }
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "signed_at": "2026-09-20T14:00:00Z",
+                        "verified_at": "2026-09-20T14:02:11Z",
+                        "c2pa_manifest": {
+                            "manifest_url": "https://verify.example.test/m/abc"
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "tampered": false,
+                            "revoked": false,
+                            "reason_code": "OK",
+                            "signer_trust": "trusted",
+                            "trust_policy": "c2pa-trust-list",
+                            "trust_anchor": "C2PA Trust List",
+                            "retryable": false
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.ai.created",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "declared_source_type": "trainedAlgorithmicMedia",
+            "expect": {
+                "state": "trusted",
+                "retry": false,
+                "ai_label": "created"
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "signed_at": "2026-09-20T14:00:00Z",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "by": "Newsroom automation desk",
+                                "digital_source_type": "trainedAlgorithmicMedia"
+                            },
+                            "technical": {
+                                "ninjs": []
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "signed_at": "2026-09-20T14:00:00Z",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.ai.assisted",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "declared_source_type": "compositeWithTrainedAlgorithmicMedia",
+            "expect": {
+                "state": "trusted",
+                "retry": false,
+                "ai_label": "assisted"
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "by": "Jane Reporter",
+                                "digital_source_type": "compositeWithTrainedAlgorithmicMedia"
+                            },
+                            "technical": {
+                                "ninjs": []
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.ai.off",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "pinned": {
+                "ai_disclosure_label": false
+            },
+            "declared_source_type": "trainedAlgorithmicMedia",
+            "expect": {
+                "state": "trusted",
+                "retry": false,
+                "ai_label": ""
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "digital_source_type": "trainedAlgorithmicMedia"
+                            },
+                            "technical": {
+                                "ninjs": []
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.human.declared",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "declared_source_type": "digitalCapture",
+            "expect": {
+                "state": "trusted",
+                "retry": false,
+                "ai_label": ""
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "digital_source_type": "human_created"
+                            },
+                            "technical": {
+                                "ninjs": []
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.rights.allowed",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "rights": {
+                            "license_type": "CC BY 4.0",
+                            "usage_terms": "Attribution required.",
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "permitted",
+                                        "ai_inference": "permitted",
+                                        "data_mining": "prohibited"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "rights": {
+                            "license_type": "CC BY 4.0",
+                            "usage_terms": "Attribution required.",
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "permitted",
+                                        "ai_inference": "permitted",
+                                        "data_mining": "prohibited"
+                                    }
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.rights.license_required",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "rights": {
+                            "license_type": "All rights reserved",
+                            "contact_email": "licensing@news.example.test",
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "license_required"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "rights": {
+                            "license_type": "All rights reserved",
+                            "contact_email": "licensing@news.example.test",
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "license_required"
+                                    }
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.rights.unknown",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "rights": {
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "unknown"
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "rights": {
+                            "embedded": {
+                                "training_mining": {
+                                    "use": {
+                                        "ai_training": "unknown"
+                                    }
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.identity.verified",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "cawg_actor": "trusted",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "cawg_identities": [
+                            {
+                                "named_actor": "Jane Reporter",
+                                "trust_status": "trusted"
+                            }
+                        ],
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "cawg_identities": [
+                            {
+                                "named_actor": "Jane Reporter",
+                                "trust_status": "trusted"
+                            }
+                        ],
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.identity.claimed",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "cawg_actor": "well_formed_untrusted",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "cawg_identities": [
+                            {
+                                "named_actor": "Jane Reporter",
+                                "trust_status": "well_formed_untrusted"
+                            }
+                        ],
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "cawg_identities": [
+                            {
+                                "named_actor": "Jane Reporter",
+                                "trust_status": "well_formed_untrusted"
+                            }
+                        ],
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.valid_untrusted",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "valid_untrusted",
+            "expect": {
+                "state": "valid_untrusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Outside Publisher",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "valid_untrusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "untrusted",
+                            "reason_code": "UNTRUSTED_SIGNER"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "UNTRUSTED_SIGNER",
+                        "signing_identity": "Outside Publisher",
+                        "trust_level": "untrusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "valid_untrusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "untrusted",
+                            "reason_code": "UNTRUSTED_SIGNER"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.excerpt_verified",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "excerpt_verified",
+            "expect": {
+                "state": "excerpt_verified",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "The Daily Register",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "excerpt_verified",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "EXCERPT_MATCH"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "EXCERPT_MATCH",
+                        "signing_identity": "The Daily Register",
+                        "trust_level": "trusted",
+                        "fragment_layer": "verbatim",
+                        "fragment_layer_reason": "CANONICAL_EXCERPT",
+                        "granularity": "sentence",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "excerpt_verified",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "EXCERPT_MATCH"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.excerpt_unconfirmed",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "excerpt_unconfirmed",
+            "expect": {
+                "state": "excerpt_unconfirmed",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "excerpt_unconfirmed",
+                            "provenance_present": true,
+                            "valid": false,
+                            "tampered": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "EXCERPT_UNCONFIRMED"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "EXCERPT_UNCONFIRMED",
+                        "fragment_layer": "unconfirmed",
+                        "fragment_layer_reason": "CANONICAL_UNCONFIRMED",
+                        "granularity": "sentence",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "excerpt_unconfirmed",
+                            "provenance_present": true,
+                            "valid": false,
+                            "tampered": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "EXCERPT_UNCONFIRMED"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.changed",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "changed",
+            "expect": {
+                "state": "changed",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "changed",
+                            "provenance_present": true,
+                            "valid": false,
+                            "tampered": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "CONTENT_MISMATCH"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": true,
+                        "reason_code": "CONTENT_MISMATCH",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "changed",
+                            "provenance_present": true,
+                            "valid": false,
+                            "tampered": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "CONTENT_MISMATCH"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.invalid",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "invalid",
+            "expect": {
+                "state": "changed",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "invalid",
+                            "provenance_present": true,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "SIGNATURE_INVALID"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "SIGNATURE_INVALID",
+                        "trust_level": "unknown",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "invalid",
+                            "provenance_present": true,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "SIGNATURE_INVALID"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.revoked",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "revoked",
+            "expect": {
+                "state": "changed",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "revoked",
+                            "provenance_present": true,
+                            "valid": false,
+                            "revoked": true,
+                            "signer_trust": "untrusted",
+                            "reason_code": "CERT_REVOKED"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "CERT_REVOKED",
+                        "trust_level": "untrusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "revoked",
+                            "provenance_present": true,
+                            "valid": false,
+                            "revoked": true,
+                            "signer_trust": "untrusted",
+                            "reason_code": "CERT_REVOKED"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.retracted",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "revoked",
+            "expect": {
+                "state": "retracted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "revoked",
+                            "provenance_present": true,
+                            "valid": false,
+                            "revoked": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "DOC_REVOKED"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "DOC_REVOKED",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "revoked",
+                            "provenance_present": true,
+                            "valid": false,
+                            "revoked": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "DOC_REVOKED"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.updated_unsigned",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "error_code": "provenance_update_pending",
+            "expect": {
+                "state": "updated_unsigned",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 409,
+                    "body": {
+                        "code": "provenance_update_pending",
+                        "message": "This article was updated after it was signed. The update has not been signed yet.",
+                        "data": {
+                            "status": 409
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.unavailable",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "unavailable",
+            "expect": {
+                "state": "unavailable",
+                "retry": true
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "unavailable",
+                            "provenance_present": true,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "VERIFY_EXCEPTION",
+                            "retryable": true
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "VERIFY_EXCEPTION",
+                        "trust_level": "unknown",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "unavailable",
+                            "provenance_present": true,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "VERIFY_EXCEPTION",
+                            "retryable": true
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.no_provenance",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "wire_status": "no_provenance",
+            "expect": {
+                "state": "not_present",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "no_provenance",
+                            "provenance_present": false,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "NO_MANIFEST"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": false,
+                        "tampered": false,
+                        "reason_code": "NO_MANIFEST",
+                        "trust_level": "unknown",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "no_provenance",
+                            "provenance_present": false,
+                            "valid": false,
+                            "signer_trust": "unknown",
+                            "reason_code": "NO_MANIFEST"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "article.checking",
+            "section": "article",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "checking",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "pending": true
+                }
+            }
+        },
+        {
+            "id": "section.trusted",
+            "section": "section",
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "then": [
+                "section:blk-intro"
+            ],
+            "expect": {
+                "state": "trusted",
+                "retry": false,
+                "sections": [
+                    "blk-intro"
+                ]
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "article"
+                            },
+                            "summary": {
+                                "by": "Jane Reporter"
+                            },
+                            "technical": {
+                                "ninjs": {
+                                    "uri": "https://news.example.test/budget-vote/",
+                                    "associations": [
+                                        {
+                                            "type": "component",
+                                            "uri": "https://news.example.test/budget-vote/#blk-intro",
+                                            "name": "Introduction",
+                                            "by": "Jane Reporter"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                },
+                "101:0:blk-intro": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "editorial": {
+                            "schema_version": 1,
+                            "binding_confirmed": true,
+                            "scope": {
+                                "type": "block",
+                                "block_id": "blk-intro",
+                                "name": "Introduction"
+                            },
+                            "summary": {
+                                "by": "Jane Reporter"
+                            },
+                            "technical": {
+                                "ninjs": []
+                            }
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "media.image.trusted",
+            "section": "media",
+            "pinned": {
+                "media_badges": true
+            },
+            "controls": [
+                "article",
+                "image"
+            ],
+            "open": "101:201:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:201:": {
+                    "http_status": 200,
+                    "body": {
+                        "detected": true,
+                        "valid": true,
+                        "media_type": "image",
+                        "format": "image/jpeg",
+                        "signing_identity": "Example News",
+                        "summary": {
+                            "statement": "Verified C2PA record signed by Example News.",
+                            "valid": true,
+                            "signer": "Example News",
+                            "trusted_signer": true,
+                            "source_type": "Captured by a camera or recording device",
+                            "source_type_uri": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+                            "software_agent": "Example Camera 2.1",
+                            "claim_generator": "",
+                            "actions": [
+                                "c2pa.created",
+                                "c2pa.published"
+                            ],
+                            "signed_at": "2026-09-20T13:58:00Z",
+                            "spec_version": "",
+                            "format": "image/jpeg",
+                            "has_rights": false
+                        },
+                        "details": {
+                            "success": true,
+                            "valid": true,
+                            "tampered": false,
+                            "reason_code": "OK",
+                            "media_type": "image",
+                            "signing_identity": "Example News",
+                            "trust_level": "trusted",
+                            "signed_at": "2026-09-20T13:58:00Z",
+                            "c2pa_instance_id": "urn:c2pa:preview-image",
+                            "c2pa_manifest": {
+                                "active_manifest": "urn:c2pa:preview-image",
+                                "manifests": {
+                                    "urn:c2pa:preview-image": {
+                                        "ingredients": [
+                                            {
+                                                "title": "IMG_2041.jpg",
+                                                "relationship": "parentOf"
+                                            }
+                                        ],
+                                        "assertions": [
+                                            {
+                                                "label": "c2pa.actions.v2",
+                                                "data": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "c2pa.created",
+                                                            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+                                                            "softwareAgent": {
+                                                                "name": "Example Camera",
+                                                                "version": "2.1"
+                                                            }
+                                                        },
+                                                        {
+                                                            "action": "c2pa.published"
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "reader_verdict": {
+                                "schema_version": 1,
+                                "status": "verified_trusted",
+                                "provenance_present": true,
+                                "valid": true,
+                                "signer_trust": "trusted",
+                                "reason_code": "OK"
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        },
+                        "signed_at": "2026-09-20T13:58:00Z"
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "media_type": "image",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "signed_at": "2026-09-20T13:58:00Z",
+                        "c2pa_instance_id": "urn:c2pa:preview-image",
+                        "c2pa_manifest": {
+                            "active_manifest": "urn:c2pa:preview-image",
+                            "manifests": {
+                                "urn:c2pa:preview-image": {
+                                    "ingredients": [
+                                        {
+                                            "title": "IMG_2041.jpg",
+                                            "relationship": "parentOf"
+                                        }
+                                    ],
+                                    "assertions": [
+                                        {
+                                            "label": "c2pa.actions.v2",
+                                            "data": {
+                                                "actions": [
+                                                    {
+                                                        "action": "c2pa.created",
+                                                        "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+                                                        "softwareAgent": {
+                                                            "name": "Example Camera",
+                                                            "version": "2.1"
+                                                        }
+                                                    },
+                                                    {
+                                                        "action": "c2pa.published"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "media.audio.trusted",
+            "section": "media",
+            "pinned": {
+                "media_badges": true
+            },
+            "controls": [
+                "article",
+                "audio"
+            ],
+            "open": "101:202:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:202:": {
+                    "http_status": 200,
+                    "body": {
+                        "detected": true,
+                        "valid": true,
+                        "media_type": "audio",
+                        "format": "audio/mpeg",
+                        "signing_identity": "Example News",
+                        "summary": {
+                            "statement": "Verified C2PA record signed by Example News.",
+                            "valid": true,
+                            "signer": "Example News",
+                            "trusted_signer": true,
+                            "source_type": "",
+                            "source_type_uri": "",
+                            "software_agent": "",
+                            "claim_generator": "",
+                            "actions": [
+                                "c2pa.created"
+                            ],
+                            "signed_at": "",
+                            "spec_version": "",
+                            "format": "audio/mpeg",
+                            "has_rights": false
+                        },
+                        "details": {
+                            "success": true,
+                            "valid": true,
+                            "tampered": false,
+                            "reason_code": "OK",
+                            "media_type": "audio",
+                            "signing_identity": "Example News",
+                            "trust_level": "trusted",
+                            "c2pa_instance_id": "urn:c2pa:preview-audio",
+                            "c2pa_manifest": {
+                                "active_manifest": "urn:c2pa:preview-audio",
+                                "manifests": {
+                                    "urn:c2pa:preview-audio": {
+                                        "assertions": [
+                                            {
+                                                "label": "c2pa.actions.v2",
+                                                "data": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "c2pa.created"
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "reader_verdict": {
+                                "schema_version": 1,
+                                "status": "verified_trusted",
+                                "provenance_present": true,
+                                "valid": true,
+                                "signer_trust": "trusted",
+                                "reason_code": "OK"
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "media_type": "audio",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "c2pa_instance_id": "urn:c2pa:preview-audio",
+                        "c2pa_manifest": {
+                            "active_manifest": "urn:c2pa:preview-audio",
+                            "manifests": {
+                                "urn:c2pa:preview-audio": {
+                                    "assertions": [
+                                        {
+                                            "label": "c2pa.actions.v2",
+                                            "data": {
+                                                "actions": [
+                                                    {
+                                                        "action": "c2pa.created"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "media.video.trusted",
+            "section": "media",
+            "pinned": {
+                "media_badges": true
+            },
+            "controls": [
+                "article",
+                "video"
+            ],
+            "open": "101:203:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:203:": {
+                    "http_status": 200,
+                    "body": {
+                        "detected": true,
+                        "valid": true,
+                        "media_type": "video",
+                        "format": "video/mp4",
+                        "signing_identity": "Example News",
+                        "summary": {
+                            "statement": "Verified C2PA record: created with generative AI.",
+                            "valid": true,
+                            "signer": "Example News",
+                            "trusted_signer": true,
+                            "source_type": "Created with generative AI",
+                            "source_type_uri": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+                            "software_agent": "",
+                            "claim_generator": "",
+                            "actions": [
+                                "c2pa.created",
+                                "c2pa.transcoded"
+                            ],
+                            "signed_at": "",
+                            "spec_version": "",
+                            "format": "video/mp4",
+                            "has_rights": false
+                        },
+                        "details": {
+                            "success": true,
+                            "valid": true,
+                            "tampered": false,
+                            "reason_code": "OK",
+                            "media_type": "video",
+                            "signing_identity": "Example News",
+                            "trust_level": "trusted",
+                            "c2pa_instance_id": "urn:c2pa:preview-video",
+                            "c2pa_manifest": {
+                                "active_manifest": "urn:c2pa:preview-video",
+                                "manifests": {
+                                    "urn:c2pa:preview-video": {
+                                        "assertions": [
+                                            {
+                                                "label": "c2pa.actions.v2",
+                                                "data": {
+                                                    "actions": [
+                                                        {
+                                                            "action": "c2pa.created",
+                                                            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+                                                        },
+                                                        {
+                                                            "action": "c2pa.transcoded"
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            "reader_verdict": {
+                                "schema_version": 1,
+                                "status": "verified_trusted",
+                                "provenance_present": true,
+                                "valid": true,
+                                "signer_trust": "trusted",
+                                "reason_code": "OK"
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "media_type": "video",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "c2pa_instance_id": "urn:c2pa:preview-video",
+                        "c2pa_manifest": {
+                            "active_manifest": "urn:c2pa:preview-video",
+                            "manifests": {
+                                "urn:c2pa:preview-video": {
+                                    "assertions": [
+                                        {
+                                            "label": "c2pa.actions.v2",
+                                            "data": {
+                                                "actions": [
+                                                    {
+                                                        "action": "c2pa.created",
+                                                        "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+                                                    },
+                                                    {
+                                                        "action": "c2pa.transcoded"
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        },
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "branding.standard",
+            "section": "branding",
+            "white_label": false,
+            "pinned": {
+                "powered_by_encypher": false,
+                "show_badge": false
+            },
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "branding.site_logo",
+            "section": "branding",
+            "white_label": true,
+            "requires": "white_label",
+            "pinned": {
+                "powered_by_encypher": true
+            },
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "branding.no_powered_by",
+            "section": "branding",
+            "white_label": true,
+            "requires": "white_label",
+            "pinned": {
+                "powered_by_encypher": false
+            },
+            "controls": [
+                "article"
+            ],
+            "open": "101:0:",
+            "expect": {
+                "state": "trusted",
+                "retry": false
+            },
+            "outcomes": {
+                "101:0:": {
+                    "http_status": 200,
+                    "body": {
+                        "signing_identity": "Example News",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    },
+                    "upstream": {
+                        "success": true,
+                        "valid": true,
+                        "tampered": false,
+                        "reason_code": "OK",
+                        "signing_identity": "Example News",
+                        "trust_level": "trusted",
+                        "reader_verdict": {
+                            "schema_version": 1,
+                            "status": "verified_trusted",
+                            "provenance_present": true,
+                            "valid": true,
+                            "signer_trust": "trusted",
+                            "reason_code": "OK"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "error_cards": [
+        {
+            "code": "signing_incomplete",
+            "http_status": 409,
+            "target": "101:0:"
+        },
+        {
+            "code": "invalid_post",
+            "http_status": 404,
+            "target": "101:0:"
+        },
+        {
+            "code": "invalid_post_status",
+            "http_status": 403,
+            "target": "101:0:"
+        },
+        {
+            "code": "rest_invalid_param",
+            "http_status": 400,
+            "target": "101:0:"
+        },
+        {
+            "code": "provenance_not_current",
+            "http_status": 409,
+            "target": "101:0:"
+        },
+        {
+            "code": "provenance_not_signed",
+            "http_status": 404,
+            "target": "101:0:"
+        },
+        {
+            "code": "rate_limited",
+            "http_status": 429,
+            "target": "101:0:"
+        },
+        {
+            "code": "media_not_signed",
+            "http_status": 404,
+            "target": "101:201:",
+            "media": "image",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "media_delivery_mismatch",
+            "http_status": 409,
+            "target": "101:201:",
+            "media": "image",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "media_delivery_unavailable",
+            "http_status": 502,
+            "target": "101:201:",
+            "media": "image",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "media_unreadable",
+            "http_status": 409,
+            "target": "101:201:",
+            "media": "image",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "public_media_checks_disabled",
+            "http_status": 403,
+            "target": "101:202:",
+            "media": "audio",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "file_too_large",
+            "http_status": 409,
+            "target": "101:203:",
+            "media": "video",
+            "pinned": {
+                "media_badges": true
+            }
+        },
+        {
+            "code": "verify_media_bad_response",
+            "http_status": 502,
+            "target": "101:201:",
+            "media": "image",
+            "pinned": {
+                "media_badges": true
+            }
+        }
+    ],
+    "reports": [
+        {
+            "id": "report.trusted",
+            "data": {
+                "post": {
+                    "title": "Council passes budget",
+                    "url": "https://news.example.test/budget-vote/"
+                },
+                "c2pa": {
+                    "status": "signed"
+                },
+                "verification": {
+                    "signing_identity": "Example News",
+                    "signed_at": "2026-09-20T14:00:00Z",
+                    "verified_at": "2026-09-20T14:02:11Z",
+                    "reader_verdict": {
+                        "schema_version": 1,
+                        "status": "verified_trusted",
+                        "provenance_present": true,
+                        "valid": true,
+                        "signer_trust": "trusted",
+                        "reason_code": "OK"
+                    },
+                    "rights": {
+                        "contact_email": "licensing@news.example.test",
+                        "embedded": {
+                            "training_mining": {
+                                "use": {
+                                    "ai_training": "license_required"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "id": "report.changed",
+            "data": {
+                "post": {
+                    "title": "Council passes budget",
+                    "url": "https://news.example.test/budget-vote/"
+                },
+                "c2pa": {
+                    "status": "modified"
+                },
+                "verification": {
+                    "reader_verdict": {
+                        "schema_version": 1,
+                        "status": "changed",
+                        "provenance_present": true,
+                        "valid": false,
+                        "tampered": true,
+                        "signer_trust": "trusted",
+                        "reason_code": "CONTENT_MISMATCH"
+                    }
+                }
+            }
+        },
+        {
+            "id": "report.section",
+            "data": {
+                "post": {
+                    "title": "Council passes budget",
+                    "url": "https://news.example.test/budget-vote/"
+                },
+                "c2pa": {
+                    "status": "signed"
+                },
+                "verification": {
+                    "signing_identity": "Example News",
+                    "reader_verdict": {
+                        "schema_version": 1,
+                        "status": "verified_trusted",
+                        "provenance_present": true,
+                        "valid": true,
+                        "signer_trust": "trusted",
+                        "reason_code": "OK"
+                    },
+                    "editorial": {
+                        "schema_version": 1,
+                        "binding_confirmed": true,
+                        "scope": {
+                            "type": "block",
+                            "block_id": "blk-intro",
+                            "name": "Introduction"
+                        },
+                        "summary": {
+                            "by": "Jane Reporter"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "receipts": [
+        {
+            "id": "receipt.current",
+            "payload": {
+                "publisher": "Example News",
+                "canonicalUrl": "https://news.example.test/budget-vote/",
+                "signedAt": "2026-09-20T14:00:00Z",
+                "liveVerifiedAt": "2026-09-20T14:05:00Z",
+                "integrity": "live_verified",
+                "generationId": "urn:c2pa:preview-article",
+                "workId": "doc_1",
+                "supersededAt": "",
+                "availability": "public",
+                "receiptVersion": 1,
+                "assuranceState": "committed"
+            }
+        },
+        {
+            "id": "receipt.superseded",
+            "payload": {
+                "publisher": "Example News",
+                "canonicalUrl": "https://news.example.test/budget-vote/",
+                "signedAt": "2026-09-20T14:00:00Z",
+                "liveVerifiedAt": "",
+                "integrity": "unknown",
+                "generationId": "urn:c2pa:preview-article",
+                "workId": "doc_1",
+                "supersededAt": "2026-09-22T09:00:00Z",
+                "availability": "public",
+                "receiptVersion": 1,
+                "assuranceState": "committed"
+            }
+        }
+    ]
+}

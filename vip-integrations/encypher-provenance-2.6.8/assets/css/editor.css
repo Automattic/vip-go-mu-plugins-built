@@ -1,0 +1,1363 @@
+.encypher-provenance-status {
+    padding: 12px 0;
+}
+
+.encypher-status-hero {
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid transparent;
+}
+
+.encypher-status-hero--signed,
+.encypher-status-hero--verified {
+    color: #1b2f50;
+    background: #eef5ff;
+    border-color: #c4d6e8;
+}
+
+.encypher-status-hero--unknown {
+    color: #50575e;
+    background: #f6f7f7;
+    border-color: #c3c4c7;
+}
+
+.encypher-status-hero--signing {
+    color: #1b2f50;
+    background: #eef5ff;
+    border-color: #c4d6e8;
+}
+
+.encypher-status-hero--pending {
+    color: #5c3d00;
+    background: #fff8e1;
+    border-color: #f2d16b;
+}
+
+.encypher-status-hero--error {
+    color: #842029;
+    background: #fdecea;
+    border-color: #f3b5ad;
+}
+
+.encypher-hero-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+}
+
+.encypher-hero-body {
+    min-width: 0;
+}
+
+.encypher-hero-headline {
+    margin-bottom: 3px;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+.encypher-hero-sub {
+    color: currentColor;
+    opacity: 0.84;
+}
+
+.encypher-logo {
+    display: block;
+    flex-shrink: 0;
+}
+
+
+.encypher-logo--header {
+    width: 16px;
+    height: 16px;
+}
+
+.encypher-status-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    vertical-align: text-bottom;
+}
+
+.encypher-provenance-classic .encypher-status-icon {
+    margin-right: 4px;
+}
+
+
+.encypher-header-chip-root {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 8px;
+}
+
+.encypher-header-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 0 10px;
+    color: #1b2f50;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    background: #fdfdfc;
+    border: 1px solid #c3c4c7;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.encypher-header-chip:disabled {
+    cursor: default;
+}
+
+.encypher-header-chip:focus-visible {
+    outline: 2px solid #2a87c4;
+    outline-offset: 1px;
+}
+
+.encypher-header-chip--progress {
+    background: #eef5ff;
+    border-color: #c4d6e8;
+}
+
+.encypher-header-chip--signed {
+    color: #1b2f50;
+    background: #eef5ff;
+    border-color: #c4d6e8;
+}
+
+.encypher-header-chip--unknown {
+    color: #50575e;
+}
+
+.encypher-header-chip--pending {
+    color: #5c3d00;
+    background: #fff8e1;
+    border-color: #f2d16b;
+}
+
+.encypher-header-chip--error {
+    color: #842029;
+    background: #fdecea;
+    border-color: #f3b5ad;
+}
+
+.encypher-signed-time {
+    margin: 0 0 12px;
+    color: #646970;
+    font-size: 12px;
+}
+.encypher-block-provenance-status {
+    display: grid;
+    gap: 2px;
+    padding: 8px 10px;
+    color: #50575e;
+    background: #f6f7f7;
+    border-left: 3px solid #8c8f94;
+    border-radius: 2px;
+}
+
+.encypher-block-provenance-status strong {
+    color: #1d2327;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+.encypher-block-provenance-status span {
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.encypher-block-provenance-status--covered {
+    background: #eef5ff;
+    border-left-color: #1b2f50;
+}
+
+.encypher-block-provenance-status--edited,
+.encypher-block-provenance-status--unsigned {
+    background: #fff8e5;
+    border-left-color: #dba617;
+}
+
+.encypher-block-provenance-status--edited a,
+.encypher-block-provenance-status--edited .components-button,
+.encypher-block-provenance-status--unsigned a,
+.encypher-block-provenance-status--unsigned .components-button,
+.encypher-readiness-list__item--warning a,
+.encypher-readiness-list__item--warning .components-button {
+    color: #0a4b78;
+}
+
+.encypher-editor-actions {
+    display: flex;
+}
+
+
+.encypher-rights-overrides {
+    color: #2a87c4;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.encypher-provenance-classic .status-row,
+.encypher-provenance-classic .publication-status-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.encypher-provenance-classic .status-value,
+.encypher-provenance-classic .publication-status-value {
+    min-width: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+
+.encypher-provenance-classic .status-message,
+.encypher-provenance-classic .verification-link {
+    margin-top: 8px;
+}
+
+.encypher-provenance-classic .status-message.error {
+    color: #842029;
+}
+
+.encypher-provenance-classic .status-message.success {
+    color: #1b2f50;
+}
+
+.encypher-provenance-classic .status-value[data-status="signed"],
+.encypher-provenance-classic .status-value[data-status="verified"],
+.encypher-provenance-classic .status-value[data-encypher-assurance-state="live_verified"],
+.encypher-provenance-classic .status-value[data-encypher-assurance-state="operator_only"],
+.encypher-c2pa-source--signed,
+.encypher-c2pa-source--verified {
+    color: #1b2f50;
+}
+
+.encypher-provenance-classic .status-value[data-status="needs_attention"],
+.encypher-provenance-classic .status-value[data-encypher-assurance-state="failed"],
+.encypher-c2pa-source--attention,
+.encypher-c2pa-source--delivery-failed,
+.encypher-c2pa-source--changed,
+.encypher-c2pa-source--detected {
+    color: #842029;
+}
+
+.encypher-classic-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.encypher-classic-actions .button,
+.encypher-classic-actions .button-link-delete {
+    height: auto;
+    white-space: normal;
+}
+
+.encypher-classic-actions .encypher-provenance-cancel {
+    align-self: center;
+    color: #b32d2e;
+}
+
+.encypher-classic-actions .encypher-provenance-cancel:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+.encypher-classic-advanced {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-classic-advanced > summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.encypher-classic-current-settings,
+.encypher-classic-signed-record,
+.encypher-classic-technical-details {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-classic-current-settings h4,
+.encypher-classic-signed-record h4 {
+    margin: 0 0 8px;
+}
+
+.encypher-classic-signed-record dl,
+.encypher-classic-technical-details dl {
+    display: grid;
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.encypher-classic-signed-record dl > div,
+.encypher-classic-technical-details dl > div {
+    display: grid;
+    grid-template-columns: minmax(96px, 0.8fr) minmax(0, 1.2fr);
+    gap: 8px;
+}
+
+.encypher-classic-signed-record dt,
+.encypher-classic-technical-details dt {
+    color: #50575e;
+}
+
+.encypher-classic-signed-record dd,
+.encypher-classic-technical-details dd {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.encypher-classic-technical-details > summary {
+    color: #50575e;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.encypher-logo--sidebar {
+    width: 20px;
+    height: 20px;
+}
+
+.encypher-sidebar-shell {
+    box-sizing: border-box;
+}
+
+.encypher-publication-outcome:focus {
+    outline: none;
+}
+.encypher-article-scope-note {
+    margin: 0 0 12px;
+    padding: 8px 10px;
+    color: #3c434a;
+    background: #f6f7f7;
+    border-left: 3px solid #72aee6;
+    line-height: 1.4;
+}
+
+.encypher-current-settings {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-current-settings > h3,
+.encypher-signed-record > h3,
+.encypher-current-settings-heading {
+    margin: 0 0 10px;
+    color: #1d2327;
+    font-size: 13px;
+}
+
+.encypher-current-settings-heading {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #dcdcde;
+}
+
+
+.encypher-prepublish {
+    color: #1d2327;
+}
+
+.encypher-prepublish__summary {
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+}
+
+.encypher-current-declarations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0 0 12px;
+}
+
+.encypher-current-declarations > div {
+    min-width: 0;
+    padding: 8px 10px;
+    background: #f6f7f7;
+}
+
+.encypher-current-declarations dt {
+    color: #50575e;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.encypher-current-declarations dd {
+    margin: 2px 0 0;
+    color: #1d2327;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.encypher-fact-list {
+    display: grid;
+    gap: 0;
+    margin: 0;
+}
+
+.encypher-fact-list__row {
+    display: grid;
+    grid-template-columns: minmax(96px, 0.85fr) minmax(0, 1.15fr);
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.encypher-fact-list__row:last-child {
+    border-bottom: 0;
+}
+
+.encypher-fact-list dt {
+    color: #50575e;
+    font-size: 12px;
+}
+
+.encypher-fact-list dd {
+    min-width: 0;
+    margin: 0;
+    color: #1d2327;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.encypher-registry-chain {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-editorial-provenance > summary,
+.encypher-document-rights > summary {
+    min-height: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.encypher-editorial-warning {
+    padding-left: 8px;
+    border-left: 3px solid #dba617;
+}
+
+.encypher-editorial-field {
+    margin: 0 0 12px;
+}
+
+.encypher-editorial-field textarea,
+.encypher-editorial-field input,
+.encypher-editorial-field select {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.encypher-character-count {
+    display: block;
+    margin-top: 3px;
+    color: #646970;
+    font-size: 12px;
+    text-align: right;
+}
+
+.encypher-registry-chain h4 {
+    margin: 0 0 10px;
+    font-size: 13px;
+}
+
+.encypher-receipt-link,
+.encypher-registry-dashboard-link {
+    display: inline-block;
+    margin: 10px 12px 0 0;
+}
+
+.encypher-publication-chain {
+    display: grid;
+    gap: 8px;
+    margin: 12px 0 0 18px;
+}
+
+.encypher-publication-chain li {
+    padding-left: 2px;
+}
+
+.encypher-publication-chain strong,
+.encypher-publication-chain span {
+    display: block;
+}
+
+
+.encypher-publication-chain span {
+    color: #646970;
+    font-size: 11px;
+}
+
+
+.encypher-rights-preview {
+    display: grid;
+    gap: 6px;
+    margin: 10px 0;
+}
+
+.encypher-rights-preview > div {
+    display: grid;
+    grid-template-columns: minmax(90px, 1fr) minmax(0, 1fr);
+    gap: 8px;
+}
+
+.encypher-rights-preview dt {
+    color: #50575e;
+}
+
+.encypher-rights-preview dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.encypher-sidebar-shell > section {
+    border-bottom: 1px solid #dcdcde;
+}
+
+
+.encypher-current-scope > h3 {
+    margin: 0 0 12px;
+    color: #1d2327;
+    font-size: 13px;
+}
+
+.encypher-effective-metadata {
+    display: grid;
+    grid-template-columns: minmax(88px, 0.8fr) minmax(0, 1.2fr);
+    gap: 6px 10px;
+    margin: 0 0 14px;
+    background: #f6f7f7;
+    border-radius: 3px;
+}
+
+.encypher-effective-metadata > div {
+    display: contents;
+}
+
+.encypher-effective-metadata dt {
+    color: #50575e;
+}
+
+.encypher-effective-metadata dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+.encypher-reset-block-editorial {
+    margin-top: 8px;
+}
+
+
+.encypher-rights-version-disclosure,
+.encypher-rights-source {
+    color: #50575e;
+    line-height: 1.45;
+}
+
+.encypher-refresh-license-catalog {
+    margin: 4px 0 8px;
+}
+
+.encypher-rights-dashboard-link {
+    margin: 4px 0 0;
+}
+
+.encypher-applied-rights {
+    margin: 12px 0;
+    padding: 10px;
+    background: #f6f7f7;
+    border-left: 3px solid #72aee6;
+}
+
+.encypher-feature-discovery {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-technical-details > summary,
+.encypher-feature-discovery > summary {
+    color: #50575e;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.encypher-technical-details h4 {
+    margin: 12px 0 4px;
+    font-size: 12px;
+}
+
+.encypher-technical-rows {
+    padding: 8px 10px;
+    background: #f6f7f7;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 11px;
+}
+
+.encypher-media-hint-panel__state,
+.encypher-media-hint-panel__next-action {
+    margin: 4px 0;
+    color: #1d2327;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.encypher-media-hint-panel__state {
+    font-weight: 600;
+}
+
+.encypher-media-hint-panel__details {
+    margin-top: 8px;
+}
+
+.encypher-media-hint-panel__details > summary {
+    color: #50575e;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.encypher-classic-article-review {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-readiness-review {
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-readiness-review h3,
+.encypher-rights-overview h3,
+.encypher-generation-comparison h3 {
+    margin: 0 0 8px;
+    font-size: 13px;
+}
+
+.encypher-readiness-list,
+.encypher-rights-overview__list,
+.encypher-generation-comparison__changes {
+    display: grid;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.encypher-readiness-list__item {
+    display: grid;
+    border-left: 3px solid #72aee6;
+    background: #f6f7f7;
+}
+
+.encypher-readiness-list__item--warning {
+    border-left-color: #dba617;
+    background: #fff8e5;
+}
+
+.encypher-readiness-list__item--error {
+    border-left-color: #d63638;
+    background: #fdecea;
+}
+
+.encypher-readiness-list__item .components-button,
+.encypher-readiness-list__item .components-button.is-small {
+    justify-self: start;
+    height: auto;
+    min-height: 30px;
+    white-space: normal;
+}
+
+.encypher-rights-overview__row {
+    min-width: 0;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+}
+
+.encypher-rights-overview__select,
+.encypher-rights-overview__article {
+    box-sizing: border-box;
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    gap: 3px;
+    color: #1d2327;
+    text-align: left;
+    background: #fff;
+    border: 0;
+}
+
+.encypher-rights-overview__select {
+    cursor: pointer;
+}
+
+.encypher-rights-overview__select:hover {
+    background: #f0f6fc;
+}
+
+.encypher-rights-overview__select:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+.encypher-rights-overview__select span,
+.encypher-rights-overview__article span {
+    min-width: 0;
+    color: #50575e;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.encypher-excerpt-intake {
+    margin-top: 12px;
+    padding: 10px;
+    background: #f6f7f7;
+}
+
+.encypher-source-intake h4,
+.encypher-excerpt-intake h4 {
+    margin: 0 0 8px;
+}
+
+.encypher-source-intake__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.encypher-excerpt-intake code,
+.encypher-source-intake__instance,
+.encypher-generation-comparison__reference {
+    overflow-wrap: anywhere;
+}
+
+.encypher-generation-comparison__changes li {
+    display: grid;
+    gap: 6px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.encypher-generation-comparison__changes .components-button {
+    justify-self: start;
+}
+
+.encypher-profile-comparison {
+    display: grid;
+    gap: 6px;
+}
+
+.encypher-profile-comparison > div {
+    display: grid;
+    grid-template-columns: minmax(110px, 0.9fr) minmax(0, 1.1fr);
+    gap: 8px;
+}
+
+.encypher-profile-comparison dt {
+    color: #50575e;
+}
+
+.encypher-profile-comparison dd {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.encypher-classic-article-review h4 {
+    margin: 0 0 8px;
+}
+
+.encypher-provenance-classic {
+    box-sizing: border-box;
+    padding: 10px 12px;
+    color: #1d2327;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.encypher-provenance-classic > :first-child {
+    margin-top: 0;
+}
+
+.encypher-provenance-classic > :last-child {
+    margin-bottom: 0;
+}
+
+.encypher-provenance-classic p {
+    margin: 7px 0;
+}
+
+.encypher-provenance-classic details > summary {
+    cursor: pointer;
+}
+
+.encypher-sidebar-shell {
+    padding: 0;
+    color: #1d2327;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.encypher-sidebar-shell .description,
+.encypher-sidebar-shell .components-base-control__help {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.encypher-sidebar-shell .encypher-block-provenance-status span {
+    font-size: 12px;
+}
+
+.encypher-sidebar-shell > section {
+    padding: 14px 12px;
+}
+
+.encypher-sidebar-shell > section > h2 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.encypher-publish-consequence {
+    margin: 0 0 6px;
+    padding: 9px 10px;
+    color: #1b2f50;
+    font-weight: 600;
+    line-height: 1.4;
+    background: #f0f6fc;
+    border-left: 3px solid #2271b1;
+}
+
+.encypher-publish-consequence--unknown,
+.encypher-publish-consequence--disconnected {
+    color: #5c3d00;
+    background: #fff8e5;
+    border-left-color: #dba617;
+}
+
+
+
+.encypher-status-hero {
+    gap: 8px;
+    margin: 0 0 8px;
+    padding: 9px 10px;
+    border-radius: 4px;
+}
+
+.encypher-logo--hero {
+    width: 22px;
+    height: 22px;
+}
+
+.encypher-hero-headline {
+    font-size: 13px;
+}
+
+.encypher-hero-sub {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.encypher-editor-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 0;
+}
+
+.encypher-editor-actions .components-button {
+    height: auto;
+    min-height: 30px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    white-space: normal;
+}
+
+.encypher-readiness-review {
+    margin: 0;
+    padding: 12px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.encypher-readiness-review h2 {
+    margin: 0 0 5px;
+    font-size: 15px;
+}
+
+.encypher-attention-summary {
+    margin: 4px 0;
+}
+
+.encypher-readiness-list {
+    gap: 6px;
+    margin-top: 7px;
+}
+
+.encypher-readiness-list__item {
+    gap: 5px;
+    padding: 7px 8px;
+    line-height: 1.4;
+}
+
+.encypher-attention-affected,
+.encypher-credit-reminders {
+    margin-top: 6px;
+}
+
+.encypher-attention-affected > summary,
+.encypher-credit-reminders > summary {
+    color: #50575e;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.encypher-attention-affected ul,
+.encypher-technical-list {
+    display: grid;
+    gap: 6px;
+    margin: 7px 0 0;
+    padding-left: 18px;
+}
+
+.encypher-attention-affected li {
+    display: grid;
+    gap: 4px;
+}
+
+.encypher-current-scope > h3.encypher-editing-target {
+    margin: 0 0 6px;
+    font-size: 13px;
+}
+
+.encypher-switch-article {
+    height: auto;
+    min-height: 30px;
+    margin-bottom: 8px;
+    white-space: normal;
+}
+
+.encypher-document-rights,
+.encypher-scope-rights {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.encypher-document-rights .components-base-control,
+.encypher-editorial-provenance .components-base-control,
+.encypher-scope-rights .components-base-control,
+.encypher-block-controls > .components-base-control {
+    margin-bottom: 10px;
+}
+
+.encypher-license-details,
+.encypher-editorial-advanced,
+.encypher-block-advanced,
+.encypher-reader-display {
+    margin: 8px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-license-details > summary,
+.encypher-editorial-advanced > summary,
+.encypher-block-advanced > summary,
+.encypher-editor-advanced > summary,
+.encypher-reader-display > summary {
+    min-height: 24px;
+    color: #3c434a;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.encypher-editorial-provenance {
+    margin-top: 12px;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.encypher-editorial-provenance > h4 {
+    margin: 0 0 8px;
+    font-size: 13px;
+}
+
+.encypher-editorial-provenance__body,
+.encypher-document-rights__body,
+.encypher-generation-comparison__body,
+.encypher-rights-overview__body,
+.encypher-editor-advanced__body {
+    padding-top: 8px;
+}
+
+.encypher-editor-advanced {
+    margin: 0 12px 14px;
+    padding: 10px 0 0;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-held-change-summary,
+.encypher-held-unlicensed-blocks ul {
+    margin: 6px 0 10px 18px;
+}
+
+.encypher-held-unlicensed-blocks h4 {
+    margin: 10px 0 4px;
+    font-size: 12px;
+}
+
+.encypher-editorial-warning {
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+.encypher-effective-metadata {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.encypher-media-library-route {
+    margin: 10px 0;
+    padding: 8px;
+    background: #f6f7f7;
+}
+
+.encypher-media-library-route .components-button {
+    height: auto;
+    min-height: 30px;
+    white-space: normal;
+}
+
+.encypher-media-library-route p {
+    margin: 5px 0 0;
+}
+
+.encypher-block-provenance-status {
+    margin: 12px 0 0;
+}
+
+.encypher-media-hint-panel {
+    margin-top: 10px;
+}
+
+.encypher-media-hint-panel__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 6px 0;
+}
+
+.encypher-signing-identity {
+    scroll-margin-top: 8px;
+}
+
+.encypher-rights-preserved-source {
+    margin: 6px 0;
+}
+
+.encypher-source-intake {
+    margin-top: 8px;
+    padding: 8px;
+    background: #f6f7f7;
+}
+
+.encypher-source-intake__qualifier {
+    margin: 0 0 7px;
+}
+
+.encypher-source-intake__rows {
+    margin: 7px 0;
+}
+
+.encypher-details-history > h2 {
+    margin-bottom: 2px;
+}
+
+.encypher-rights-overview,
+.encypher-generation-comparison,
+.encypher-signed-record,
+.encypher-details-history > .encypher-technical-details {
+    margin: 0;
+    padding: 9px 0;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-rights-overview > summary,
+.encypher-generation-comparison > summary,
+.encypher-signed-record > summary {
+    color: #1d2327;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.encypher-rights-overview__default {
+    display: grid;
+    gap: 2px;
+    margin: 8px 0;
+    padding: 8px;
+    background: #f6f7f7;
+}
+
+.encypher-rights-overview__body h4 {
+    margin: 10px 0 5px;
+    font-size: 12px;
+}
+
+.encypher-rights-overview__list {
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.encypher-rights-overview__select,
+.encypher-rights-overview__article {
+    padding: 8px;
+}
+
+.encypher-generation-comparison__changes {
+    gap: 4px;
+    margin-top: 7px;
+}
+
+.encypher-generation-comparison__changes li {
+    padding: 6px 0;
+}
+
+.encypher-technical-details {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-technical-rows,
+.encypher-technical-list {
+    overflow-wrap: anywhere;
+}
+
+.encypher-media-hint-panel__details {
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.encypher-public-information,
+.encypher-permission-review,
+.encypher-blocker-handoff {
+    margin: 8px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid #dcdcde;
+}
+
+.encypher-public-information > summary,
+.encypher-permission-review > summary,
+.encypher-blocker-handoff > summary {
+    min-height: 24px;
+    color: #3c434a;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.encypher-public-information__body,
+.encypher-permission-review__body,
+.encypher-blocker-handoff__body {
+    display: grid;
+    min-width: 0;
+    gap: 7px;
+    padding-top: 8px;
+}
+
+.encypher-public-information__body > *,
+.encypher-permission-review__body > *,
+.encypher-blocker-handoff__body > * {
+    min-width: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.encypher-disclosure-rows,
+.encypher-permission-changes {
+    display: grid;
+    min-width: 0;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.encypher-disclosure-rows li,
+.encypher-permission-changes li {
+    display: grid;
+    min-width: 0;
+    gap: 2px;
+    padding: 7px 8px;
+    background: #f6f7f7;
+    overflow-wrap: anywhere;
+}
+
+.encypher-disclosure-value,
+.encypher-disclosure-state,
+.encypher-permission-changes span {
+    color: #50575e;
+    font-size: 12px;
+}
+
+.encypher-disclosure-warnings {
+    display: grid;
+    min-width: 0;
+    gap: 6px;
+    margin: 0;
+    padding: 0 0 0 18px;
+    list-style: disc;
+}
+
+.encypher-preview-stale,
+.encypher-preview-unavailable {
+    color: #5c3d00;
+}
+
+.encypher-handoff-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.encypher-blocker-handoff__body > .components-button,
+.encypher-blocker-handoff__body > .button,
+.encypher-handoff-actions .components-button,
+.encypher-handoff-actions .button,
+.encypher-public-information__body > .components-button,
+.encypher-public-information__body > .button,
+.encypher-permission-review__body > .components-button,
+.encypher-permission-review__body > .button {
+    justify-self: start;
+    height: auto;
+    min-height: 30px;
+    white-space: normal;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+.encypher-blocker-handoff__body > a.components-button {
+    width: fit-content;
+}
+
+@media (max-width: 600px) {
+    .encypher-header-chip-root {
+        flex: 0 0 36px;
+        width: 36px;
+        margin-right: 4px;
+    }
+
+    .encypher-header-chip-root--mobile {
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 44px;
+        margin: 0;
+        padding: 4px 16px;
+        background: #fff;
+        border-top: 1px solid #dcdcde;
+    }
+
+    .encypher-header-chip {
+        justify-content: center;
+        width: 36px;
+        min-width: 36px;
+        height: 36px;
+        min-height: 36px;
+        padding: 0;
+        gap: 0;
+    }
+
+    .encypher-header-chip__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .encypher-header-chip-root--mobile .encypher-header-chip {
+        justify-content: flex-start;
+        width: auto;
+        max-width: 100%;
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    .encypher-header-chip-root--mobile .encypher-header-chip__label {
+        position: static;
+        flex: 1 1 auto;
+        width: auto;
+        min-width: 0;
+        height: auto;
+        margin: 0;
+        overflow: hidden;
+        clip: auto;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .encypher-current-declarations,
+    .encypher-fact-list__row,
+    .encypher-rights-preview > div,
+    .encypher-classic-signed-record dl > div,
+    .encypher-classic-technical-details dl > div,
+    .encypher-profile-comparison > div {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .encypher-editor-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .encypher-editor-actions .components-button {
+        justify-content: center;
+        width: 100%;
+        min-height: 44px;
+        height: auto;
+        white-space: normal;
+    }
+
+    .encypher-handoff-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .encypher-handoff-actions .components-button,
+    .encypher-handoff-actions .button,
+    .encypher-blocker-handoff__body > .components-button,
+    .encypher-blocker-handoff__body > .button,
+    .encypher-blocker-handoff__body > a.components-button,
+    .encypher-public-information__body > .components-button,
+    .encypher-public-information__body > .button,
+    .encypher-permission-review__body > .components-button,
+    .encypher-permission-review__body > .button {
+        justify-content: center;
+        width: 100%;
+        min-height: 44px;
+    }
+}

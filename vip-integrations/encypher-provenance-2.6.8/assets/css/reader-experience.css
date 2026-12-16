@@ -1,0 +1,345 @@
+/**
+ * Encypher > Reader experience gallery.
+ *
+ * One preview document per card, shown in a real 1024px viewport scaled down,
+ * so the reader's own media queries see the width a reader's screen would give
+ * them. Phone width switches the same frame to a real 390px viewport rather
+ * than shipping a second copy of the document: the reader dialog becomes a
+ * bottom sheet below 600px, and that has to be a real narrow viewport to show.
+ */
+
+.encypher-reader-settings {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    padding: 4px 20px 12px;
+    margin: 16px 0 28px;
+    max-width: 46rem;
+}
+
+.encypher-reader-radio {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.encypher-reader-status:empty {
+    display: none;
+}
+
+.encypher-reader-status {
+    margin: 0 0 12px;
+    font-style: italic;
+}
+
+/*
+ * Each section is an accordion: a heading holding a button that owns the
+ * panel, the pattern the WordPress admin uses for its own. The button carries
+ * the keyboard behaviour and the expanded state; everything here is
+ * presentation.
+ */
+.encypher-reader-section {
+    margin: 0 0 12px;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.encypher-reader-section__heading {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.encypher-reader-section__toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 16px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+}
+
+.encypher-reader-section__toggle:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: -2px;
+}
+
+/* The marker is drawn here so it is the same in every browser. */
+.encypher-reader-section__toggle::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-left: 7px solid #50575e;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    flex: 0 0 auto;
+}
+
+.encypher-reader-section__toggle[aria-expanded="true"]::before {
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid #50575e;
+    border-bottom: 0;
+}
+
+.encypher-reader-section__panel[hidden] {
+    display: none;
+}
+
+.encypher-reader-section__panel > .encypher-reader-section__intro,
+.encypher-reader-section__panel > .encypher-reader-cards {
+    margin-left: 16px;
+    margin-right: 16px;
+}
+
+.encypher-reader-section__panel > .encypher-reader-cards {
+    margin-bottom: 16px;
+}
+
+.encypher-reader-card--failed .encypher-reader-frame {
+    opacity: 0.4;
+}
+
+.encypher-reader-card__error {
+    color: #8a2424;
+}
+
+.encypher-reader-section__intro {
+    max-width: 46rem;
+    margin-top: 0;
+}
+
+/*
+ * A bare minmax(560px, ...) track is 560px wide whether or not the window
+ * has room for it, so on a 390px phone the whole admin page grew to about
+ * 587px and every screen measurement was taken against a layout nobody can
+ * see: the pop-out centred in 587, and its toolbar and the cards' own
+ * buttons were cut off at the right edge of the real window. The track
+ * floors at the space available instead.
+ */
+.encypher-reader-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(560px, 100%), 1fr));
+    gap: 20px;
+}
+
+.encypher-reader-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.encypher-reader-card h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+}
+
+.encypher-reader-card__caption {
+    margin: 0 0 12px;
+    color: #50575e;
+    max-width: 40rem;
+}
+
+.encypher-reader-card__frames {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* 1024x720 rendered at 0.32 so reader desktop media queries apply. */
+.encypher-reader-frame {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+    overflow: hidden;
+    width: 328px;
+    height: 231px;
+}
+
+.encypher-reader-frame iframe {
+    border: 0;
+    display: block;
+    background: #fff;
+    width: 1024px;
+    height: 720px;
+    transform: scale(0.32);
+    transform-origin: top left;
+}
+
+/* A real 390px viewport, scaled only to fit the same card slot. */
+.encypher-reader-card--phone .encypher-reader-frame {
+    width: 196px;
+}
+
+.encypher-reader-card--phone .encypher-reader-frame iframe {
+    width: 390px;
+    height: 460px;
+    transform: scale(0.5);
+}
+
+/*
+ * The pop-out: the same document the card holds, at a size a publisher can
+ * read and use. Nothing is scaled here, so the reader surface lays itself out
+ * for the width the frame really has, exactly as a desktop or a phone would.
+ *
+ * A native dialog, so the browser supplies the backdrop, the top layer and
+ * the inertness of everything behind it. The element itself is sized to the
+ * content it holds and the padding is removed, because the dialog's own box
+ * is what the browser centres.
+ */
+.encypher-reader-popout {
+    width: 90vw;
+    max-width: 90vw;
+    height: 90vh;
+    max-height: 90vh;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.encypher-reader-popout::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.encypher-reader-popout__dialog {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+.encypher-reader-popout__error {
+    margin: 0;
+    padding: 8px 16px;
+    color: #8a2424;
+}
+
+.encypher-reader-popout__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 10px 16px;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.encypher-reader-popout__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.encypher-reader-popout__actions .encypher-reader-popout__cause {
+    flex: 1 1 10rem;
+}
+
+.encypher-reader-popout__title {
+    margin: 0;
+    font-size: 15px;
+}
+
+.encypher-reader-popout__frame {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    background: #f6f7f7;
+    overflow: auto;
+}
+
+.encypher-reader-popout__frame iframe {
+    border: 0;
+    display: block;
+    background: #fff;
+    width: 100%;
+    height: 100%;
+}
+
+/* A real 390px viewport, the width a phone gives the reader surface. */
+.encypher-reader-popout--phone .encypher-reader-popout__frame iframe {
+    width: 390px;
+    flex: 0 0 390px;
+    box-shadow: 0 0 0 1px #dcdcde;
+}
+
+/*
+ * One card per headline a reader can read. Several causes reach the same
+ * headline, so the card carries them in a list and rebuilds its own preview
+ * for whichever one the publisher picks.
+ */
+.encypher-reader-card__causes {
+    margin: 0 0 12px;
+}
+
+/*
+ * A select is as wide as its longest option unless it is told otherwise, and
+ * the longest cause is a sentence. Measured at a 390px viewport, the pop-out
+ * list ran 122px past the dialog and off the window, so it shrinks and the
+ * toolbar wraps rather than pushing its own controls out of reach.
+ */
+.encypher-reader-card__causes select,
+.encypher-reader-popout__cause {
+    max-width: 100%;
+    min-width: 0;
+}
+
+.encypher-reader-popout__cause[hidden] {
+    display: none;
+}
+
+.encypher-reader-card__pinned {
+    margin: 0 0 12px;
+    color: #50575e;
+    font-style: italic;
+    max-width: 40rem;
+}
+
+.encypher-reader-card__actions {
+    margin-bottom: 0;
+}
+
+.encypher-reader-benefits__intro {
+    margin: 0 0 4px;
+}
+
+.encypher-reader-card--locked {
+    border-style: dashed;
+    background: #f6f7f7;
+}
+
+.encypher-reader-benefits {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.encypher-reader-preview-note {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #50575e;
+}
+
+.encypher-reader-preview-frame {
+    width: 100%;
+    height: 70vh;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+    background: #fff;
+}
+
+/* The editor dialog holds the same frame, so it needs room for it. */
+.components-modal__frame.encypher-reader-preview-modal {
+    width: min(960px, 92vw);
+    max-width: 960px;
+}

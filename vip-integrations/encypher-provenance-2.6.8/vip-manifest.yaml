@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=./vip-manifest.schema.json
+#
+# Handoff manifest for Encypher Provenance.
+#
+# This is the single file WordPress VIP reads to register and load the
+# integration — VIP never sees the repo. Keep it in sync with the plugin,
+# then check it with `npx @automattic/vip-integration validate`.
+
+manifest_version: 2
+manifest_kind: vip-integration-handoff
+
+integration:
+  slug: encypher-provenance
+  display_name: Encypher Provenance
+  summary: Sign published articles and supported media and let readers check the signed version.
+  partner:
+    name: Encypher Corporation
+    support_contact: https://encypher.com/trust/support
+
+documentation:
+  public_url: https://encypher.com/trust/support
+  support_url: https://encypher.com/trust/support
+
+runtime:
+  wordpress_plugin:
+    folder: encypher-provenance
+    entry_file: encypher-provenance.php
+    php_namespace: EncypherProvenance
+    scope: site
+
+runtime_config:
+  # The constant isn't declared here — VIP derives it from the slug as
+  # VIP_ENCYPHER_PROVENANCE_CONFIG. The API base URL isn't a field: the
+  # plugin already defaults it to https://api.encypher.com/api/v1 and never
+  # allows a different host, so there's nothing for a customer to set.
+  fields:
+    - key: api_key
+      label: API key
+      type: secret
+      required: true
+      help: Organization-bound Encypher credential supplied by the deployment administrator. Never log or publish it.
+    - key: organization_id
+      label: Organization ID
+      type: string
+      required: true
+      help: Organization authorized by the API key.
+
+release:
+  plugin_version: 2.6.8
+  version_strategy: semantic_versioning
+  migration_required: false
+  changelog: Distribution-only release. Publishes separate public ZIPs for Standard WordPress and WordPress VIP / managed deployments. Plugin runtime, configuration and the 2.6.7 load-once guard are unchanged. VIP acceptance and deployment remain separate.

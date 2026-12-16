@@ -1,0 +1,18 @@
+/* Unified-sidebar block indicators. */
+
+.has-encypher-rights-override,
+.has-encypher-editorial-override {
+    border-left: 3px solid #2a87c4 !important;
+}
+
+.has-encypher-rights-override.has-encypher-editorial-override {
+    border-left-color: #1b2f50 !important;
+}
+
+.encypher-toolbar-badge {
+    color: #757575;
+}
+
+.encypher-toolbar-badge--active {
+    color: #2a87c4;
+}

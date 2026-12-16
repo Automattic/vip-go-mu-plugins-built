@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=https://automattic.github.io/vip-integration/vip-manifest.schema.json
+#
+# Handoff manifest for the Browser Monitoring integration on WordPress VIP.
+# VIP registers and loads the integration from this file. Check it with
+# `npx @automattic/vip-integration validate`.
+
+manifest_version: 2
+manifest_kind: vip-integration-handoff
+
+integration:
+  slug: browser-monitoring
+  display_name: Browser Monitoring
+  summary: Measures how fast pages load for real visitors, including Core Web Vitals.
+  partner:
+    name: Automattic
+    support_contact: support@wpvip.com
+
+documentation:
+  public_url: https://github.a8c.com/Automattic/a8c-rum-plugin#readme
+  support_url: https://wpvip.com/support/
+
+runtime:
+  wordpress_plugin:
+    folder: browser-monitoring
+    entry_file: a8c-rum-plugin.php
+    php_namespace: 'Automattic\RUM_Plugin'
+    scope: site
+
+# Customers have nothing to set: on VIP the plugin defaults its provider and
+# service, and reads the site ID from the platform. The manifest schema needs at
+# least one field, so this one is read-only (`autogen`) and nothing reads it.
+runtime_config:
+  fields:
+    - key: service
+      label: Service
+      type: string
+      autogen: true
+      default: vip
+      help: The service page views are reported under. Set by VIP.
+
+release:
+  plugin_version: 1.1.0
+  version_strategy: latest
+  migration_required: false
+  changelog: First release as a VIP integration. Reports as wpvip.com / vip, and tags each page view with the VIP site.

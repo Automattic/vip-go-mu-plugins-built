@@ -1,0 +1,28 @@
+{
+  "schema": "encypher.hash-mode-formats.v1",
+  "mime_types": [
+    "audio/flac",
+    "audio/ogg",
+    "audio/mpeg",
+    "application/mp4",
+    "audio/mp4",
+    "audio/wav",
+    "image/avif",
+    "image/heic",
+    "image/heic-sequence",
+    "image/heif",
+    "image/heif-sequence",
+    "image/gif",
+    "image/jpeg",
+    "image/png",
+    "image/jxl",
+    "image/webp",
+    "image/svg+xml",
+    "image/tiff",
+    "image/x-adobe-dng",
+    "video/mp4",
+    "video/quicktime",
+    "video/x-m4v",
+    "video/x-msvideo"
+  ]
+}
