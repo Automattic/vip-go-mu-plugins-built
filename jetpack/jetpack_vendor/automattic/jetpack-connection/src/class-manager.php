@@ -2226,15 +2226,19 @@ class Manager {
 	 * Whether the current user may change the connection owner, connecting first if they aren't.
 	 *
 	 * Ignores the user's connection, which each screen checks: connecting gives a locked site back
-	 * to its protected owner. Atomic is refused only here until CONNECT-599.
+	 * to its protected owner. Atomic is refused only here until CONNECT-599, and VIP because its
+	 * Connection Pilot manages the owner.
 	 *
 	 * @since 9.20.0
 	 *
 	 * @return bool
 	 */
 	public function current_user_may_change_owner() {
+		$host = new Host();
+
 		return current_user_can( 'jetpack_connect' )
-			&& ! ( new Host() )->is_woa_site()
+			&& ! $host->is_woa_site()
+			&& ! $host->is_vip_site()
 			&& ( $this->is_ownership_transferable() || $this->current_user_holds_anchor() );
 	}
 
@@ -2654,6 +2658,9 @@ class Manager {
 		}
 
 		$tracking_data = array();
+		if ( isset( self::$extra_register_params['from'] ) ) {
+			$tracking_data['from'] = self::$extra_register_params['from'];
+		}
 
 		if ( null !== $this->get_plugin_slug() ) {
 			$tracking_data['plugin_slug'] = $this->get_plugin_slug();
@@ -2749,6 +2756,22 @@ class Manager {
 	}
 
 	/**
+	 * The error for an HTTP status that means WordPress.com cannot take a registration request right now.
+	 *
+	 * @param int|string $code The HTTP status code.
+	 * @return WP_Error|null
+	 */
+	private static function get_register_status_error( $code ) {
+		if ( 5 === (int) ( (int) $code / 100 ) ) {
+			return new \WP_Error( 'wpcom_5??', $code );
+		}
+		if ( 408 === (int) $code ) {
+			return new \WP_Error( 'wpcom_408', $code );
+		}
+		return null;
+	}
+
+	/**
 	 * Takes the response from the Jetpack register new site endpoint and
 	 * verifies it worked properly.
 	 *
@@ -2775,11 +2798,9 @@ class Manager {
 			$registration_response = false;
 		}
 
-		$code_type = (int) ( $code / 100 );
-		if ( 5 === $code_type ) {
-			return new \WP_Error( 'wpcom_5??', $code );
-		} elseif ( 408 === $code ) {
-			return new \WP_Error( 'wpcom_408', $code );
+		$status_error = self::get_register_status_error( $code );
+		if ( $status_error ) {
+			return $status_error;
 		} elseif ( ! empty( $registration_response->error ) ) {
 			// WordPress.com can't parse the site's XML-RPC reply without PHP's XML extension; name that cause.
 			if ( 'xml_rpc-32700' === $registration_response->error && ! $this->is_xml_extension_available() ) {
@@ -3181,6 +3202,28 @@ class Manager {
 	 */
 	public function reconnect() {
 		( new Tracking() )->record_user_event( 'restore_connection_reconnect' );
+
+		// Check the registration endpoint before discarding the current connection.
+		// A HEAD to this POST endpoint can answer 404 or 405, so only errors registration would also hit fail it.
+		$response = Client::_wp_remote_request(
+			$this->api_url( 'register' ),
+			array(
+				'method'  => 'HEAD',
+				'timeout' => 15,
+			)
+		);
+		if ( is_wp_error( $response ) ) {
+			return new WP_Error( 'register_http_request_failed', $response->get_error_message() );
+		}
+		$code         = wp_remote_retrieve_response_code( $response );
+		$status_error = self::get_register_status_error( $code );
+		if ( $status_error ) {
+			return $status_error;
+		}
+		// Registration would also fail on a rate limit or a reply without a status.
+		if ( ! $code || 429 === (int) $code ) {
+			return new WP_Error( 'wpcom_bad_response', $code );
+		}
 
 		$this->disconnect_site_wpcom( true );
 

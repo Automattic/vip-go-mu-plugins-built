@@ -7,6 +7,11 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "The response is not a valid JSON response.", "jetpack-woocommerce-stats-pkg" );
+__( "Connect Jetpack to WordPress.com to see this data.", "jetpack-woocommerce-stats-pkg" );
+__( "This data isn’t available for your store.", "jetpack-woocommerce-stats-pkg" );
+__( "Your plan doesn't include this data. Upgrade to access it.", "jetpack-woocommerce-stats-pkg" );
+__( "Your plan includes this data from %s. Upgrade to access your full history.", "jetpack-woocommerce-stats-pkg" );
+__( "Upgrade", "jetpack-woocommerce-stats-pkg" );
 _n( "%s Store visitor", "%s Store visitors", 1, "jetpack-woocommerce-stats-pkg" );
 __( "Store visitors", "jetpack-woocommerce-stats-pkg" );
 __( "We couldn't load store visitors. Please try again in a moment.", "jetpack-woocommerce-stats-pkg" );

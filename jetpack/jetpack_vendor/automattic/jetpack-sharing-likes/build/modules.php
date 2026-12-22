@@ -6,6 +6,10 @@
  * @package jetpack_sharing_likes
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register all script modules.
  */

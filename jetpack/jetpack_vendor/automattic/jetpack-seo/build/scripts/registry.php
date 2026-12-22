@@ -6,6 +6,10 @@
  * @package jetpack_seo
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

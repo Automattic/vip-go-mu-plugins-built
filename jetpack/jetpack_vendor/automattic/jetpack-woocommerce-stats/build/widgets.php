@@ -7,6 +7,10 @@
  * @package jetpack_woocommerce_stats
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register widget script modules.
  *

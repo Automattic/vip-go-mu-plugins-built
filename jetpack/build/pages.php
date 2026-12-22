@@ -6,6 +6,10 @@
  * @package jetpack_plugin
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-ai-hub/page.php',
 	__DIR__ . '/pages/jetpack-ai-hub/page-wp-admin.php',

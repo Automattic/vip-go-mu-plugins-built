@@ -8,9 +8,11 @@
 namespace Automattic\Jetpack\Sync\Modules;
 
 use Automattic\Jetpack\Connection\Manager;
+use Automattic\Jetpack\Connection\Rest_Authentication;
 use Automattic\Jetpack\Constants as Jetpack_Constants;
 use Automattic\Jetpack\Password_Checker;
 use Automattic\Jetpack\Sync\Defaults;
+use Automattic\Jetpack\Sync\Functions;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit( 0 );
@@ -109,7 +111,9 @@ class Users extends Module {
 	 * @return \WP_User|bool Filtered \WP_User object, or false if the object is not a user.
 	 */
 	public function get_object_by_id( $object_type, $id ) {
-		if ( 'user' === $object_type ) {
+		// On a network, only WordPress.com's own requests can look up users outside the current site.
+		$is_allowed = is_user_member_of_blog( (int) $id, get_current_blog_id() ) || Rest_Authentication::is_signed_with_blog_token();
+		if ( 'user' === $object_type && $is_allowed ) {
 			$user = get_user_by( 'id', (int) $id );
 			if ( $user ) {
 				return $this->sanitize_user_and_expand( $user );
@@ -249,9 +253,11 @@ class Users extends Module {
 		$user->allowed_mime_types = get_allowed_mime_types( $user );
 		$user->allcaps            = $this->get_real_user_capabilities( $user );
 
-		// Only set the user locale if it is different from the site locale.
-		if ( get_locale() !== get_user_locale( $user->ID ) ) {
-			$user->locale = get_user_locale( $user->ID );
+		// Only set the user locale if the user picked one that differs from the site locale.
+		// Raw meta, as `get_user_locale()` would sync the current page's language for users who never picked one.
+		$user_locale = get_user_meta( $user->ID, 'locale', true );
+		if ( $user_locale && Functions::get_site_locale() !== $user_locale ) {
+			$user->locale = $user_locale;
 		}
 
 		$user->is_connected = ( new Manager( 'jetpack' ) )->is_user_connected( $user->ID );

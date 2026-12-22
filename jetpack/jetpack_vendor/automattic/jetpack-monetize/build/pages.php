@@ -6,6 +6,10 @@
  * @package jetpack_monetize
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-monetize-dashboard/page.php',
 	__DIR__ . '/pages/jetpack-monetize-dashboard/page-wp-admin.php',

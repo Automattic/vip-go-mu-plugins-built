@@ -6,6 +6,10 @@
  * @package jetpack_newsletter
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-newsletter-dashboard/page.php',
 	__DIR__ . '/pages/jetpack-newsletter-dashboard/page-wp-admin.php',

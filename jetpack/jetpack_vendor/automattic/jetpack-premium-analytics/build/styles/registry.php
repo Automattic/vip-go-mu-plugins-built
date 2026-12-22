@@ -6,6 +6,10 @@
  * @package jpa
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

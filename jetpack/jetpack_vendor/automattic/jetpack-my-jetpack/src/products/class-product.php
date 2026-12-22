@@ -152,6 +152,15 @@ abstract class Product {
 	public static $requires_user_connection = true;
 
 	/**
+	 * Whether the product's module runs without a connected owner, even though some of its features need one.
+	 *
+	 * @since 6.23.0
+	 *
+	 * @var bool
+	 */
+	public static $works_without_user_connection = false;
+
+	/**
 	 * Whether this product has a standalone plugin
 	 *
 	 * @var bool
@@ -342,6 +351,7 @@ abstract class Product {
 
 		$product_data = array(
 			'status'                        => static::get_status(),
+			'status_without_account'        => static::get_status_without_account(),
 			'pricing_for_ui'                => static::get_pricing_for_ui(),
 			'is_upgradable'                 => static::is_upgradable(),
 			'description'                   => static::get_description(),
@@ -395,18 +405,18 @@ abstract class Product {
 		$site_id  = Jetpack_Options::get_option( 'id' );
 		$response = Client::wpcom_json_api_request_as_blog( sprintf( '/sites/%d/features', $site_id ), '1.1' );
 
-		if ( 200 !== wp_remote_retrieve_response_code( $response ) ) {
+		$feature_return = json_decode( wp_remote_retrieve_body( $response ) );
+
+		// Callers search the active list, which is fatal when it isn't an array, so a 200 without one is a failure too.
+		if ( 200 !== wp_remote_retrieve_response_code( $response ) || ! is_array( $feature_return->active ?? null ) ) {
 			self::$site_features_failure         = new WP_Error( 'site_features_fetch_failed' );
 			self::$site_features_failure_expires = time() + self::MY_JETPACK_SITE_FEATURES_CACHE_DURATION;
 			return self::$site_features_failure;
 		}
 
-		$body           = wp_remote_retrieve_body( $response );
-		$feature_return = json_decode( $body );
-
 		$features = array(
 			'active'    => $feature_return->active,
-			'available' => $feature_return->available,
+			'available' => $feature_return->available ?? null,
 		);
 
 		// set a short transient to help with multiple lookups on the same page load.
@@ -952,6 +962,32 @@ abstract class Product {
 	 * @return string
 	 */
 	public static function get_status() {
+		return static::compute_status( true );
+	}
+
+	/**
+	 * Gets the status the product would have with a connected owner, for products that run without one.
+	 *
+	 * @since 6.23.0
+	 *
+	 * @return string|null Null for products that need an owner to run.
+	 */
+	public static function get_status_without_account() {
+		if ( ! static::$works_without_user_connection ) {
+			return null;
+		}
+
+		$status = static::get_status();
+		return Products::STATUS_USER_CONNECTION_ERROR === $status ? static::compute_status( false ) : $status;
+	}
+
+	/**
+	 * Works out the product status.
+	 *
+	 * @param bool $owner_required Whether a missing connected owner is an error for a product that requires one.
+	 * @return string
+	 */
+	protected static function compute_status( $owner_required ) {
 		if ( ! static::is_plugin_installed() ) {
 			$status = Products::STATUS_PLUGIN_ABSENT;
 			if ( static::has_paid_plan_for_product() ) {
@@ -967,7 +1003,7 @@ abstract class Product {
 				} else {
 					$status = Products::STATUS_SITE_CONNECTION_ERROR;
 				}
-			} elseif ( static::$requires_user_connection && ! ( new Connection_Manager() )->has_connected_owner() ) {
+			} elseif ( static::$requires_user_connection && $owner_required && ! ( new Connection_Manager() )->has_connected_owner() ) {
 				$status = Products::STATUS_USER_CONNECTION_ERROR;
 			} elseif ( static::has_paid_plan_for_product() ) {
 				$needs_attention = static::does_module_need_attention();
@@ -1002,7 +1038,7 @@ abstract class Product {
 				} else {
 					$status = Products::STATUS_SITE_CONNECTION_ERROR;
 				}
-			} elseif ( static::$requires_user_connection && ! ( new Connection_Manager() )->has_connected_owner() ) {
+			} elseif ( static::$requires_user_connection && $owner_required && ! ( new Connection_Manager() )->has_connected_owner() ) {
 				$status = Products::STATUS_USER_CONNECTION_ERROR;
 			}
 		} elseif ( ! static::has_any_plan_for_product() ) {

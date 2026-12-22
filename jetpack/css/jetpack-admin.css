@@ -991,7 +991,7 @@
   margin: 0;
   font-size: 0.875rem;
   line-height: 1.5;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 .jetpack-offline-notice__text a {
   color: #3858e9;
@@ -1071,7 +1071,7 @@
 }
 .jetpack-module-list .manage-right .subsubsub li .count,
 .jetpack-module-list .manage-right .purpose-filter li .count {
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 .jetpack-module-list .manage-right .subsubsub li.current a,
 .jetpack-module-list .manage-right .purpose-filter li.current a {
@@ -1275,7 +1275,7 @@ tr.jetpack-module-group-header:first-child td {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 
 tr.jetpack-module {
@@ -1342,13 +1342,13 @@ tr.jetpack-module.unavailable {
 .jetpack-module__description {
   font-size: var(--wpds-typography-font-size-md, 13px);
   line-height: 1.5;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 
 .jetpack-module__note {
   font-size: 0.75rem;
   line-height: 1.4;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 
 .jetpack-module__meta {
@@ -1382,7 +1382,7 @@ tr.jetpack-module.unavailable {
 }
 .jetpack-module__badge.is-inactive {
   background: #f6f7f7;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 .jetpack-module__badge.is-recommended {
   background: #f0f4ff;
@@ -1413,7 +1413,7 @@ tr.jetpack-module.unavailable {
   max-inline-size: 220px;
   font-size: 0.75rem;
   line-height: 1.4;
-  color: var(--wpds-color-foreground-content-neutral-weak, #707070);
+  color: var(--wpds-color-foreground-content-neutral-weak, #6e6e6e);
 }
 
 .jetpack-module__toggle {

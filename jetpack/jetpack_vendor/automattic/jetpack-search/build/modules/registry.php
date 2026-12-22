@@ -6,6 +6,10 @@
  * @package jetpack_search
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'id' => '@jetpack-search/init',

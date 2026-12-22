@@ -6,13 +6,17 @@
  * @package jpa
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'name'         => 'ai-traffic/ai-company-summary',
 		'dir_name'     => 'ai-company-summary',
 		'title'        => 'Summary',
 		'description'  => 'One AI company\'s crawl requests, blocked requests and total attempts over the selected period.',
-		'help'         => array( 'content' => 'The requests from this company\'s bots that your site served, the requests it blocked, and the two together as total attempts. Pick one to chart it over the selected period.' ),
+		'help'         => array( 'content' => 'The requests from this company\'s bots that your site served, the requests it blocked, and the two together as total attempts. Pick one to chart it over the selected period. The figures include requests from this company\'s search crawler, if it has one, because the same crawl supplies its AI.' ),
 		'icon'         => 'jpa/chart-bar',
 		'actions'      => null,
 		'attributes'   => array( array( 'id' => 'chartType', 'type' => 'jpa/toggle-group', 'label' => 'Chart type', 'relevance' => 'high', 'elements' => array( array( 'value' => 'line', 'label' => 'Line chart', 'icon' => 'jpa/chart-line' ), array( 'value' => 'bar', 'label' => 'Bar chart', 'icon' => 'jpa/chart-bar' ) ) ) ),
@@ -505,7 +509,7 @@ return array(
 		'dir_name'     => 'requests-by-source',
 		'title'        => 'Requests by source',
 		'description'  => 'See how many requests came from people, AI bots and other bots, and how many were blocked.',
-		'help'         => array( 'content' => 'Every request your site received, split by who made it. These are requests, not views, so totals include bots and will be higher than the views in your Traffic tab.' ),
+		'help'         => array( 'content' => 'Every request your site received, split by who made it. These are requests, not views, so totals include bots and will be higher than the views in your Traffic tab. AI bots does not include search engine crawlers, such as Googlebot or Bingbot. They count as Other bots.' ),
 		'icon'         => 'jpa/people',
 		'actions'      => null,
 		'attributes'   => array( array( 'id' => 'chartInterval' ), array( 'id' => 'chartType', 'type' => 'jpa/toggle-group', 'label' => 'Chart type', 'relevance' => 'high', 'elements' => array( array( 'value' => 'area', 'label' => 'Area chart', 'icon' => 'jpa/chart-line' ), array( 'value' => 'bar', 'label' => 'Bar chart', 'icon' => 'jpa/chart-bar' ) ) ) ),
@@ -624,7 +628,7 @@ return array(
 		'dir_name'     => 'top-ai-companies',
 		'title'        => 'Top AI companies',
 		'description'  => 'The AI companies whose bots were served the most requests.',
-		'help'         => array( 'content' => 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots.' ),
+		'help'         => array( 'content' => 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots. Company totals include requests from the company\'s search crawler, such as Googlebot or Bingbot, because the same crawl supplies its AI. Those requests are counted under Search engines in Bot activity and are not part of AI bot requests.' ),
 		'icon'         => 'jpa/cloud',
 		'actions'      => null,
 		'attributes'   => null,

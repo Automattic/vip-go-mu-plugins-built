@@ -8,7 +8,11 @@
  * @package jetpack_podcast
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
-	'version' => '2.3.1',
+	'version' => '2.3.3',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );

@@ -7,6 +7,9 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "The response is not a valid JSON response.", "jetpack-woocommerce-stats-pkg" );
+__( "Your plan doesn't include this data. Upgrade to access it.", "jetpack-woocommerce-stats-pkg" );
+__( "Your plan includes this data from %s. Upgrade to access your full history.", "jetpack-woocommerce-stats-pkg" );
+__( "Upgrade", "jetpack-woocommerce-stats-pkg" );
 __( "Net sales", "jetpack-woocommerce-stats-pkg" );
 __( "Monitor your total revenue — after any discounts, returns, or adjustments — over a set period of time.", "jetpack-woocommerce-stats-pkg" );
 __( "Orders", "jetpack-woocommerce-stats-pkg" );

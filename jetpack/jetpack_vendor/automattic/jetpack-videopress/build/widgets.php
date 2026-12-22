@@ -7,6 +7,10 @@
  * @package jetpack_videopress
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register widget script modules.
  *

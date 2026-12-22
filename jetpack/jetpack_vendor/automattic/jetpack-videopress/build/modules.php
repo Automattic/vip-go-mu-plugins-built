@@ -6,6 +6,10 @@
  * @package jetpack_videopress
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register all script modules.
  */

@@ -7,7 +7,6 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Jetpack Logo", "jetpack" );
-__( "An Automattic Airline", "jetpack" );
 __( "Loading", "jetpack" );
 __( "Keyboard shortcut: %s", "jetpack" );
 __( "(opens in a new tab)", "jetpack" );
@@ -16,6 +15,7 @@ __( "In progress", "jetpack" );
 __( "Features", "jetpack" );
 __( "Help", "jetpack" );
 __( "Jetpack", "jetpack" );
+__( "An Automattic Airline", "jetpack" );
 __( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack" );
 __( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack" );
 __( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack" );
@@ -282,8 +282,7 @@ __( "Jetpack Newsletter Settings", "jetpack" );
 __( "Newsletter", "jetpack" );
 __( "Newsletter Settings have moved to a new location. Access it via Jetpack → Newsletter.", "jetpack" );
 __( "Go to Newsletter Settings", "jetpack" );
-__( "1 free video available. Upgrade now to unlock more videos and 1TB of storage.", "jetpack" );
-__( "You have used your free video. Upgrade now to unlock more videos and 1TB of storage.", "jetpack" );
+__( "The free plan includes 5 videos. Delete one to open a slot, or upgrade now to unlock more videos and 1TB of storage.", "jetpack" );
 __( "VideoPress", "jetpack" );
 __( "Engage your visitors with high-resolution, ad-free video. Save time by uploading videos directly through the WordPress editor. With Jetpack VideoPress, you can customize your video player to deliver your message without the distraction.", "jetpack" );
 __( "VideoPress storage", "jetpack" );

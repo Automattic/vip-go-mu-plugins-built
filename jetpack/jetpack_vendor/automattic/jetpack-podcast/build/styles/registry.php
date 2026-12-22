@@ -6,6 +6,10 @@
  * @package jetpack_podcast
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

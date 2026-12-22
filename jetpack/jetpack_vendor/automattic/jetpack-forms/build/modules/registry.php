@@ -6,6 +6,10 @@
  * @package jetpack_forms
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'id' => '@jetpack-forms/init',

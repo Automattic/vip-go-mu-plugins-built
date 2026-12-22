@@ -16,6 +16,7 @@ require_once __DIR__ . '/json-api-config.php';
 require_once __DIR__ . '/sal/class.json-api-links.php';
 require_once __DIR__ . '/sal/class.json-api-metadata.php';
 require_once __DIR__ . '/sal/class.json-api-date.php';
+require_once __DIR__ . '/_inc/lib/class-jetpack-upload-limits.php';
 
 /**
  * Endpoint.
@@ -2231,7 +2232,7 @@ abstract class WPCOM_JSON_API_Endpoint {
 	/**
 	 * Keep only the requested post statuses the current user can read on every given post type.
 	 *
-	 * @since 16.5
+	 * @since 16.5.1
 	 *
 	 * @param string[]        $statuses   Requested post statuses. An empty list means WP_Query's default.
 	 * @param string|string[] $post_types Post types being queried.
@@ -2280,7 +2281,7 @@ abstract class WPCOM_JSON_API_Endpoint {
 	 *
 	 * Call remove_private_posts_limit() right after running the query.
 	 *
-	 * @since 16.5
+	 * @since 16.5.1
 	 *
 	 * @param array $query WP_Query arguments.
 	 */
@@ -2301,7 +2302,11 @@ abstract class WPCOM_JSON_API_Endpoint {
 			$post_type_object = get_post_type_object( $post_type );
 			if (
 				current_user_can( $post_type_object->cap->read_private_posts )
-				|| ( current_user_can( $post_type_object->cap->edit_others_posts ) && current_user_can( $post_type_object->cap->edit_private_posts ) )
+				|| (
+					current_user_can( $post_type_object->cap->edit_others_posts )
+					&& isset( $post_type_object->cap->edit_private_posts )
+					&& current_user_can( $post_type_object->cap->edit_private_posts )
+				)
 			) {
 				$readable[] = $post_type;
 			}
@@ -2318,7 +2323,7 @@ abstract class WPCOM_JSON_API_Endpoint {
 	/**
 	 * Remove the WHERE clause that limit_private_posts_to_readable() may have added.
 	 *
-	 * @since 16.5
+	 * @since 16.5.1
 	 */
 	protected function remove_private_posts_limit() {
 		remove_filter( 'posts_where', array( $this, 'handle_where_for_readable_private_posts' ) );
@@ -2329,7 +2334,7 @@ abstract class WPCOM_JSON_API_Endpoint {
 	 * Keep private posts, and revisions of private posts, only when the current user wrote the post
 	 * or can read or edit other users' private posts of that type.
 	 *
-	 * @since 16.5
+	 * @since 16.5.1
 	 *
 	 * @param string $where WHERE clause of the query.
 	 * @return string
@@ -2640,7 +2645,7 @@ abstract class WPCOM_JSON_API_Endpoint {
 			return false;
 		}
 
-		$tmp = download_url( $url );
+		$tmp = Jetpack_Upload_Limits::download_within_limits( $url );
 		if ( is_wp_error( $tmp ) ) {
 			return $tmp;
 		}

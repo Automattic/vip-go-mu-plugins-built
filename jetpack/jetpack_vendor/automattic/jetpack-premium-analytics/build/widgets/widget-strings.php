@@ -7,7 +7,7 @@
 
 _x( 'Summary', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'One AI company\'s crawl requests, blocked requests and total attempts over the selected period.', 'widget description', 'jetpack-premium-analytics-pkg' );
-_x( 'The requests from this company\'s bots that your site served, the requests it blocked, and the two together as total attempts. Pick one to chart it over the selected period.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'The requests from this company\'s bots that your site served, the requests it blocked, and the two together as total attempts. Pick one to chart it over the selected period. The figures include requests from this company\'s search crawler, if it has one, because the same crawl supplies its AI.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Chart type', 'widget attribute label', 'jetpack-premium-analytics-pkg' );
 _x( 'Line chart', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Bar chart', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
@@ -113,7 +113,7 @@ _x( 'Websites and search engines referring visitors to your site.', 'widget desc
 _x( 'The sources that sent the most visitors to your site, sorted by views.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Requests by source', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'See how many requests came from people, AI bots and other bots, and how many were blocked.', 'widget description', 'jetpack-premium-analytics-pkg' );
-_x( 'Every request your site received, split by who made it. These are requests, not views, so totals include bots and will be higher than the views in your Traffic tab.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'Every request your site received, split by who made it. These are requests, not views, so totals include bots and will be higher than the views in your Traffic tab. AI bots does not include search engine crawlers, such as Googlebot or Bingbot. They count as Other bots.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Area chart', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Top searched terms', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The search terms visitors use to find your site.', 'widget description', 'jetpack-premium-analytics-pkg' );
@@ -139,7 +139,7 @@ _x( 'Tags', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Categories', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Top AI companies', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The AI companies whose bots were served the most requests.', 'widget description', 'jetpack-premium-analytics-pkg' );
-_x( 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots. Company totals include requests from the company\'s search crawler, such as Googlebot or Bingbot, because the same crawl supplies its AI. Those requests are counted under Search engines in Bot activity and are not part of AI bot requests.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Top pages by AI bot requests', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The pages AI bots requested the most.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'The pages AI bots requested most over the selected period. Visits from people who followed a link in an AI app are not counted here.', 'widget help content', 'jetpack-premium-analytics-pkg' );

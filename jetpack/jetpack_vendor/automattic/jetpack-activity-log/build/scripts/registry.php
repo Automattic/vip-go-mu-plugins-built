@@ -6,6 +6,10 @@
  * @package jetpack_activity_log
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'handle' => 'jetpack-activity-log-init',

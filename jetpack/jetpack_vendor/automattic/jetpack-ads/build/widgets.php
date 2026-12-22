@@ -7,6 +7,10 @@
  * @package jetpack_ads
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register widget script modules.
  *

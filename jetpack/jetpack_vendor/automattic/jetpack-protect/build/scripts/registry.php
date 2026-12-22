@@ -6,6 +6,10 @@
  * @package jetpack_protect
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'handle' => 'jetpack-protect-init',

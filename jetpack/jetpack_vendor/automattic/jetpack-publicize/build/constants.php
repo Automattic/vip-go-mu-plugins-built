@@ -8,7 +8,11 @@
  * @package jetpack_social
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
-	'version' => '0.91.2',
+	'version' => '0.91.4',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );

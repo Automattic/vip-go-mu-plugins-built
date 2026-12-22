@@ -8,7 +8,11 @@
  * @package jetpack_videopress
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
-	'version' => '0.66.1',
+	'version' => '0.68.1',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );

@@ -7,6 +7,8 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "The response is not a valid JSON response.", "jetpack-woocommerce-stats-pkg" );
+__( "Connect Jetpack to WordPress.com to see this data.", "jetpack-woocommerce-stats-pkg" );
+__( "This data isn’t available for your store.", "jetpack-woocommerce-stats-pkg" );
 _n( "%s Booking", "%s Bookings", 1, "jetpack-woocommerce-stats-pkg" );
 __( "Bookings", "jetpack-woocommerce-stats-pkg" );
 __( "We couldn't load bookings. Please try again in a moment.", "jetpack-woocommerce-stats-pkg" );

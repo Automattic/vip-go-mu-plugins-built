@@ -8,6 +8,10 @@
  * @package jetpack_search
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	'version' => ',',
 	'build_url' => plugin_dir_url( __FILE__ ),

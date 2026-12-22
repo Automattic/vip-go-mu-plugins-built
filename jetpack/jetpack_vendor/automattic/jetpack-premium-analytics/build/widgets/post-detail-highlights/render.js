@@ -6,11 +6,16 @@
 // translation files resolve. Never loaded at runtime: the generated PHP
 // loaders are pinned to the .min.js sibling.
 
+__( "Available for up to a year at a time", "jetpack-premium-analytics-pkg" );
+__( "Requests are available for up to a year at a time. Choose a shorter period.", "jetpack-premium-analytics-pkg" );
+__( "AI bots", "jetpack-premium-analytics-pkg" );
+__( "Requests from AI bots in the selected date range. Search engine crawlers, such as Googlebot, count as Other bots.", "jetpack-premium-analytics-pkg" );
+__( "Other bots", "jetpack-premium-analytics-pkg" );
+__( "Requests from bots that are not AI bots, such as search engine crawlers, in the selected date range.", "jetpack-premium-analytics-pkg" );
 __( "All-time total — this metric has no per-post history.", "jetpack-premium-analytics-pkg" );
 __( "Views", "jetpack-premium-analytics-pkg" );
 __( "Views in the selected date range.", "jetpack-premium-analytics-pkg" );
 __( "Likes", "jetpack-premium-analytics-pkg" );
 __( "Comments", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load this post's highlights. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
-__( "Retry", "jetpack-premium-analytics-pkg" );
 __( "Open a post or page report to see its highlights here.", "jetpack-premium-analytics-pkg" );

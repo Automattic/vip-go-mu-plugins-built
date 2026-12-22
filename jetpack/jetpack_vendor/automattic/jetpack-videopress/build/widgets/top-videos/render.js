@@ -89,7 +89,7 @@ _x( "Stop recording", "button: stop camera recording", "jetpack-videopress-pkg" 
 _x( "Start recording", "button: start camera recording", "jetpack-videopress-pkg" );
 __( "Discard this recording?", "jetpack-videopress-pkg" );
 __( "Discard recording", "jetpack-videopress-pkg" );
-__( "You’ve reached the free plan’s 1-video limit. Upgrade to upload more.", "jetpack-videopress-pkg" );
+__( "You’ve reached the free plan’s 5-video limit. Delete a video or upgrade to upload more.", "jetpack-videopress-pkg" );
 __( "Only video files can be uploaded.", "jetpack-videopress-pkg" );
 __( "That video format can’t be uploaded. Convert your video to MP4 or MOV, then try again.", "jetpack-videopress-pkg" );
 __( "%s files can’t be uploaded. Convert your video to MP4 or MOV, then try again.", "jetpack-videopress-pkg" );

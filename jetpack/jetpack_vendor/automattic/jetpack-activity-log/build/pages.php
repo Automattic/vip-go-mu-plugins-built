@@ -6,6 +6,10 @@
  * @package jetpack_activity_log
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-activity-log-dashboard/page.php',
 	__DIR__ . '/pages/jetpack-activity-log-dashboard/page-wp-admin.php',

@@ -8,7 +8,11 @@
  * @package jpa
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
-	'version' => '0.21.0',
+	'version' => '0.22.0',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );

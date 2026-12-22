@@ -6,6 +6,10 @@
  * @package jetpack_monetize
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

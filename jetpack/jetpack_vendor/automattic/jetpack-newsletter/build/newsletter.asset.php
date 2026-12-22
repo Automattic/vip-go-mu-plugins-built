@@ -12,12 +12,14 @@
 		'wp-data',
 		'wp-date',
 		'wp-element',
+		'wp-html-entities',
 		'wp-i18n',
 		'wp-notices',
 		'wp-primitives',
 		'wp-private-apis',
 		'wp-theme',
-		'wp-url'
+		'wp-url',
+		'wp-warning'
 	),
-	'version' => '17a8560a44f8e6a196a9'
+	'version' => 'f146ccf703193e0f22b7'
 );

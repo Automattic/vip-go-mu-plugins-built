@@ -6,6 +6,10 @@
  * @package jetpack_announcements
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

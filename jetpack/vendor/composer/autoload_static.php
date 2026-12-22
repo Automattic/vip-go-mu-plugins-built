@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
+class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5_2
 {
     public static $files = array (
         '3773ef3f09c37da5478d578e32b03a4b' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-assets/actions.php',
@@ -80,23 +80,22 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\Automatic_Install_Skin' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-plugins-installer/src/class-automatic-install-skin.php',
         'Automattic\\Jetpack\\Backup\\Package_Version' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-package-version.php',
         'Automattic\\Jetpack\\Backup\\V0001\\Package_Version' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-package-version-compat.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Abilities\\Backup_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/abilities/class-backup-abilities.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Helper_Script_Manager' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Helper_Script_Manager_Impl' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager-impl.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Initial_State' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-initial-state.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Jetpack_Backup' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Jetpack_Backup_Upgrades' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup-upgrades.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Activity_Log_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-activity-log-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Backup_Sizes_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-backup-sizes-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Capabilities_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-capabilities-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Download_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-download-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\File_Browser_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-file-browser-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Rest_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-rest-controller.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Restore_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Retention_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-retention-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST\\Schedule_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-schedule-bridge.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\REST_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-rest-controller.php',
-        'Automattic\\Jetpack\\Backup\\V0005\\Throw_On_Errors' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-throw-on-errors.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Abilities\\Backup_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/abilities/class-backup-abilities.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager_Impl' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager-impl.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Jetpack_Backup' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Jetpack_Backup_Upgrades' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup-upgrades.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Activity_Log_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-activity-log-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Backup_Sizes_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-backup-sizes-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Capabilities_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-capabilities-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Download_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-download-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\File_Browser_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-file-browser-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Rest_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-rest-controller.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Restore_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Retention_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-retention-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST\\Schedule_Bridge' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-schedule-bridge.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\REST_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup/src/class-rest-controller.php',
+        'Automattic\\Jetpack\\Backup\\V0006\\Throw_On_Errors' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-throw-on-errors.php',
         'Automattic\\Jetpack\\BeforeValidException' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-jwt/src/class-jwt.php',
         'Automattic\\Jetpack\\Blaze' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-blaze/src/class-blaze.php',
         'Automattic\\Jetpack\\Blaze\\Dashboard' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-blaze/src/class-dashboard.php',
@@ -301,6 +300,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\Monetize\\Tracks' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-monetize/src/class-tracks.php',
         'Automattic\\Jetpack\\Monetize\\WPCOM_Proxy' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-monetize/src/class-wpcom-proxy.php',
         'Automattic\\Jetpack\\Monitor\\Monitor' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-monitor/src/class-monitor.php',
+        'Automattic\\Jetpack\\My_Jetpack\\Abilities\\My_Jetpack_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/abilities/class-my-jetpack-abilities.php',
         'Automattic\\Jetpack\\My_Jetpack\\Feature_Visibility' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-feature-visibility.php',
         'Automattic\\Jetpack\\My_Jetpack\\Google_Analytics_Settings' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-google-analytics-settings.php',
         'Automattic\\Jetpack\\My_Jetpack\\Historically_Active_Modules' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-historically-active-modules.php',
@@ -374,7 +374,6 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\Paypal_Payments\\Widgets\\Simple_Payments_Widget' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-paypal-payments/src/widget/class-simple-payments-widget.php',
         'Automattic\\Jetpack\\Plans' => __DIR__ . '/..' . '/automattic/jetpack-plans/src/class-plans.php',
         'Automattic\\Jetpack\\Plugin\\Abilities\\Modules_Abilities' => __DIR__ . '/../..' . '/src/abilities/class-modules-abilities.php',
-        'Automattic\\Jetpack\\Plugin\\Abilities\\Monitor_Abilities' => __DIR__ . '/../..' . '/src/abilities/class-monitor-abilities.php',
         'Automattic\\Jetpack\\Plugin\\Admin_Chrome_Logo' => __DIR__ . '/../..' . '/src/class-admin-chrome-logo.php',
         'Automattic\\Jetpack\\Plugin\\Deprecate' => __DIR__ . '/../..' . '/src/class-deprecate.php',
         'Automattic\\Jetpack\\Plugin\\Footer_Links' => __DIR__ . '/../..' . '/src/class-footer-links.php',
@@ -424,6 +423,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\PremiumAnalytics\\Promo_Registry' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-promo-registry.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\REST\\Api_Proxy_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/REST/class-api-proxy-controller.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\REST\\Notices_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/REST/class-notices-controller.php',
+        'Automattic\\Jetpack\\PremiumAnalytics\\Report_Data_Policy' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-report-data-policy.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\Report_Page' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-report-page.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\Reports\\Export\\Abstract_Csv_Report_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Reports/Export/class-abstract-csv-report-controller.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\Reports\\Export\\Csv_Export_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Reports/Export/class-csv-export-controller.php',
@@ -573,6 +573,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\SEO\\Surface_Visibility' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-seo/src/class-surface-visibility.php',
         'Automattic\\Jetpack\\SEO\\Website_Schema_Node' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-seo/src/class-website-schema-node.php',
         'Automattic\\Jetpack\\Search\\AI_Answers' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/class-ai-answers.php',
+        'Automattic\\Jetpack\\Search\\Abilities\\Search_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/abilities/class-search-abilities.php',
         'Automattic\\Jetpack\\Search\\CLI' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/class-cli.php',
         'Automattic\\Jetpack\\Search\\Classic_Search' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/classic-search/class-classic-search.php',
         'Automattic\\Jetpack\\Search\\Custom_Taxonomy_Slot_Mapping' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-custom-taxonomy-slot-mapping.php',
@@ -818,6 +819,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
         'Automattic\\Jetpack\\Waf\\Waf_Operators' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-operators.php',
         'Automattic\\Jetpack\\Waf\\Waf_Request' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-request.php',
         'Automattic\\Jetpack\\Waf\\Waf_Rules_Manager' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-rules-manager.php',
+        'Automattic\\Jetpack\\Waf\\Waf_Rules_Validator' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-rules-validator.php',
         'Automattic\\Jetpack\\Waf\\Waf_Runner' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-runner.php',
         'Automattic\\Jetpack\\Waf\\Waf_Runtime' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-runtime.php',
         'Automattic\\Jetpack\\Waf\\Waf_Self_Check' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-self-check.php',
@@ -916,9 +918,9 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5_2::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5_2::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_5_2::$classMap;
 
         }, null, ClassLoader::class);
     }

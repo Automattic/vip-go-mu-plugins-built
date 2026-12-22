@@ -6,6 +6,10 @@
  * @package jetpack_woocommerce_stats
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'id' => '@jetpack-woocommerce-stats/store-performance-bookings',

@@ -10,7 +10,8 @@
 		'wp-editor',
 		'wp-element',
 		'wp-i18n',
+		'wp-primitives',
 		'wp-url'
 	),
-	'version' => '43f24218ec013f986bec'
+	'version' => '79809ef58d84ab0f6a67'
 );

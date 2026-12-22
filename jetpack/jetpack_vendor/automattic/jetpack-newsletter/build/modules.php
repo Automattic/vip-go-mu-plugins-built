@@ -6,6 +6,10 @@
  * @package jetpack_newsletter
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Register all script modules.
  */

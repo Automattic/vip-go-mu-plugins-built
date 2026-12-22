@@ -6,6 +6,10 @@
  * @package jetpack_my_jetpack
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'id' => '@jetpack-my-jetpack/init',

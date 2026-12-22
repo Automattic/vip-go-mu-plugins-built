@@ -7,7 +7,6 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Jetpack Logo", "jetpack-search-pkg" );
-__( "An Automattic Airline", "jetpack-search-pkg" );
 __( "Loading", "jetpack-search-pkg" );
 __( "Keyboard shortcut: %s", "jetpack-search-pkg" );
 __( "(opens in a new tab)", "jetpack-search-pkg" );
@@ -17,6 +16,7 @@ __( "Dismiss", "jetpack-search-pkg" );
 __( "Features", "jetpack-search-pkg" );
 __( "Help", "jetpack-search-pkg" );
 __( "Jetpack", "jetpack-search-pkg" );
+__( "An Automattic Airline", "jetpack-search-pkg" );
 __( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-search-pkg" );
 __( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-search-pkg" );
 __( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-search-pkg" );
@@ -31,8 +31,17 @@ __( "Coming soon", "jetpack-search-pkg" );
 __( "%s coming soon", "jetpack-search-pkg" );
 __( "%s not included", "jetpack-search-pkg" );
 __( "Reduced pricing is a limited offer for the first year and renews at regular price.", "jetpack-search-pkg" );
-__( "% off", "jetpack-search-pkg" );
-__( "% off the first year", "jetpack-search-pkg" );
+__( "/month for the first year, billed yearly", "jetpack-search-pkg" );
+__( "trial for the first month, then %s /month, billed yearly", "jetpack-search-pkg" );
+__( "%s upfront", "jetpack-search-pkg" );
+__( "%s monthly", "jetpack-search-pkg" );
+_n( "%1$s every %2$d month", "%1$s every %2$d months", 1, "jetpack-search-pkg" );
+_n( "/month for %1$d month (%2$s), then %3$s", "/month for %1$d months (%2$s), then %3$s", 1, "jetpack-search-pkg" );
+__( "/month, paid every two years", "jetpack-search-pkg" );
+__( "/month", "jetpack-search-pkg" );
+__( "/month for the first year, billed yearly, then %s/year", "jetpack-search-pkg" );
+__( "%d%% off the first year", "jetpack-search-pkg" );
+__( "%d%% off", "jetpack-search-pkg" );
 __( "Summary of the records", "jetpack-search-pkg" );
 __( "Record type", "jetpack-search-pkg" );
 __( "Record count", "jetpack-search-pkg" );
@@ -73,8 +82,8 @@ __( "WordPress.com is temporarily unavailable. Please try again in a minute.", "
 __( "Your site got an unexpected response from WordPress.com. If your hosting provider filters outgoing connections, ask them to allow jetpack.wordpress.com.", "jetpack-search-pkg" );
 __( "WordPress.com returned an unexpected response when registering your site. Please try again in a minute.", "jetpack-search-pkg" );
 __( "An error occurred. Please try again.", "jetpack-search-pkg" );
-__( "Already have a subscription? <connectButton/>", "jetpack-search-pkg" );
 __( "Log in to get started", "jetpack-search-pkg" );
+__( "Already have a subscription? <connectButton/>", "jetpack-search-pkg" );
 __( "Over 5 million WordPress sites are faster and more secure", "jetpack-search-pkg" );
 __( "Set up Jetpack", "jetpack-search-pkg" );
 __( "Your account (connection owner)", "jetpack-search-pkg" );

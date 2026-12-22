@@ -6,6 +6,10 @@
  * @package jetpack_woocommerce_stats
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'name'         => 'woocommerce-analytics/average-items-per-order',

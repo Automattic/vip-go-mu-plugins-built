@@ -6,6 +6,10 @@
  * @package jetpack_social
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

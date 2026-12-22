@@ -4,5 +4,5 @@
 		'wp-dom-ready',
 		'wp-url'
 	),
-	'version' => '05fe8cc60562afa563f2'
+	'version' => 'f315fe0cd12e52be9e7f'
 );

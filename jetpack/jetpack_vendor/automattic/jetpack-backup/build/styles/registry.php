@@ -6,6 +6,10 @@
  * @package jetpack_backup
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

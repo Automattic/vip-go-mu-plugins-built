@@ -6,6 +6,10 @@
  * @package jpa
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-premium-analytics/page.php',
 	__DIR__ . '/pages/jetpack-premium-analytics/page-wp-admin.php',

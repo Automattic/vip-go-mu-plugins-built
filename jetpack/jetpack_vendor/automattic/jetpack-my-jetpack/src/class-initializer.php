@@ -50,7 +50,7 @@ class Initializer {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '6.22.1';
+	const PACKAGE_VERSION = '6.23.4.1';
 
 	/**
 	 * Feature flag that swaps the single-screen onboarding takeover for the setup wizard.
@@ -262,6 +262,12 @@ class Initializer {
 
 		// Set up the REST authentication hooks.
 		Connection_Rest_Authentication::init();
+
+		Red_Bubble_Notifications::register_cache_invalidation();
+
+		// The Jetpack plugin keeps the stored plan current from its own hooks; the standalone plugins rely on these.
+		add_action( 'jetpack_site_data_fetched', array( Current_Plan::class, 'update_from_site_record' ) );
+		add_action( 'admin_init', array( __CLASS__, 'maybe_refresh_stale_plan' ) );
 
 		if ( self::is_licensing_ui_enabled() ) {
 			Licensing::instance()->initialize();
@@ -1470,7 +1476,7 @@ class Initializer {
 	 *
 	 * Nested so `wp_localize_script()` keeps them booleans: it casts top-level scalars to strings.
 	 *
-	 * @since 6.22.1
+	 * @since 6.23.0
 	 *
 	 * @return array{isA11n: bool, isTest: bool}
 	 */
@@ -2342,6 +2348,21 @@ class Initializer {
 	}
 
 	/**
+	 * Refresh the stored plan when an admin loads a wp-admin page and it was last received over a day ago.
+	 *
+	 * Cron cannot be relied on, and refresh_if_stale() tries at most once a day, so one page load a day pays for it.
+	 *
+	 * @return void
+	 */
+	public static function maybe_refresh_stale_plan() {
+		if ( wp_doing_ajax() || ! current_user_can( 'manage_options' ) || ! method_exists( Current_Plan::class, 'refresh_if_stale' ) ) {
+			return;
+		}
+
+		Current_Plan::refresh_if_stale( array( 'timeout' => 5 ) );
+	}
+
+	/**
 	 * Hook into several connection-based actions to update the historically active Jetpack modules
 	 * If the transient that indicates the list needs to be synced, update it and delete the transient
 	 *
@@ -2556,6 +2577,8 @@ class Initializer {
 			$red_bubble_alerts = $cached_alerts;
 		}
 
+		$red_bubble_alerts = Red_Bubble_Notifications::remove_dismissed_alerts( $red_bubble_alerts, $_COOKIE ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Only checked for emptiness.
+
 		// Filter out silent alerts.
 		$red_bubble_alerts = array_filter(
 			$red_bubble_alerts,
@@ -2570,7 +2593,7 @@ class Initializer {
 
 		// Connection errors are owned by the Error Handler (the single source of truth):
 		// surface any it reports for this viewer as their own attention entry. Read live
-		// rather than from the red-bubble transient, since that cache is not viewer-keyed.
+		// rather than from the red-bubble transient, which can be an hour old.
 		$has_connection_error = self::has_connection_error();
 		if ( $has_connection_error ) {
 			Notification_Counts::register(

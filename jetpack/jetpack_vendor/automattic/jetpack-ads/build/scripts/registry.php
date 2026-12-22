@@ -6,6 +6,10 @@
  * @package jetpack_ads
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 
 );

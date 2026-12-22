@@ -6,6 +6,10 @@
  * @package jetpack_sharing_likes
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-sharing-settings/page.php',
 	__DIR__ . '/pages/jetpack-sharing-settings/page-wp-admin.php',

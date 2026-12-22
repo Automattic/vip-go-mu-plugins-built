@@ -5,6 +5,64 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.23.4.1] - 2026-12-21
+### Added
+- Backup: Let callers check the stored plan for a current Backup plan only.
+
+### Fixed
+- Keep the stored plan current on sites without the Jetpack plugin.
+- Prevent a fatal error when WordPress.com sends an empty or malformed list of site features.
+
+## [6.23.4] - 2026-12-16
+### Changed
+- Social: Compare Free, Social and Jetpack Pro in one table when Pro is available. [#56157]
+- Update package dependencies. [#55217]
+- VideoPress: the free plan now hosts 5 videos. [#56093]
+
+### Fixed
+- Admin shell: Record a product page view when the shell shows a product page again. [#56096]
+- Admin shell: Show features switched on another Jetpack page when returning to My Jetpack. [#56098]
+- Admin shell: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow. [#56163]
+- Features: Align the info icon with the text in the feature details note. [#56140]
+- Features: Show Jetpack AI when searching for MCP. [#56193]
+- Features: Stop showing a Jetpack module's restriction beside Install or Activate for its standalone plugin, such as Search without a Search plan. [#56109]
+- Overview: Show "Scan pending" instead of 0 under "Threats found" in the Protect item until the first scan finishes (behind the Overview v1 feature flag). [#56178]
+- Overview: Show a banner about turning features on when no feature has a card yet, with the inactive Stats card below it for users who can view Stats on sites with the Jetpack or Stats plugin. Show an error with a Reload button when features can't be loaded. [#56182]
+- Pricing: Show the introductory payment and renewal schedule on plan detail cards. [#56253]
+- Record one page view per visit when the red bubble alerts fail to load. [#56095]
+- Record only one page view when the notification alerts load again while the same tab is open. [#56175]
+- Stats: Fix the Stats card's chart and metric cards for screen readers and keyboard users. [#56223]
+- Upgrade screens: Show Jetpack Pro alongside Backup and Scan in the pricing table and keep the "Popular upgrade" label readable. [#56154]
+
+## [6.23.3] - 2026-12-10
+### Changed
+- Update dependencies.
+
+## [6.23.2] - 2026-12-10
+### Changed
+- Internal updates.
+
+## [6.23.1] - 2026-12-10
+### Changed
+- Jetpack AI: Call the product Jetpack AI rather than Jetpack AI Assistant. [#53942]
+
+## [6.23.0] - 2026-12-10
+### Added
+- Abilities: Add a read-only ability, for host plugins to register, that lists the site's Jetpack products and their status. [#55826]
+- Analytics: Flag Tracks events from Automatticians and test sites. [#55962]
+
+### Changed
+- Features: Take WordPress.com's feature copy from the host instead of building it in. [#55961]
+- Notifications: Reuse each user's cached alerts when My Jetpack loads instead of recomputing them on every visit, and leave dismissed notices out of the menu badge. [#55315]
+- Overview: Show Search and VideoPress as on or off, not Connect, on a site with no connected account. [#55558]
+
+### Deprecated
+- Notifications: Deprecate the bypass_cache argument of Red_Bubble_Notifications::get_red_bubble_alerts(). [#55315]
+
+### Fixed
+- Analytics: Report connected plugins by slug in Tracks events. [#55969]
+- Product cards: Show Search and VideoPress as not included in the plan, rather than asking to connect, when a host's plan can't run them on a site with no connected account. [#55558]
+
 ## [6.22.1] - 2026-12-09
 ### Security
 - Only refresh the cached menu alerts when an administrator loads them.
@@ -3412,6 +3470,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created package
 
+[6.23.4.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.4...6.23.4.1
+[6.23.4]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.3...6.23.4
+[6.23.3]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.2...6.23.3
+[6.23.2]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.1...6.23.2
+[6.23.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.0...6.23.1
+[6.23.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.22.1...6.23.0
 [6.22.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.22.0...6.22.1
 [6.22.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.21.0...6.22.0
 [6.21.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.1...6.21.0

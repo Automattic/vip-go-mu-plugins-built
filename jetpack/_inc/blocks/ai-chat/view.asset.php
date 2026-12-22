@@ -7,7 +7,8 @@
 		'wp-dom-ready',
 		'wp-element',
 		'wp-i18n',
+		'wp-primitives',
 		'wp-url'
 	),
-	'version' => '045b4324e6d42ec3d845'
+	'version' => 'ccc25e3b31d204c0422c'
 );

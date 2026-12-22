@@ -5,6 +5,33 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [9.23.0] - 2026-12-17
+### Fixed
+- Improve the security of requests to WordPress.com.
+
+## [9.22.0] - 2026-12-16
+### Added
+- Track failed connection attempts on the Connectors card, and record the connection entry point when site registration starts. [#55653]
+
+### Changed
+- Let any connected administrator transfer connection ownership from the Connectors card and the manage connection dialog, where the site allows it. [#55900]
+- Update package dependencies. [#55217]
+
+### Fixed
+- Options: Stop deleting the WordPress core site logo when Jetpack options are removed. [#56051]
+
+## [9.21.3] - 2026-12-10
+### Changed
+- Update dependencies.
+
+## [9.21.2] - 2026-12-10
+### Changed
+- Update dependencies.
+
+## [9.21.1] - 2026-12-10
+### Fixed
+- SSO: Stop hiding the fields of other plugins that reuse the login form, such as the Two-Factor code step. [#55892]
+
 ## [9.21.0] - 2026-12-09
 ### Changed
 - Send request signatures in a header instead of the URL by default. Sites can define `JETPACK_CLIENT__AUTH_LOCATION` as `query_string` to opt out.
@@ -2315,6 +2342,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Separate the connection library into its own package.
 
+[9.23.0]: https://github.com/Automattic/jetpack-connection/compare/v9.22.0...v9.23.0
+[9.22.0]: https://github.com/Automattic/jetpack-connection/compare/v9.21.3...v9.22.0
+[9.21.3]: https://github.com/Automattic/jetpack-connection/compare/v9.21.2...v9.21.3
+[9.21.2]: https://github.com/Automattic/jetpack-connection/compare/v9.21.1...v9.21.2
+[9.21.1]: https://github.com/Automattic/jetpack-connection/compare/v9.21.0...v9.21.1
 [9.21.0]: https://github.com/Automattic/jetpack-connection/compare/v9.20.1...v9.21.0
 [9.20.1]: https://github.com/Automattic/jetpack-connection/compare/v9.20.0...v9.20.1
 [9.20.0]: https://github.com/Automattic/jetpack-connection/compare/v9.19.1...v9.20.0

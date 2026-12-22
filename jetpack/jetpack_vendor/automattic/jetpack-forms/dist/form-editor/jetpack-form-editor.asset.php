@@ -30,5 +30,5 @@
 		'wp-theme',
 		'wp-url'
 	),
-	'version' => 'ae989ba673c6e66904da'
+	'version' => '603d8048d6bbfef85404'
 );

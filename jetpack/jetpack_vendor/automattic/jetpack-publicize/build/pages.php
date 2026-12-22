@@ -6,6 +6,10 @@
  * @package jetpack_social
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/jetpack-social-dashboard/page.php',
 	__DIR__ . '/pages/jetpack-social-dashboard/page-wp-admin.php',
