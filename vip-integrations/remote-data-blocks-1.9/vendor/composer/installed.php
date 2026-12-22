@@ -3,7 +3,7 @@
         'name' => 'automattic/remote-data-blocks',
         'pretty_version' => 'dev-trunk',
         'version' => 'dev-trunk',
-        'reference' => '0d32cef605b714fdb10ff8503c7515fd498f7b42',
+        'reference' => 'd22f69d858921f0ddacc8cd67f22d55ba9a5dc31',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'automattic/remote-data-blocks' => array(
             'pretty_version' => 'dev-trunk',
             'version' => 'dev-trunk',
-            'reference' => '0d32cef605b714fdb10ff8503c7515fd498f7b42',
+            'reference' => 'd22f69d858921f0ddacc8cd67f22d55ba9a5dc31',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

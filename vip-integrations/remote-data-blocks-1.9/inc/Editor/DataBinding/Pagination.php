@@ -82,9 +82,9 @@ class Pagination {
 				continue;
 			}
 
-			$value = $untrusted_variables[ $slug ];
+			$value = self::sanitize_input_variable( $input['type'], $untrusted_variables[ $slug ] );
 
-			if ( ! is_string( $value ) && ! is_int( $value ) ) {
+			if ( null === $value ) {
 				continue;
 			}
 
@@ -92,6 +92,35 @@ class Pagination {
 		}
 
 		return $input_variables;
+	}
+
+	/**
+	 * Sanitize a pagination input variable from the current request. The value
+	 * is untrusted: any visitor can set it.
+	 *
+	 * Offsets, page numbers, and page sizes must be non-negative integers.
+	 * Cursors are opaque strings defined by the remote API, so they are returned
+	 * as provided. A query must encode a cursor for the position where it is
+	 * used (for example, with rawurlencode() in a URL).
+	 *
+	 * @return int|string|null The sanitized value, or null if it is not valid.
+	 */
+	private static function sanitize_input_variable( string $type, mixed $value ): int|string|null {
+		$integer_types = [
+			'ui:pagination_offset',
+			'ui:pagination_page',
+			'ui:pagination_per_page',
+		];
+
+		if ( in_array( $type, $integer_types, true ) ) {
+			if ( is_string( $value ) && ctype_digit( $value ) ) {
+				$value = filter_var( $value, FILTER_VALIDATE_INT, [ 'flags' => FILTER_NULL_ON_FAILURE ] );
+			}
+
+			return is_int( $value ) && $value >= 0 ? $value : null;
+		}
+
+		return is_string( $value ) || is_int( $value ) ? $value : null;
 	}
 
 	public static function format_pagination_data_for_query_response( array|null $pagination_data, array $query_input_schema, array $input_variables ): array {

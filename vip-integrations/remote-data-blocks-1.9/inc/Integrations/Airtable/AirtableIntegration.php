@@ -134,17 +134,28 @@ class AirtableIntegration {
 			'data_source' => $data_source,
 			'endpoint' => function ( array $input_variables ) use ( $data_source, $table ): string {
 				$endpoint = $data_source->get_endpoint() . '/' . rawurlencode( $table['id'] );
+				$query_params = [];
 
-				if ( isset( $input_variables['cursor'] ) ) {
+				// Pagination input variables can come from the request of an anonymous
+				// visitor. Encode the cursor and force the page size to be an integer
+				// so that neither can add parameters to the request.
+				$cursor = $input_variables['cursor'] ?? null;
+				if ( ( is_string( $cursor ) || is_int( $cursor ) ) && '' !== $cursor ) {
 					// While named as "offset", this is implemented as a string cursor.
-					$endpoint = add_query_arg( 'offset', $input_variables['cursor'], $endpoint );
+					$query_params['offset'] = (string) $cursor;
 				}
 
-				if ( isset( $input_variables['page_size'] ) ) {
-					$endpoint = add_query_arg( 'pageSize', $input_variables['page_size'], $endpoint );
+				$page_size = $input_variables['page_size'] ?? null;
+				if ( is_int( $page_size ) || ( is_string( $page_size ) && ctype_digit( $page_size ) ) ) {
+					// Airtable accepts a page size from 1 to 100.
+					$query_params['pageSize'] = max( 1, min( 100, (int) $page_size ) );
 				}
 
-				return $endpoint;
+				if ( [] === $query_params ) {
+					return $endpoint;
+				}
+
+				return $endpoint . '?' . http_build_query( $query_params, '', '&', PHP_QUERY_RFC3986 );
 			},
 			'input_schema' => [
 				'cursor' => [
