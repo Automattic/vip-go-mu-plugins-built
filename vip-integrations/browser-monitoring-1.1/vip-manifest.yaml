@@ -27,16 +27,9 @@ runtime:
     scope: site
 
 # Customers have nothing to set: on VIP the plugin defaults its provider and
-# service, and reads the site ID from the platform. The manifest schema needs at
-# least one field, so this one is read-only (`autogen`) and nothing reads it.
+# service, and reads the site ID from the platform.
 runtime_config:
-  fields:
-    - key: service
-      label: Service
-      type: string
-      autogen: true
-      default: vip
-      help: The service page views are reported under. Set by VIP.
+  fields: []
 
 release:
   plugin_version: 1.1.0
